@@ -1,0 +1,2609 @@
+HSC_Percentage,Maths_Marks,Accounts_Marks,Economics_Marks,Business_Studies_Marks,English_Marks,Logical_Reasoning,Interest_Level,Risk_Taking_Ability,Communication_Skills,Entrance_Exam_Score,Location,Suggested_Career
+66,87,36,64,72,41,5,1,10,6,88,Rural,Banking
+89,85,88,42,61,66,2,5,1,1,68,Urban,Banking
+98,82,35,50,95,78,5,6,7,3,75,Rural,Banking
+89,87,76,92,73,53,10,5,3,7,92,Rural,Chartered Accountant (CA)
+60,91,46,50,58,67,5,8,10,4,89,Semi-Urban,Banking
+91,90,97,82,95,56,10,4,1,8,98,Rural,Chartered Accountant (CA)
+77,94,77,39,71,47,10,1,10,9,50,Semi-Urban,Chartered Accountant (CA)
+98,72,85,97,38,40,8,7,7,3,31,Semi-Urban,Chartered Accountant (CA)
+63,68,89,66,84,46,8,1,9,7,66,Rural,Chartered Accountant (CA)
+52,88,85,42,68,74,8,8,4,4,36,Urban,Chartered Accountant (CA)
+58,89,82,41,41,72,7,5,3,3,35,Semi-Urban,Chartered Accountant (CA)
+70,75,37,40,39,44,6,7,1,9,98,Semi-Urban,Banking
+72,74,79,96,92,42,8,8,2,8,90,Urban,Chartered Accountant (CA)
+78,94,98,69,64,46,10,9,2,5,92,Semi-Urban,Chartered Accountant (CA)
+48,98,51,46,56,56,10,6,1,6,89,Rural,Banking
+47,75,94,48,46,62,9,3,10,3,54,Urban,Chartered Accountant (CA)
+89,75,96,94,48,95,7,9,4,2,69,Rural,Chartered Accountant (CA)
+87,71,81,71,83,88,8,8,6,4,77,Urban,Chartered Accountant (CA)
+92,71,78,49,77,87,7,6,2,5,22,Rural,Chartered Accountant (CA)
+80,94,73,52,53,75,10,1,7,2,68,Urban,Banking
+74,89,50,46,51,55,8,4,3,7,91,Semi-Urban,Banking
+86,72,79,69,64,63,10,6,3,7,51,Urban,Chartered Accountant (CA)
+46,94,82,63,44,89,10,8,5,7,33,Rural,Chartered Accountant (CA)
+74,73,59,42,92,55,8,1,5,3,64,Rural,Banking
+70,92,88,46,48,96,2,5,9,4,74,Rural,Banking
+75,90,92,38,38,59,10,8,6,3,25,Semi-Urban,Chartered Accountant (CA)
+89,90,91,55,84,72,7,6,2,8,74,Rural,Chartered Accountant (CA)
+70,71,83,53,46,96,9,1,2,5,67,Semi-Urban,Chartered Accountant (CA)
+60,68,100,74,62,86,7,6,9,4,0,Rural,Chartered Accountant (CA)
+52,96,69,53,64,53,4,1,9,8,87,Semi-Urban,Banking
+58,87,93,75,42,41,9,6,9,8,54,Urban,Chartered Accountant (CA)
+95,72,54,63,85,43,7,7,4,6,75,Rural,Banking
+99,67,96,57,49,66,9,3,2,1,50,Semi-Urban,Chartered Accountant (CA)
+54,76,98,55,100,80,8,3,8,9,93,Rural,Chartered Accountant (CA)
+69,65,89,57,66,49,10,4,8,6,51,Semi-Urban,Chartered Accountant (CA)
+50,78,98,63,62,50,9,1,3,9,26,Semi-Urban,Chartered Accountant (CA)
+79,81,52,47,47,75,2,9,9,6,74,Semi-Urban,Banking
+88,91,60,59,44,98,3,5,8,8,67,Rural,Banking
+72,99,83,81,86,77,8,6,9,9,45,Semi-Urban,Chartered Accountant (CA)
+45,66,54,69,51,57,4,4,5,2,67,Semi-Urban,Banking
+45,92,60,54,44,98,9,9,5,10,64,Semi-Urban,Banking
+61,68,75,47,40,59,4,5,3,1,62,Rural,Banking
+68,97,91,42,96,68,10,1,2,6,57,Semi-Urban,Chartered Accountant (CA)
+71,88,84,69,59,67,4,9,10,3,91,Rural,Banking
+92,82,83,98,95,68,7,8,10,1,70,Urban,Chartered Accountant (CA)
+66,75,85,63,53,41,9,3,5,9,17,Semi-Urban,Chartered Accountant (CA)
+86,72,59,48,66,50,2,7,6,2,86,Urban,Banking
+60,80,96,41,79,98,8,5,7,8,72,Rural,Chartered Accountant (CA)
+64,71,91,42,54,99,7,5,7,1,16,Semi-Urban,Chartered Accountant (CA)
+71,97,78,72,94,46,9,3,2,7,38,Rural,Chartered Accountant (CA)
+97,86,64,67,91,91,9,6,1,3,74,Urban,Banking
+55,95,98,39,87,94,5,8,6,5,72,Semi-Urban,Banking
+45,94,85,64,45,67,7,10,8,6,91,Semi-Urban,Chartered Accountant (CA)
+53,92,90,68,65,91,9,1,7,6,39,Rural,Chartered Accountant (CA)
+76,82,78,58,95,100,1,7,2,1,98,Urban,Banking
+87,65,79,100,42,46,8,3,7,10,56,Rural,Chartered Accountant (CA)
+90,92,75,59,82,73,10,3,5,5,85,Rural,Chartered Accountant (CA)
+99,98,98,36,76,57,6,1,3,2,98,Rural,Banking
+80,81,80,86,53,52,10,5,5,7,28,Urban,Chartered Accountant (CA)
+70,74,84,77,46,42,10,1,6,2,48,Semi-Urban,Chartered Accountant (CA)
+45,100,63,42,63,87,3,1,3,3,68,Urban,Banking
+64,73,38,53,79,82,9,6,4,5,85,Rural,Banking
+93,76,99,93,86,93,8,7,7,4,24,Semi-Urban,Chartered Accountant (CA)
+73,70,48,69,64,67,1,3,4,8,88,Semi-Urban,Banking
+86,81,87,98,72,62,9,10,7,6,80,Urban,Chartered Accountant (CA)
+70,82,73,38,64,69,6,2,4,2,89,Rural,Banking
+54,73,49,63,37,58,10,3,6,6,76,Rural,Banking
+52,90,84,46,94,65,9,4,9,7,42,Rural,Chartered Accountant (CA)
+72,94,93,67,53,67,4,1,5,10,98,Rural,Banking
+79,86,39,54,52,86,2,4,10,10,60,Urban,Banking
+46,90,94,57,74,78,5,7,10,3,68,Rural,Banking
+50,92,98,93,94,58,8,9,4,9,54,Rural,Chartered Accountant (CA)
+82,95,85,82,55,93,8,7,8,3,19,Semi-Urban,Chartered Accountant (CA)
+91,95,66,47,35,73,9,2,2,6,70,Rural,Banking
+95,90,85,54,61,77,8,1,6,1,23,Rural,Chartered Accountant (CA)
+85,75,57,37,92,71,2,7,9,1,60,Semi-Urban,Banking
+67,82,36,54,93,85,3,7,8,2,99,Rural,Banking
+74,73,54,41,43,40,10,6,6,6,60,Semi-Urban,Banking
+96,76,66,60,59,50,7,2,9,4,86,Rural,Banking
+47,92,36,62,36,76,7,10,10,8,75,Rural,Banking
+86,92,76,72,87,72,7,8,9,8,100,Rural,Chartered Accountant (CA)
+60,91,49,61,98,69,4,3,6,1,85,Urban,Banking
+94,83,89,90,78,70,10,7,6,5,83,Rural,Chartered Accountant (CA)
+65,83,43,51,92,96,4,8,6,3,99,Urban,Banking
+57,96,77,83,70,97,10,6,9,1,70,Rural,Chartered Accountant (CA)
+82,89,86,78,90,94,7,6,3,5,76,Rural,Chartered Accountant (CA)
+99,94,92,46,73,52,9,9,5,8,73,Urban,Chartered Accountant (CA)
+55,100,75,97,66,59,9,2,2,9,11,Rural,Chartered Accountant (CA)
+61,79,45,57,72,41,6,4,9,1,92,Urban,Banking
+80,99,97,69,65,67,7,1,9,6,83,Rural,Chartered Accountant (CA)
+70,92,96,80,45,47,8,1,5,7,63,Urban,Chartered Accountant (CA)
+60,70,71,57,75,79,6,6,5,1,72,Rural,Banking
+95,88,50,49,45,40,10,3,4,5,98,Semi-Urban,Banking
+55,75,84,93,73,42,7,1,10,1,100,Rural,Chartered Accountant (CA)
+63,84,76,63,73,99,9,1,3,5,82,Rural,Chartered Accountant (CA)
+92,99,87,52,43,77,7,5,9,1,20,Semi-Urban,Chartered Accountant (CA)
+75,93,63,51,48,79,4,10,8,6,90,Rural,Banking
+62,77,40,46,46,84,2,2,7,1,95,Semi-Urban,Banking
+91,67,44,64,56,42,5,9,2,2,75,Semi-Urban,Banking
+45,67,74,66,51,47,9,10,2,9,86,Semi-Urban,Banking
+51,87,88,59,96,94,8,2,6,8,38,Rural,Chartered Accountant (CA)
+91,80,42,44,45,51,10,9,1,1,88,Semi-Urban,Banking
+83,76,82,46,52,54,6,10,4,3,97,Semi-Urban,Banking
+89,93,96,93,83,75,7,10,6,6,61,Semi-Urban,Chartered Accountant (CA)
+96,82,77,73,83,88,10,7,7,1,48,Urban,Chartered Accountant (CA)
+80,86,65,67,47,57,9,10,8,8,72,Rural,Banking
+91,91,84,49,52,57,4,9,8,2,83,Rural,Banking
+60,85,76,63,44,81,7,2,1,7,20,Rural,Chartered Accountant (CA)
+48,94,95,54,44,62,9,2,1,2,60,Semi-Urban,Chartered Accountant (CA)
+72,76,95,98,65,56,9,10,8,5,76,Semi-Urban,Chartered Accountant (CA)
+85,100,88,74,62,76,9,1,9,10,54,Rural,Chartered Accountant (CA)
+90,86,42,38,61,83,8,6,5,4,83,Rural,Banking
+90,98,80,90,78,50,9,4,6,8,56,Semi-Urban,Chartered Accountant (CA)
+69,83,48,35,59,98,8,5,5,9,98,Rural,Banking
+99,77,86,90,43,78,10,7,8,6,23,Semi-Urban,Chartered Accountant (CA)
+75,86,68,69,49,95,6,5,1,4,82,Rural,Banking
+72,85,87,90,93,45,10,8,3,3,20,Semi-Urban,Chartered Accountant (CA)
+54,83,75,64,39,94,7,3,4,10,87,Urban,Chartered Accountant (CA)
+67,82,74,40,72,80,4,5,9,1,70,Rural,Banking
+72,67,75,64,91,88,8,1,8,1,11,Semi-Urban,Chartered Accountant (CA)
+46,84,65,67,45,72,7,5,3,1,89,Rural,Banking
+47,99,95,53,80,88,6,1,9,1,76,Urban,Banking
+100,95,94,58,97,61,7,2,8,5,6,Urban,Chartered Accountant (CA)
+98,67,67,54,50,60,7,8,10,7,81,Rural,Banking
+83,76,43,59,36,58,4,10,9,10,92,Urban,Banking
+62,84,67,52,91,78,6,9,7,5,62,Urban,Banking
+57,66,81,77,70,65,10,1,5,1,86,Rural,Chartered Accountant (CA)
+67,96,88,63,56,40,5,10,3,7,73,Urban,Banking
+46,90,85,88,50,57,7,4,9,10,6,Rural,Chartered Accountant (CA)
+87,71,100,89,90,83,9,6,10,2,17,Rural,Chartered Accountant (CA)
+94,86,56,38,40,77,10,10,1,8,91,Rural,Banking
+98,75,83,51,90,83,10,7,3,2,35,Rural,Chartered Accountant (CA)
+79,95,88,42,63,70,9,6,5,2,49,Semi-Urban,Chartered Accountant (CA)
+46,65,61,36,38,88,4,3,6,7,71,Semi-Urban,Banking
+61,99,98,60,49,90,1,5,3,1,71,Rural,Banking
+69,93,85,84,38,79,8,3,4,3,73,Semi-Urban,Chartered Accountant (CA)
+88,97,86,58,43,85,5,5,3,5,79,Urban,Banking
+80,74,96,48,76,89,4,8,8,1,84,Semi-Urban,Banking
+84,74,61,35,68,43,8,5,1,7,64,Rural,Banking
+57,85,96,71,40,46,10,10,8,9,90,Urban,Chartered Accountant (CA)
+67,87,86,97,87,96,8,4,7,5,41,Urban,Chartered Accountant (CA)
+49,75,38,36,55,45,5,2,5,9,83,Semi-Urban,Banking
+76,94,60,53,56,68,1,6,3,3,82,Rural,Banking
+55,82,49,51,88,89,3,4,6,6,100,Semi-Urban,Banking
+77,78,76,74,46,41,10,6,1,10,66,Rural,Chartered Accountant (CA)
+54,66,79,95,87,90,8,6,2,7,63,Urban,Chartered Accountant (CA)
+55,93,81,47,67,72,10,8,6,6,88,Semi-Urban,Chartered Accountant (CA)
+82,77,48,40,57,99,4,7,2,6,62,Semi-Urban,Banking
+59,95,68,51,54,48,5,7,1,6,77,Urban,Banking
+72,76,91,72,96,46,7,2,4,10,25,Rural,Chartered Accountant (CA)
+68,98,97,50,100,93,9,2,1,5,42,Rural,Chartered Accountant (CA)
+68,68,82,46,57,54,1,9,7,6,95,Semi-Urban,Banking
+65,88,44,58,94,96,7,6,4,2,69,Rural,Banking
+74,73,79,66,99,77,10,10,8,7,19,Urban,Chartered Accountant (CA)
+84,88,78,96,67,52,8,4,6,3,42,Rural,Chartered Accountant (CA)
+58,84,60,41,50,94,5,8,9,4,99,Urban,Banking
+80,67,65,55,61,66,8,8,5,10,65,Semi-Urban,Banking
+50,68,97,82,57,59,9,10,2,5,13,Urban,Chartered Accountant (CA)
+62,79,81,58,44,48,3,6,7,1,70,Urban,Banking
+99,78,94,97,39,62,7,6,10,10,75,Rural,Chartered Accountant (CA)
+94,92,42,65,46,60,10,1,10,10,99,Urban,Banking
+65,96,44,47,43,43,7,8,6,2,60,Urban,Banking
+81,100,100,79,37,77,10,3,8,2,34,Urban,Chartered Accountant (CA)
+47,100,40,55,70,98,3,9,8,6,77,Urban,Banking
+88,67,94,60,55,75,8,2,7,4,49,Rural,Chartered Accountant (CA)
+93,68,91,53,65,57,8,7,5,4,80,Urban,Chartered Accountant (CA)
+97,89,91,60,46,46,6,5,2,8,69,Urban,Banking
+76,81,81,98,80,78,9,3,1,10,28,Urban,Chartered Accountant (CA)
+52,94,68,50,47,62,6,9,1,2,96,Rural,Banking
+89,88,68,51,39,64,2,7,5,2,71,Rural,Banking
+46,73,90,47,90,41,8,6,9,7,81,Urban,Chartered Accountant (CA)
+52,89,78,47,54,53,2,8,9,4,67,Semi-Urban,Banking
+69,100,85,87,49,89,7,10,8,6,39,Rural,Chartered Accountant (CA)
+95,77,85,75,45,55,7,8,5,4,22,Semi-Urban,Chartered Accountant (CA)
+74,76,92,39,61,67,10,4,1,10,20,Semi-Urban,Chartered Accountant (CA)
+63,68,84,81,80,95,9,3,3,6,89,Semi-Urban,Chartered Accountant (CA)
+68,89,97,90,89,64,10,1,9,7,96,Urban,Chartered Accountant (CA)
+92,94,55,51,52,96,7,5,6,4,83,Urban,Banking
+47,97,55,57,43,93,3,7,4,3,61,Rural,Banking
+82,79,75,43,43,54,6,2,10,6,97,Urban,Banking
+72,86,91,62,70,91,2,9,3,4,77,Semi-Urban,Banking
+91,86,94,86,58,65,10,10,10,10,16,Semi-Urban,Chartered Accountant (CA)
+86,95,54,44,68,100,8,1,1,4,70,Urban,Banking
+97,98,79,83,53,99,7,1,1,5,69,Semi-Urban,Chartered Accountant (CA)
+56,90,51,52,79,71,8,2,10,2,79,Urban,Banking
+88,95,89,47,48,99,8,9,2,3,43,Semi-Urban,Chartered Accountant (CA)
+77,95,89,42,74,98,7,2,5,6,91,Semi-Urban,Chartered Accountant (CA)
+80,66,79,76,87,85,9,7,2,1,1,Rural,Chartered Accountant (CA)
+94,69,49,65,96,67,9,4,9,3,91,Rural,Banking
+76,66,92,84,72,94,10,6,7,1,21,Rural,Chartered Accountant (CA)
+61,70,86,70,62,53,10,4,6,9,20,Urban,Chartered Accountant (CA)
+74,74,90,38,65,66,10,9,9,5,69,Rural,Chartered Accountant (CA)
+64,92,84,44,55,94,4,10,7,2,86,Urban,Banking
+70,78,46,56,48,61,4,6,10,4,62,Urban,Banking
+78,73,75,71,99,93,8,1,2,1,4,Rural,Chartered Accountant (CA)
+56,91,78,47,58,83,9,5,8,4,20,Rural,Chartered Accountant (CA)
+65,94,85,55,40,48,1,10,6,1,85,Rural,Banking
+72,89,92,79,53,77,7,10,1,1,28,Urban,Chartered Accountant (CA)
+94,85,80,54,72,100,8,10,10,7,19,Semi-Urban,Chartered Accountant (CA)
+85,88,99,36,38,53,4,2,8,2,63,Urban,Banking
+64,85,35,61,46,69,9,5,6,5,64,Urban,Banking
+48,98,85,94,65,78,8,10,7,10,81,Rural,Chartered Accountant (CA)
+89,74,73,52,75,45,4,5,10,5,72,Urban,Banking
+76,92,80,88,67,97,9,7,7,7,1,Semi-Urban,Chartered Accountant (CA)
+100,89,73,43,79,91,7,9,5,2,83,Rural,Banking
+76,73,98,64,97,89,7,8,1,9,35,Rural,Chartered Accountant (CA)
+56,72,79,92,35,71,8,6,8,8,62,Semi-Urban,Chartered Accountant (CA)
+78,91,89,100,71,43,10,10,3,4,73,Semi-Urban,Chartered Accountant (CA)
+97,97,87,61,65,66,10,1,6,2,83,Urban,Chartered Accountant (CA)
+64,94,82,98,64,83,9,1,1,4,13,Rural,Chartered Accountant (CA)
+47,78,66,45,36,65,4,1,1,8,86,Urban,Banking
+48,72,97,63,53,66,8,4,3,4,69,Rural,Chartered Accountant (CA)
+83,80,78,82,86,47,7,2,8,9,84,Urban,Chartered Accountant (CA)
+92,66,79,86,47,63,8,6,8,9,60,Urban,Chartered Accountant (CA)
+70,66,86,54,74,98,8,5,6,2,47,Rural,Chartered Accountant (CA)
+46,71,61,67,93,60,8,8,1,5,73,Urban,Banking
+94,100,97,59,38,90,1,2,6,9,68,Urban,Banking
+50,99,96,90,51,87,8,1,8,1,88,Urban,Chartered Accountant (CA)
+64,98,75,39,87,97,8,6,10,7,21,Semi-Urban,Chartered Accountant (CA)
+86,65,86,36,72,71,10,9,8,10,93,Urban,Chartered Accountant (CA)
+75,96,69,55,73,73,10,9,6,2,87,Urban,Banking
+54,75,98,95,46,86,8,1,5,2,47,Urban,Chartered Accountant (CA)
+79,99,93,70,53,90,10,5,3,7,68,Rural,Chartered Accountant (CA)
+72,86,88,37,42,53,8,3,8,8,50,Rural,Chartered Accountant (CA)
+53,85,51,51,54,53,6,4,3,8,93,Semi-Urban,Banking
+90,73,42,63,56,59,6,1,10,8,80,Urban,Banking
+54,65,85,63,49,65,9,9,5,4,56,Rural,Chartered Accountant (CA)
+46,94,100,49,69,44,8,7,6,1,57,Urban,Chartered Accountant (CA)
+66,72,88,84,64,62,7,5,8,10,46,Rural,Chartered Accountant (CA)
+87,97,40,49,77,69,1,7,2,6,60,Urban,Banking
+70,78,77,65,99,59,1,2,2,4,71,Semi-Urban,Banking
+82,91,81,59,78,54,9,3,5,2,76,Rural,Chartered Accountant (CA)
+48,70,92,66,43,78,2,3,4,4,73,Semi-Urban,Banking
+78,99,89,35,72,78,1,9,7,1,98,Urban,Banking
+80,65,81,68,36,81,3,8,4,7,75,Rural,Banking
+64,94,79,95,90,41,9,8,8,3,67,Semi-Urban,Chartered Accountant (CA)
+64,88,87,83,66,100,10,1,6,3,50,Urban,Chartered Accountant (CA)
+79,89,97,76,100,54,9,1,7,4,17,Semi-Urban,Chartered Accountant (CA)
+99,92,89,76,55,49,9,9,8,6,85,Urban,Chartered Accountant (CA)
+52,78,92,47,53,73,1,4,2,2,76,Rural,Banking
+97,86,65,49,54,44,7,2,8,2,90,Urban,Banking
+81,83,98,68,52,81,10,6,1,4,59,Semi-Urban,Chartered Accountant (CA)
+94,97,75,41,43,43,9,1,6,2,20,Rural,Chartered Accountant (CA)
+60,85,82,44,73,75,3,10,4,3,63,Rural,Banking
+60,94,74,36,82,91,8,2,4,2,77,Semi-Urban,Banking
+92,81,97,50,39,50,6,4,2,2,79,Semi-Urban,Banking
+67,74,97,36,81,79,4,9,1,6,63,Rural,Banking
+86,84,94,35,85,55,10,7,1,7,52,Semi-Urban,Chartered Accountant (CA)
+94,80,82,67,61,40,5,1,10,9,83,Semi-Urban,Banking
+85,80,83,99,76,62,9,3,8,9,2,Rural,Chartered Accountant (CA)
+89,87,86,35,45,97,8,6,3,3,43,Rural,Chartered Accountant (CA)
+85,74,98,50,93,76,2,1,5,2,77,Rural,Banking
+85,76,57,67,54,64,10,8,4,1,73,Rural,Banking
+55,90,95,89,69,53,7,9,3,3,33,Urban,Chartered Accountant (CA)
+84,88,73,41,38,54,6,9,3,8,70,Semi-Urban,Banking
+99,66,96,71,72,69,10,2,3,4,36,Semi-Urban,Chartered Accountant (CA)
+50,94,92,37,68,84,2,2,5,5,63,Semi-Urban,Banking
+91,100,86,70,35,78,7,10,10,10,0,Semi-Urban,Chartered Accountant (CA)
+89,100,86,48,97,46,9,9,2,1,58,Urban,Chartered Accountant (CA)
+53,94,97,86,57,69,7,4,5,9,6,Rural,Chartered Accountant (CA)
+61,86,41,39,88,100,5,3,9,3,63,Urban,Banking
+57,90,78,64,50,51,10,2,2,8,11,Urban,Chartered Accountant (CA)
+63,74,75,40,67,82,10,5,4,1,16,Semi-Urban,Chartered Accountant (CA)
+48,66,58,41,35,42,8,1,1,6,90,Rural,Banking
+54,88,58,62,56,84,4,4,7,3,90,Semi-Urban,Banking
+91,76,66,44,43,44,3,4,10,7,96,Semi-Urban,Banking
+52,83,58,67,53,41,7,3,1,10,60,Semi-Urban,Banking
+50,96,100,43,50,64,8,7,8,10,37,Rural,Chartered Accountant (CA)
+90,80,62,69,35,68,9,9,6,2,79,Semi-Urban,Banking
+62,83,78,69,39,46,10,10,3,9,57,Semi-Urban,Chartered Accountant (CA)
+78,92,82,88,52,42,8,1,6,3,85,Rural,Chartered Accountant (CA)
+52,86,81,62,80,43,8,8,8,4,60,Semi-Urban,Chartered Accountant (CA)
+64,68,77,44,64,90,9,9,9,7,46,Urban,Chartered Accountant (CA)
+47,80,70,60,44,73,8,7,10,9,78,Semi-Urban,Banking
+89,84,98,36,79,70,10,4,8,5,8,Rural,Chartered Accountant (CA)
+59,83,91,50,42,42,3,9,3,4,88,Rural,Banking
+95,89,88,51,96,81,8,1,4,6,69,Semi-Urban,Chartered Accountant (CA)
+87,65,96,46,46,55,9,6,8,5,17,Rural,Chartered Accountant (CA)
+68,94,88,39,70,93,8,4,5,7,69,Urban,Chartered Accountant (CA)
+88,94,73,39,40,98,6,6,10,8,73,Semi-Urban,Banking
+63,80,58,48,39,100,5,8,2,2,94,Urban,Banking
+66,80,92,95,80,40,9,9,1,6,38,Semi-Urban,Chartered Accountant (CA)
+95,86,86,71,37,73,8,10,9,10,42,Urban,Chartered Accountant (CA)
+78,93,60,35,39,80,6,4,2,5,85,Urban,Banking
+66,87,40,67,63,60,6,8,4,5,99,Semi-Urban,Banking
+80,80,77,35,78,96,9,5,2,9,44,Urban,Chartered Accountant (CA)
+95,89,83,85,93,86,10,6,10,3,37,Urban,Chartered Accountant (CA)
+71,91,71,41,39,54,3,10,8,8,72,Semi-Urban,Banking
+76,72,80,76,40,80,7,9,2,5,40,Urban,Chartered Accountant (CA)
+98,78,86,50,50,56,7,8,5,2,7,Rural,Chartered Accountant (CA)
+68,68,93,36,36,49,7,6,1,2,13,Rural,Chartered Accountant (CA)
+48,75,44,62,68,78,3,10,8,4,99,Rural,Banking
+80,86,82,95,58,49,10,7,10,7,54,Semi-Urban,Chartered Accountant (CA)
+68,82,83,36,48,78,9,3,1,1,30,Semi-Urban,Chartered Accountant (CA)
+83,71,98,64,68,57,8,1,8,10,26,Rural,Chartered Accountant (CA)
+63,85,37,66,36,63,9,7,3,10,83,Semi-Urban,Banking
+78,87,62,52,60,77,7,2,1,7,96,Semi-Urban,Banking
+90,86,95,47,74,78,8,1,9,10,58,Rural,Chartered Accountant (CA)
+48,80,62,37,71,87,3,3,1,2,81,Rural,Banking
+61,96,84,49,78,67,10,3,6,10,74,Urban,Chartered Accountant (CA)
+65,72,97,84,46,44,9,4,9,3,64,Rural,Chartered Accountant (CA)
+70,80,54,42,53,71,3,8,8,8,80,Semi-Urban,Banking
+51,73,92,90,49,83,8,9,2,8,28,Urban,Chartered Accountant (CA)
+51,81,94,45,84,96,4,9,1,1,61,Urban,Banking
+49,79,86,41,61,64,6,1,9,10,72,Rural,Banking
+89,66,86,98,74,67,10,9,10,6,83,Semi-Urban,Chartered Accountant (CA)
+76,93,83,87,65,79,10,9,4,10,5,Urban,Chartered Accountant (CA)
+56,81,77,54,67,68,7,6,5,4,85,Semi-Urban,Chartered Accountant (CA)
+92,67,96,46,83,63,5,3,5,1,96,Semi-Urban,Banking
+100,88,62,66,45,81,7,9,8,8,78,Semi-Urban,Banking
+68,90,69,59,53,80,1,7,2,7,62,Urban,Banking
+57,75,97,48,96,50,3,5,4,1,100,Rural,Banking
+47,93,47,55,98,76,5,8,8,4,94,Urban,Banking
+62,100,61,40,93,45,9,8,8,6,84,Semi-Urban,Banking
+91,99,97,75,84,83,8,8,6,3,65,Semi-Urban,Chartered Accountant (CA)
+97,98,72,51,61,56,7,7,2,3,65,Urban,Banking
+89,65,83,43,61,95,9,9,6,3,32,Semi-Urban,Chartered Accountant (CA)
+53,98,91,47,71,53,9,10,9,7,87,Semi-Urban,Chartered Accountant (CA)
+86,81,78,75,37,86,10,10,1,5,6,Urban,Chartered Accountant (CA)
+89,74,58,46,53,68,5,10,4,1,72,Semi-Urban,Banking
+78,78,82,49,69,62,5,5,2,6,69,Urban,Banking
+99,74,55,62,37,62,8,3,5,2,73,Urban,Banking
+52,87,43,38,75,64,2,9,9,2,74,Semi-Urban,Banking
+97,66,89,88,85,55,8,8,2,7,93,Semi-Urban,Chartered Accountant (CA)
+90,81,87,59,75,42,9,9,2,5,42,Urban,Chartered Accountant (CA)
+79,95,99,57,85,74,4,6,7,1,99,Rural,Banking
+100,71,98,53,87,46,8,8,7,3,74,Urban,Chartered Accountant (CA)
+80,94,88,39,43,73,2,4,4,4,80,Urban,Banking
+85,72,78,81,63,90,9,6,8,1,21,Urban,Chartered Accountant (CA)
+75,76,82,61,67,51,3,2,4,2,75,Urban,Banking
+52,67,98,48,48,48,9,10,1,10,16,Urban,Chartered Accountant (CA)
+100,80,79,47,61,80,1,2,3,5,83,Rural,Banking
+79,68,50,52,72,89,7,7,7,2,70,Semi-Urban,Banking
+81,85,92,41,42,85,3,3,7,10,90,Semi-Urban,Banking
+89,68,47,41,66,62,1,8,2,5,97,Urban,Banking
+47,76,61,62,88,70,7,5,8,6,91,Semi-Urban,Banking
+60,99,93,44,41,87,10,1,3,3,89,Semi-Urban,Chartered Accountant (CA)
+68,75,83,80,70,49,7,7,6,5,74,Urban,Chartered Accountant (CA)
+62,77,63,44,40,55,9,4,5,2,82,Semi-Urban,Banking
+63,70,82,42,59,46,10,8,8,1,75,Rural,Chartered Accountant (CA)
+56,91,100,46,61,85,7,10,10,5,99,Urban,Chartered Accountant (CA)
+48,69,75,47,67,54,10,9,7,1,6,Semi-Urban,Chartered Accountant (CA)
+99,70,99,79,43,76,7,1,2,4,30,Urban,Chartered Accountant (CA)
+95,72,80,42,89,53,8,4,6,5,75,Rural,Chartered Accountant (CA)
+56,67,90,36,48,52,8,5,2,7,86,Semi-Urban,Chartered Accountant (CA)
+79,65,74,61,70,100,7,4,1,6,68,Rural,Banking
+98,81,87,75,66,53,8,7,1,9,63,Semi-Urban,Chartered Accountant (CA)
+58,89,95,90,97,80,7,8,6,2,64,Urban,Chartered Accountant (CA)
+55,95,78,45,45,61,5,2,10,8,93,Rural,Banking
+89,67,94,36,47,41,9,10,7,6,28,Rural,Chartered Accountant (CA)
+65,97,51,46,52,100,7,3,3,6,94,Rural,Banking
+75,93,89,53,97,41,2,1,5,3,90,Rural,Banking
+74,70,89,40,37,40,10,5,10,2,22,Urban,Chartered Accountant (CA)
+48,100,83,45,69,78,10,10,8,5,22,Rural,Chartered Accountant (CA)
+58,81,97,41,65,63,7,9,8,4,49,Urban,Chartered Accountant (CA)
+71,84,70,68,55,77,1,8,2,5,74,Urban,Banking
+79,71,95,83,43,58,7,9,9,10,37,Urban,Chartered Accountant (CA)
+80,77,80,38,47,77,9,3,7,7,64,Semi-Urban,Chartered Accountant (CA)
+96,90,81,37,36,93,5,8,1,10,66,Urban,Banking
+82,77,40,48,64,85,4,8,6,2,100,Semi-Urban,Banking
+64,94,87,49,35,61,10,4,6,2,47,Rural,Chartered Accountant (CA)
+71,80,77,89,79,99,10,7,1,8,76,Rural,Chartered Accountant (CA)
+85,95,89,62,75,86,9,6,6,4,33,Urban,Chartered Accountant (CA)
+75,66,75,76,99,86,8,3,6,10,36,Rural,Chartered Accountant (CA)
+83,89,88,56,61,80,6,7,7,2,60,Rural,Banking
+61,75,43,58,45,74,8,1,7,5,92,Semi-Urban,Banking
+61,84,41,62,44,66,2,6,4,5,62,Rural,Banking
+86,89,49,49,57,92,2,4,2,9,65,Semi-Urban,Banking
+96,75,86,65,60,66,9,3,2,8,11,Urban,Chartered Accountant (CA)
+72,66,89,60,48,63,4,2,9,3,93,Rural,Banking
+97,90,87,66,88,76,8,8,2,6,59,Semi-Urban,Chartered Accountant (CA)
+84,92,73,59,94,87,5,6,2,2,60,Urban,Banking
+83,77,92,86,80,64,9,9,3,10,89,Semi-Urban,Chartered Accountant (CA)
+52,69,78,52,81,64,9,5,8,7,2,Urban,Chartered Accountant (CA)
+69,96,98,63,65,58,7,1,1,4,99,Urban,Chartered Accountant (CA)
+47,73,94,45,83,54,3,6,9,5,82,Urban,Banking
+76,67,83,64,50,40,10,2,6,10,13,Urban,Chartered Accountant (CA)
+64,83,91,93,60,58,10,10,9,5,10,Rural,Chartered Accountant (CA)
+91,77,57,64,91,69,3,8,8,1,100,Semi-Urban,Banking
+82,83,36,43,35,44,7,9,9,4,92,Rural,Banking
+93,75,89,60,71,52,4,1,9,6,90,Semi-Urban,Banking
+67,96,97,78,62,45,10,1,9,9,63,Urban,Chartered Accountant (CA)
+97,92,54,51,58,65,8,5,6,2,90,Urban,Banking
+81,82,53,48,99,65,10,3,6,6,98,Urban,Banking
+71,90,92,85,66,63,8,10,8,7,65,Urban,Chartered Accountant (CA)
+71,66,64,60,38,80,3,6,7,7,85,Rural,Banking
+64,78,76,69,64,92,10,6,2,3,23,Urban,Chartered Accountant (CA)
+63,98,85,36,83,70,5,10,5,5,83,Rural,Banking
+79,70,98,66,52,73,8,6,3,5,66,Semi-Urban,Chartered Accountant (CA)
+88,66,97,74,51,76,9,7,2,1,55,Semi-Urban,Chartered Accountant (CA)
+49,96,98,56,66,86,2,5,4,8,87,Urban,Banking
+93,74,95,49,87,43,7,7,8,5,76,Urban,Chartered Accountant (CA)
+73,100,87,68,47,65,8,3,8,6,1,Urban,Chartered Accountant (CA)
+63,67,35,62,51,96,6,4,4,5,65,Semi-Urban,Banking
+62,74,92,49,53,49,8,4,3,9,9,Urban,Chartered Accountant (CA)
+49,97,81,41,98,57,4,5,6,5,73,Rural,Banking
+70,88,85,59,51,49,8,3,7,2,74,Urban,Chartered Accountant (CA)
+93,74,97,49,73,96,10,7,1,1,75,Rural,Chartered Accountant (CA)
+78,66,100,59,85,95,10,6,10,5,81,Urban,Chartered Accountant (CA)
+78,91,37,40,82,77,8,4,6,1,75,Rural,Banking
+88,96,85,82,51,52,7,3,5,4,59,Urban,Chartered Accountant (CA)
+74,70,42,62,94,88,6,10,5,2,74,Urban,Banking
+80,77,100,87,94,76,8,5,10,3,66,Semi-Urban,Chartered Accountant (CA)
+68,74,99,91,79,64,8,4,2,6,96,Urban,Chartered Accountant (CA)
+91,78,66,37,88,59,6,4,1,5,87,Semi-Urban,Banking
+58,78,95,55,41,72,3,6,7,10,82,Semi-Urban,Banking
+92,94,65,37,69,63,4,7,3,8,98,Urban,Banking
+60,95,55,37,82,49,7,1,10,3,88,Rural,Banking
+55,67,93,60,55,88,7,6,7,2,36,Urban,Chartered Accountant (CA)
+97,70,92,54,50,67,8,2,10,8,65,Urban,Chartered Accountant (CA)
+77,81,35,46,82,69,4,2,7,3,91,Urban,Banking
+52,89,75,55,60,95,1,1,3,2,65,Urban,Banking
+54,71,75,80,79,98,8,1,1,4,7,Urban,Chartered Accountant (CA)
+57,100,64,44,57,72,7,8,2,4,80,Urban,Banking
+55,66,58,45,45,56,3,9,8,4,90,Semi-Urban,Banking
+71,76,90,37,47,45,6,5,3,9,67,Urban,Banking
+67,74,64,59,41,67,9,2,1,1,90,Urban,Banking
+68,67,77,39,48,91,8,4,3,2,87,Rural,Chartered Accountant (CA)
+70,69,53,51,69,86,1,10,9,1,100,Rural,Banking
+57,71,78,40,60,93,8,8,6,8,38,Urban,Chartered Accountant (CA)
+63,66,37,35,75,67,7,5,6,1,86,Urban,Banking
+95,73,96,82,40,49,10,10,6,10,88,Rural,Chartered Accountant (CA)
+71,90,94,81,42,64,7,1,2,1,3,Semi-Urban,Chartered Accountant (CA)
+61,73,82,59,68,60,9,9,6,7,24,Semi-Urban,Chartered Accountant (CA)
+92,82,79,67,38,98,10,10,5,9,47,Urban,Chartered Accountant (CA)
+75,78,93,57,76,80,10,1,5,8,89,Semi-Urban,Chartered Accountant (CA)
+57,96,46,61,62,41,3,5,7,2,94,Rural,Banking
+76,96,95,47,81,86,2,6,7,4,100,Urban,Banking
+73,90,61,69,89,48,2,7,5,8,47,Urban,BBA
+71,79,97,92,74,77,8,3,8,8,43,Rural,Chartered Accountant (CA)
+74,90,98,86,56,68,10,4,6,1,5,Semi-Urban,Chartered Accountant (CA)
+76,48,80,54,92,74,7,8,4,10,43,Rural,BBA
+74,35,97,63,100,50,5,2,4,9,18,Urban,BBA
+96,65,94,64,47,54,4,2,4,2,88,Semi-Urban,Banking
+95,72,97,76,42,69,7,9,1,10,56,Rural,Chartered Accountant (CA)
+73,39,38,42,76,100,3,1,5,8,18,Urban,BBA
+58,99,59,62,52,66,1,2,8,5,86,Semi-Urban,Banking
+52,94,58,41,95,58,4,7,4,6,75,Semi-Urban,Banking
+90,81,74,37,63,66,10,2,10,9,98,Urban,Banking
+47,72,58,85,95,85,5,9,10,10,2,Rural,BBA
+62,79,96,58,80,53,7,9,4,3,73,Urban,Chartered Accountant (CA)
+75,49,88,87,79,77,8,3,2,8,16,Semi-Urban,BBA
+61,50,86,70,73,56,9,3,6,10,20,Urban,BBA
+46,56,61,56,83,58,8,4,1,8,9,Urban,BBA
+90,54,87,89,73,96,4,10,1,9,22,Semi-Urban,BBA
+52,72,78,70,59,70,10,8,6,3,49,Urban,Chartered Accountant (CA)
+84,46,48,35,83,57,3,4,6,8,24,Urban,BBA
+74,71,87,42,35,70,7,7,10,8,77,Rural,Chartered Accountant (CA)
+90,99,83,63,63,72,3,10,2,9,95,Semi-Urban,Banking
+86,97,74,65,71,60,7,5,9,3,80,Semi-Urban,Banking
+83,56,51,45,73,100,1,10,9,10,42,Semi-Urban,BBA
+51,92,84,68,85,95,8,10,10,10,31,Semi-Urban,Chartered Accountant (CA)
+52,84,81,80,69,100,9,3,8,2,24,Rural,Chartered Accountant (CA)
+88,61,46,51,71,73,4,6,9,10,21,Urban,BBA
+55,100,90,92,86,100,1,9,9,8,36,Semi-Urban,BBA
+55,70,90,54,89,93,3,10,3,1,77,Urban,Banking
+87,72,78,60,36,82,9,10,5,5,90,Rural,Chartered Accountant (CA)
+85,99,97,84,81,47,1,3,7,8,68,Semi-Urban,BBA
+93,56,79,42,98,72,3,5,8,9,44,Urban,BBA
+99,68,74,56,48,43,8,3,10,2,93,Rural,Banking
+96,86,92,36,35,86,7,8,3,2,63,Semi-Urban,Chartered Accountant (CA)
+61,93,37,83,84,76,3,7,8,7,49,Semi-Urban,BBA
+96,81,88,62,57,82,7,3,9,7,31,Rural,Chartered Accountant (CA)
+88,50,50,85,88,59,4,1,6,8,23,Semi-Urban,BBA
+79,74,88,54,49,68,5,7,8,7,71,Urban,Banking
+88,75,36,39,46,53,3,3,4,3,78,Rural,Banking
+68,80,98,65,57,100,1,2,8,10,94,Urban,Banking
+81,83,44,63,58,82,5,7,9,3,67,Urban,Banking
+99,87,89,87,52,92,7,10,7,9,34,Urban,Chartered Accountant (CA)
+67,99,39,60,85,77,3,5,1,3,86,Urban,Banking
+53,54,36,43,73,94,6,2,10,10,47,Urban,BBA
+98,74,84,74,71,66,5,1,6,9,75,Rural,BBA
+77,77,72,75,97,79,6,6,7,10,31,Urban,BBA
+96,40,73,68,88,63,2,1,7,9,62,Semi-Urban,BBA
+96,35,93,68,80,98,2,3,3,8,56,Semi-Urban,BBA
+52,84,73,69,59,92,8,5,1,9,73,Rural,Banking
+62,55,86,75,88,62,8,9,5,8,97,Urban,BBA
+94,87,82,82,38,63,10,3,5,2,66,Rural,Chartered Accountant (CA)
+65,87,98,69,46,86,10,7,8,5,82,Semi-Urban,Chartered Accountant (CA)
+73,37,45,42,96,78,1,8,9,8,25,Urban,BBA
+86,68,84,45,77,49,8,8,3,1,54,Rural,Chartered Accountant (CA)
+79,77,95,74,76,81,7,3,10,3,84,Urban,Chartered Accountant (CA)
+53,87,78,80,71,77,8,6,6,9,80,Semi-Urban,Chartered Accountant (CA)
+79,36,66,70,89,89,7,5,8,8,57,Semi-Urban,BBA
+55,64,56,92,89,77,3,1,10,9,86,Rural,BBA
+86,50,59,85,80,46,2,10,7,7,16,Semi-Urban,BBA
+91,79,81,68,47,83,9,7,4,2,83,Semi-Urban,Chartered Accountant (CA)
+97,100,83,50,77,52,6,1,1,9,20,Rural,BBA
+54,93,69,65,45,48,2,4,8,5,64,Semi-Urban,Banking
+90,67,86,89,85,73,8,9,7,6,89,Rural,Chartered Accountant (CA)
+61,37,44,97,97,64,5,6,8,9,23,Rural,BBA
+50,45,39,92,91,64,10,9,10,10,99,Semi-Urban,BBA
+73,53,80,96,94,93,5,1,3,7,18,Rural,BBA
+48,68,96,72,57,59,8,5,2,5,75,Urban,Chartered Accountant (CA)
+93,44,95,55,94,96,6,8,1,9,56,Urban,BBA
+100,74,98,98,59,67,10,9,4,5,25,Urban,Chartered Accountant (CA)
+59,57,75,40,94,87,4,9,3,8,98,Rural,BBA
+45,86,77,97,84,87,7,10,9,1,91,Rural,Chartered Accountant (CA)
+51,87,71,88,89,50,1,8,4,9,58,Semi-Urban,BBA
+85,88,61,74,75,45,8,2,10,8,14,Rural,BBA
+96,88,76,53,74,44,10,4,2,10,48,Urban,Chartered Accountant (CA)
+99,60,61,69,94,100,3,2,6,10,2,Semi-Urban,BBA
+90,52,39,42,91,44,3,2,5,10,28,Urban,BBA
+87,90,54,81,88,80,2,6,10,10,54,Semi-Urban,BBA
+49,73,100,79,47,68,7,8,8,10,88,Rural,Chartered Accountant (CA)
+47,80,84,42,38,54,4,7,8,9,61,Semi-Urban,Banking
+71,42,69,52,89,53,4,8,1,8,36,Semi-Urban,BBA
+47,83,78,70,87,94,6,2,7,8,93,Semi-Urban,BBA
+76,81,68,61,78,69,1,7,8,7,42,Semi-Urban,BBA
+87,57,38,46,83,63,4,6,7,8,89,Urban,BBA
+54,99,88,77,93,64,7,10,3,7,37,Urban,Chartered Accountant (CA)
+49,77,94,60,45,73,9,2,5,3,25,Urban,Chartered Accountant (CA)
+74,100,46,77,74,40,10,3,8,10,74,Urban,BBA
+78,92,46,51,35,53,7,2,4,4,65,Semi-Urban,Banking
+90,84,94,86,82,78,6,6,3,10,54,Semi-Urban,BBA
+86,86,40,44,72,99,6,1,6,9,71,Semi-Urban,BBA
+49,77,94,63,45,74,7,8,5,5,27,Rural,Chartered Accountant (CA)
+62,78,86,96,36,68,7,9,2,9,71,Urban,Chartered Accountant (CA)
+69,69,56,43,58,62,5,9,4,4,83,Rural,Banking
+85,69,43,65,77,74,1,1,3,4,65,Semi-Urban,Banking
+70,94,82,92,97,95,7,10,3,7,51,Semi-Urban,Chartered Accountant (CA)
+48,57,70,55,89,96,8,8,6,7,23,Urban,BBA
+94,96,89,60,44,50,8,6,4,2,76,Urban,Chartered Accountant (CA)
+86,91,62,57,76,70,9,10,3,3,85,Urban,Banking
+85,67,41,80,96,40,6,1,4,7,65,Semi-Urban,BBA
+73,97,88,86,88,42,5,10,4,7,85,Rural,BBA
+66,78,100,89,50,63,7,4,4,5,45,Urban,Chartered Accountant (CA)
+57,83,49,92,87,69,8,3,4,7,46,Semi-Urban,BBA
+66,98,45,96,81,95,6,10,4,10,15,Rural,BBA
+100,68,46,90,95,80,8,4,10,7,78,Urban,BBA
+48,65,81,85,92,61,8,2,3,8,63,Semi-Urban,Chartered Accountant (CA)
+91,61,92,78,99,94,4,6,8,7,6,Rural,BBA
+78,75,65,97,89,92,5,4,8,7,25,Rural,BBA
+78,62,83,98,97,79,10,8,3,7,48,Rural,BBA
+79,79,94,55,55,100,3,10,7,1,81,Semi-Urban,Banking
+67,82,49,41,77,43,2,3,7,9,60,Rural,BBA
+89,83,83,81,59,66,7,1,7,8,70,Urban,Chartered Accountant (CA)
+80,93,87,74,96,45,4,5,7,8,68,Semi-Urban,BBA
+93,85,77,65,58,58,5,1,9,8,73,Semi-Urban,Banking
+45,63,38,46,90,87,3,10,6,9,55,Urban,BBA
+72,95,85,46,42,75,10,7,10,8,22,Rural,Chartered Accountant (CA)
+61,90,87,36,63,96,2,10,1,2,92,Semi-Urban,Banking
+82,100,97,35,39,65,6,3,4,5,72,Rural,Banking
+92,63,66,59,97,48,7,4,4,10,10,Rural,BBA
+52,35,80,54,74,99,2,6,7,7,76,Urban,BBA
+74,64,79,58,90,58,1,8,6,9,2,Urban,BBA
+64,41,55,59,95,67,4,7,2,9,66,Semi-Urban,BBA
+59,42,39,100,80,40,4,4,1,10,65,Semi-Urban,BBA
+75,85,75,85,53,70,9,3,6,6,44,Rural,Chartered Accountant (CA)
+85,59,84,35,88,61,4,8,5,7,40,Urban,BBA
+88,91,74,90,97,78,5,7,7,10,17,Rural,BBA
+80,95,94,70,78,43,2,10,4,8,4,Semi-Urban,BBA
+99,52,87,95,84,47,3,4,2,9,21,Urban,BBA
+67,94,90,97,42,56,10,7,9,3,39,Urban,Chartered Accountant (CA)
+52,50,73,45,70,57,7,1,2,10,43,Urban,BBA
+45,41,82,50,82,53,3,2,7,9,40,Semi-Urban,BBA
+55,79,69,61,36,93,6,8,2,8,83,Rural,Banking
+92,83,35,67,69,93,8,5,5,4,83,Rural,Banking
+95,71,43,72,87,52,10,5,7,8,96,Semi-Urban,BBA
+50,69,50,47,45,62,2,3,8,1,78,Semi-Urban,Banking
+84,94,100,60,98,96,10,3,3,10,88,Rural,Chartered Accountant (CA)
+87,40,85,48,92,47,2,6,2,9,85,Semi-Urban,BBA
+80,69,100,90,77,48,8,5,8,5,12,Urban,Chartered Accountant (CA)
+70,88,74,41,74,82,8,9,3,7,100,Rural,BBA
+87,45,88,64,100,40,4,6,10,10,56,Rural,BBA
+45,99,77,94,54,73,7,2,7,8,91,Rural,Chartered Accountant (CA)
+84,45,96,80,82,82,3,6,10,10,10,Urban,BBA
+81,84,96,77,89,83,8,1,2,2,82,Rural,Chartered Accountant (CA)
+51,99,52,42,76,68,7,1,4,10,95,Urban,BBA
+61,72,94,86,63,79,7,8,9,1,95,Semi-Urban,Chartered Accountant (CA)
+98,72,94,70,40,87,7,5,9,8,62,Urban,Chartered Accountant (CA)
+74,92,74,66,99,73,5,10,6,2,96,Urban,Banking
+91,83,61,62,96,55,7,8,3,2,86,Urban,Banking
+61,70,95,83,58,90,10,3,3,6,5,Rural,Chartered Accountant (CA)
+66,66,48,54,56,69,6,1,5,2,62,Rural,Banking
+73,91,81,43,93,87,9,7,7,1,42,Semi-Urban,Chartered Accountant (CA)
+90,87,98,38,35,45,10,1,5,5,18,Semi-Urban,Chartered Accountant (CA)
+64,71,79,93,86,57,9,7,1,9,17,Semi-Urban,Chartered Accountant (CA)
+83,65,72,42,68,48,9,9,7,9,80,Semi-Urban,Banking
+55,96,64,91,80,55,6,2,7,10,9,Urban,BBA
+59,86,100,40,48,80,10,10,2,4,100,Rural,Chartered Accountant (CA)
+59,53,78,64,78,97,5,4,9,9,33,Urban,BBA
+68,82,82,69,67,100,4,5,6,5,63,Urban,Banking
+98,91,86,52,98,92,10,7,8,3,81,Rural,Chartered Accountant (CA)
+63,81,87,61,39,92,10,8,10,1,23,Rural,Chartered Accountant (CA)
+100,99,75,59,68,47,8,4,4,5,90,Rural,Chartered Accountant (CA)
+77,74,88,44,68,48,8,4,10,7,15,Semi-Urban,Chartered Accountant (CA)
+66,98,93,83,86,60,4,6,3,10,69,Semi-Urban,BBA
+61,52,69,82,92,90,2,4,5,8,5,Urban,BBA
+49,67,72,47,83,48,10,5,1,8,0,Rural,BBA
+70,75,37,35,55,50,3,5,9,1,64,Rural,Banking
+76,75,36,41,53,72,6,2,3,5,77,Semi-Urban,Banking
+70,88,73,51,43,66,3,6,4,7,86,Urban,Banking
+93,69,69,43,71,99,8,10,9,6,70,Rural,Banking
+48,95,79,84,84,78,10,7,10,7,92,Rural,Chartered Accountant (CA)
+73,77,87,40,58,95,10,3,4,6,3,Rural,Chartered Accountant (CA)
+84,86,83,63,72,45,2,2,8,7,1,Rural,BBA
+48,84,77,82,53,77,9,8,2,3,17,Semi-Urban,Chartered Accountant (CA)
+78,70,38,63,50,47,7,10,4,9,69,Rural,Banking
+98,58,40,67,82,42,2,6,8,8,87,Rural,BBA
+62,69,94,57,99,62,6,10,2,10,80,Semi-Urban,BBA
+72,84,40,64,90,78,6,10,6,9,40,Semi-Urban,BBA
+46,82,76,45,46,100,9,6,1,7,48,Urban,Chartered Accountant (CA)
+56,92,81,51,73,98,7,5,9,2,52,Semi-Urban,Chartered Accountant (CA)
+62,82,94,77,38,87,8,4,1,10,93,Semi-Urban,Chartered Accountant (CA)
+56,73,44,44,57,82,8,9,8,6,71,Semi-Urban,Banking
+87,66,83,53,86,91,2,6,1,5,65,Semi-Urban,Banking
+89,77,37,68,99,46,3,6,10,8,5,Rural,BBA
+93,72,79,64,71,95,10,9,10,10,76,Urban,Chartered Accountant (CA)
+95,73,62,68,67,89,8,8,10,2,85,Rural,Banking
+57,88,87,86,40,75,9,10,7,3,27,Urban,Chartered Accountant (CA)
+82,68,47,39,94,63,3,6,1,9,30,Urban,BBA
+71,92,36,42,90,59,4,5,7,6,80,Rural,Banking
+55,68,89,38,83,83,3,2,10,7,69,Rural,BBA
+84,78,46,56,61,42,2,5,9,4,94,Semi-Urban,Banking
+61,84,74,45,48,52,8,10,9,7,60,Urban,Banking
+56,87,48,86,95,80,5,8,3,7,14,Urban,BBA
+67,52,48,84,95,75,5,5,2,7,23,Semi-Urban,BBA
+68,97,75,36,62,55,1,6,1,6,97,Rural,Banking
+68,38,75,60,78,97,10,10,9,10,72,Semi-Urban,BBA
+89,72,88,70,45,73,7,1,10,7,97,Urban,Chartered Accountant (CA)
+49,96,99,78,48,83,10,9,1,4,80,Semi-Urban,Chartered Accountant (CA)
+65,89,64,52,78,70,7,7,2,10,91,Urban,BBA
+70,57,63,91,96,98,2,3,1,7,97,Urban,BBA
+92,78,97,83,75,58,2,7,7,10,52,Semi-Urban,BBA
+56,82,54,96,79,47,10,6,3,9,40,Semi-Urban,BBA
+88,62,92,36,89,73,1,4,6,10,25,Urban,BBA
+99,75,96,51,93,53,2,5,7,7,41,Rural,BBA
+94,83,54,49,100,69,9,4,1,8,51,Semi-Urban,BBA
+91,47,100,100,77,64,1,10,3,10,61,Semi-Urban,BBA
+58,88,75,94,43,83,8,3,2,1,90,Urban,Chartered Accountant (CA)
+45,39,78,99,91,95,8,2,3,10,8,Semi-Urban,BBA
+90,42,39,73,74,75,5,1,10,8,74,Semi-Urban,BBA
+69,90,63,48,47,56,1,4,3,10,72,Semi-Urban,Banking
+64,90,86,59,96,56,7,1,10,9,27,Urban,Chartered Accountant (CA)
+63,77,60,41,68,75,6,5,6,5,72,Urban,Banking
+63,77,45,39,92,78,4,1,3,10,78,Rural,BBA
+64,55,81,69,78,98,6,4,5,7,38,Semi-Urban,BBA
+90,74,70,62,98,58,10,6,3,2,72,Urban,Banking
+90,94,97,79,91,76,7,2,1,6,60,Semi-Urban,Chartered Accountant (CA)
+45,82,77,54,52,45,1,1,5,6,81,Semi-Urban,Banking
+57,79,96,64,48,92,10,8,6,3,18,Urban,Chartered Accountant (CA)
+83,89,43,40,35,81,8,7,1,3,98,Rural,Banking
+72,70,51,71,94,100,1,1,1,8,33,Rural,BBA
+59,39,59,65,80,73,9,4,7,10,37,Urban,BBA
+71,77,79,52,66,96,2,9,4,10,89,Urban,Banking
+53,99,36,36,71,41,9,10,8,9,37,Urban,BBA
+79,40,81,57,99,98,9,7,10,7,62,Semi-Urban,BBA
+79,97,54,50,56,75,3,2,4,10,97,Rural,Banking
+74,97,67,35,98,70,5,6,7,8,23,Rural,BBA
+69,37,57,70,91,94,6,9,7,8,42,Urban,BBA
+48,80,42,52,94,84,8,8,5,3,78,Rural,Banking
+78,70,91,38,83,69,7,2,6,10,92,Rural,Chartered Accountant (CA)
+63,41,47,37,74,50,4,3,7,7,31,Semi-Urban,BBA
+73,82,88,50,69,50,7,5,4,8,50,Semi-Urban,Chartered Accountant (CA)
+53,50,47,58,96,96,4,5,6,9,21,Semi-Urban,BBA
+100,78,80,40,42,78,7,7,7,8,0,Rural,Chartered Accountant (CA)
+77,84,88,61,53,67,7,4,1,7,48,Urban,Chartered Accountant (CA)
+98,65,75,62,40,73,9,2,7,1,6,Urban,Chartered Accountant (CA)
+47,72,90,57,36,75,5,10,4,4,93,Semi-Urban,Banking
+50,79,81,64,94,95,8,4,7,3,23,Semi-Urban,Chartered Accountant (CA)
+97,82,43,56,36,66,5,4,10,3,72,Rural,Banking
+91,84,64,69,93,96,1,2,5,4,64,Rural,Banking
+88,79,59,61,85,94,10,7,10,8,78,Semi-Urban,BBA
+86,86,61,49,53,77,3,9,4,4,81,Semi-Urban,Banking
+76,51,74,64,93,67,5,7,3,9,88,Urban,BBA
+78,94,88,55,55,97,1,4,1,10,79,Rural,Banking
+59,74,85,99,47,77,10,1,10,3,14,Urban,Chartered Accountant (CA)
+46,99,94,90,72,96,6,2,3,9,78,Rural,BBA
+50,86,35,52,61,67,8,10,6,10,79,Rural,Banking
+67,91,92,64,86,81,5,3,2,2,71,Semi-Urban,Banking
+75,86,60,39,48,90,2,10,8,7,94,Urban,Banking
+78,93,83,40,46,68,10,4,5,3,46,Semi-Urban,Chartered Accountant (CA)
+94,93,92,44,55,95,10,1,3,9,14,Rural,Chartered Accountant (CA)
+56,74,99,71,98,40,7,4,8,8,88,Semi-Urban,Chartered Accountant (CA)
+67,49,73,94,78,82,4,2,8,7,53,Rural,BBA
+100,52,56,70,87,87,4,8,3,9,7,Semi-Urban,BBA
+72,90,83,77,44,52,9,2,1,6,96,Semi-Urban,Chartered Accountant (CA)
+72,76,94,56,74,42,7,9,4,7,70,Semi-Urban,Chartered Accountant (CA)
+85,37,77,51,87,91,1,7,4,8,63,Urban,BBA
+52,67,59,41,93,72,9,1,7,9,95,Urban,BBA
+52,77,69,56,100,77,5,7,9,9,48,Rural,BBA
+48,99,44,44,51,86,3,5,3,4,67,Semi-Urban,Banking
+55,78,94,96,66,85,7,10,5,10,97,Semi-Urban,Chartered Accountant (CA)
+99,92,77,49,36,46,5,5,8,9,62,Semi-Urban,Banking
+52,92,74,35,99,49,5,7,4,10,36,Rural,BBA
+67,43,89,35,90,78,7,2,10,9,74,Urban,BBA
+55,67,64,39,84,40,10,8,4,2,61,Rural,Banking
+83,98,46,68,61,61,2,2,5,7,67,Semi-Urban,Banking
+92,85,86,86,88,80,10,6,6,7,22,Urban,Chartered Accountant (CA)
+100,67,75,64,81,75,9,8,9,6,56,Rural,Chartered Accountant (CA)
+65,89,47,73,100,74,4,8,1,9,84,Urban,BBA
+100,80,80,78,80,90,10,5,8,1,66,Urban,Chartered Accountant (CA)
+62,87,84,63,89,81,2,7,6,4,83,Semi-Urban,Banking
+70,45,35,77,80,80,10,4,2,9,5,Rural,BBA
+92,58,64,79,77,47,10,8,1,9,69,Urban,BBA
+59,90,89,37,75,49,7,3,8,10,33,Rural,Chartered Accountant (CA)
+66,90,74,90,92,70,6,10,3,9,13,Semi-Urban,BBA
+75,60,47,97,97,50,5,6,4,10,9,Semi-Urban,BBA
+99,96,89,69,99,56,10,6,9,9,10,Urban,Chartered Accountant (CA)
+72,73,88,45,92,92,8,4,4,6,82,Semi-Urban,Chartered Accountant (CA)
+87,75,94,80,74,98,10,7,5,3,65,Semi-Urban,Chartered Accountant (CA)
+82,79,66,88,100,89,1,3,7,8,54,Rural,BBA
+50,63,53,49,91,77,5,3,7,7,19,Semi-Urban,BBA
+49,98,36,43,57,53,6,1,4,8,97,Urban,Banking
+78,56,97,70,95,57,10,1,10,9,24,Rural,BBA
+65,57,80,46,89,52,10,7,5,9,1,Semi-Urban,BBA
+66,93,73,36,48,49,3,8,7,1,67,Semi-Urban,Banking
+94,51,80,78,91,44,7,10,9,9,92,Rural,BBA
+80,65,57,90,80,97,4,4,8,9,70,Semi-Urban,BBA
+57,96,53,46,82,72,5,6,9,5,80,Rural,Banking
+80,84,80,62,45,59,7,6,5,4,75,Rural,Chartered Accountant (CA)
+99,70,92,62,73,41,5,4,9,7,93,Rural,BBA
+57,84,68,99,79,62,2,4,9,8,93,Semi-Urban,BBA
+73,98,92,44,45,46,9,2,6,5,64,Rural,Chartered Accountant (CA)
+87,67,63,57,93,56,1,7,6,7,71,Urban,BBA
+60,92,75,85,55,54,8,2,6,4,30,Semi-Urban,Chartered Accountant (CA)
+91,94,75,84,57,51,7,3,6,8,15,Semi-Urban,Chartered Accountant (CA)
+90,87,80,52,37,45,6,7,6,9,94,Urban,Banking
+68,98,47,60,54,100,3,6,1,9,100,Urban,Banking
+68,79,78,81,91,58,2,3,7,10,39,Semi-Urban,BBA
+71,81,100,77,53,43,10,6,6,2,1,Semi-Urban,Chartered Accountant (CA)
+99,65,72,56,100,86,1,10,8,8,49,Urban,BBA
+45,65,80,83,40,45,10,3,10,9,29,Rural,Chartered Accountant (CA)
+51,97,85,42,35,95,8,3,1,9,54,Urban,Chartered Accountant (CA)
+63,60,77,92,93,85,4,8,9,9,8,Rural,BBA
+54,72,73,64,68,72,10,10,9,7,92,Urban,Banking
+54,83,85,70,50,46,9,10,4,5,91,Semi-Urban,Chartered Accountant (CA)
+56,85,97,74,56,47,10,2,8,5,25,Rural,Chartered Accountant (CA)
+58,37,91,41,73,93,9,3,1,7,24,Semi-Urban,BBA
+87,70,69,80,79,95,7,5,9,7,41,Rural,BBA
+83,69,36,54,81,59,5,1,2,8,23,Urban,BBA
+83,87,92,54,97,71,10,10,3,6,33,Semi-Urban,Chartered Accountant (CA)
+89,81,71,42,39,62,9,10,1,9,98,Rural,Banking
+93,61,66,40,75,75,7,7,6,9,10,Rural,BBA
+47,82,40,41,78,78,6,3,6,2,60,Rural,Banking
+74,58,36,78,74,58,8,2,4,9,49,Semi-Urban,BBA
+64,47,81,42,98,83,4,9,4,8,18,Urban,BBA
+56,86,97,88,44,62,7,8,3,5,75,Semi-Urban,Chartered Accountant (CA)
+58,46,58,79,87,92,1,1,6,10,57,Rural,BBA
+86,74,57,57,83,51,7,5,7,6,98,Urban,Banking
+94,52,82,100,83,81,10,3,3,10,96,Semi-Urban,BBA
+65,61,75,35,85,55,3,4,7,7,14,Urban,BBA
+69,89,36,53,66,62,5,7,9,9,98,Urban,Banking
+82,70,87,73,45,95,10,8,5,2,73,Semi-Urban,Chartered Accountant (CA)
+66,38,93,68,98,97,2,2,2,8,30,Semi-Urban,BBA
+63,84,69,83,80,68,6,4,5,8,83,Rural,BBA
+52,53,65,66,89,78,3,3,10,10,91,Semi-Urban,BBA
+84,77,85,84,95,78,9,3,8,10,51,Urban,Chartered Accountant (CA)
+95,40,76,50,79,42,6,8,4,8,6,Rural,BBA
+73,86,37,55,87,71,7,1,9,2,88,Urban,Banking
+73,96,49,53,49,78,3,8,8,3,94,Urban,Banking
+52,35,91,56,92,66,7,7,6,9,71,Semi-Urban,BBA
+99,49,94,50,81,63,3,9,5,7,77,Urban,BBA
+79,84,64,50,86,43,10,8,3,10,38,Semi-Urban,BBA
+47,97,54,51,93,93,10,7,6,2,66,Urban,Banking
+94,45,83,69,91,67,2,9,1,9,21,Rural,BBA
+95,77,99,96,97,69,10,10,6,8,50,Rural,Chartered Accountant (CA)
+51,78,89,73,93,81,9,2,5,10,88,Urban,Chartered Accountant (CA)
+98,91,96,37,64,94,3,2,7,8,72,Urban,Banking
+77,55,44,73,81,61,4,9,9,7,70,Rural,BBA
+81,98,94,59,56,93,7,6,4,6,34,Rural,Chartered Accountant (CA)
+77,47,90,47,84,95,9,9,2,8,97,Rural,BBA
+68,99,58,41,58,48,2,1,8,10,85,Urban,Banking
+92,73,87,97,53,72,10,1,2,5,34,Rural,Chartered Accountant (CA)
+78,79,67,65,98,81,6,2,8,4,82,Semi-Urban,Banking
+84,35,54,56,88,52,9,1,5,10,48,Urban,BBA
+75,98,85,93,89,92,10,1,7,8,14,Urban,Chartered Accountant (CA)
+98,92,56,93,78,76,2,4,1,9,56,Urban,BBA
+100,70,50,57,43,53,7,9,5,10,99,Semi-Urban,Banking
+96,72,37,59,96,70,6,9,10,9,68,Urban,BBA
+54,80,78,67,70,64,7,6,2,4,0,Rural,Chartered Accountant (CA)
+89,84,95,70,38,82,9,7,3,7,7,Rural,Chartered Accountant (CA)
+89,92,37,46,51,93,6,7,7,10,99,Urban,Banking
+70,80,41,52,55,91,8,4,2,5,82,Rural,Banking
+51,81,88,49,92,72,3,10,2,1,64,Rural,Banking
+60,77,91,55,88,54,5,1,4,1,91,Rural,Banking
+65,79,79,69,86,85,2,9,10,9,76,Semi-Urban,BBA
+92,51,60,56,75,85,7,10,10,7,4,Semi-Urban,BBA
+79,87,76,38,94,84,8,6,2,2,81,Urban,Chartered Accountant (CA)
+54,84,76,74,48,75,10,1,5,10,9,Rural,Chartered Accountant (CA)
+85,70,97,57,100,57,5,10,1,7,74,Rural,BBA
+68,89,90,65,90,96,10,4,8,1,1,Semi-Urban,Chartered Accountant (CA)
+82,100,45,52,44,52,8,7,1,9,90,Urban,Banking
+96,71,71,98,93,96,8,10,6,10,42,Semi-Urban,BBA
+93,59,70,81,93,60,4,8,5,8,80,Rural,BBA
+56,99,77,80,94,100,1,7,9,9,2,Rural,BBA
+74,38,55,35,94,73,7,3,2,9,91,Urban,BBA
+68,58,37,93,92,48,8,2,7,8,91,Urban,BBA
+77,92,97,93,64,64,9,1,3,10,55,Semi-Urban,Chartered Accountant (CA)
+46,87,75,57,95,62,2,2,5,7,56,Semi-Urban,BBA
+45,82,83,74,96,54,5,8,7,9,33,Semi-Urban,BBA
+86,37,68,77,71,51,7,1,1,10,44,Urban,BBA
+58,97,90,96,62,68,8,7,6,1,42,Rural,Chartered Accountant (CA)
+56,48,84,59,89,90,10,10,7,10,9,Urban,BBA
+91,60,85,90,85,47,9,2,2,7,42,Rural,BBA
+66,78,69,63,40,91,5,9,5,10,63,Rural,Banking
+84,84,94,48,45,66,6,5,6,5,79,Urban,Banking
+77,86,58,41,48,89,8,3,6,2,76,Semi-Urban,Banking
+94,40,72,88,94,66,3,3,10,7,60,Semi-Urban,BBA
+59,82,80,92,63,58,10,7,1,1,16,Semi-Urban,Chartered Accountant (CA)
+74,62,67,47,78,76,6,4,8,9,40,Semi-Urban,BBA
+51,70,60,61,58,70,7,1,1,1,97,Semi-Urban,Banking
+85,39,35,37,70,74,3,9,4,8,96,Urban,BBA
+93,71,92,49,54,94,4,2,9,8,91,Urban,Banking
+53,81,84,66,88,78,5,10,10,7,90,Rural,BBA
+91,61,62,65,81,46,8,10,7,9,6,Urban,BBA
+95,92,35,63,56,71,8,8,2,3,70,Urban,Banking
+66,96,90,42,96,53,6,8,6,4,90,Semi-Urban,Banking
+73,94,93,39,71,70,10,6,1,4,40,Rural,Chartered Accountant (CA)
+49,49,35,49,94,87,6,7,7,8,85,Rural,BBA
+86,90,79,86,57,68,9,2,3,1,7,Rural,Chartered Accountant (CA)
+99,45,100,62,90,67,9,8,2,9,75,Urban,BBA
+95,86,90,92,84,76,7,9,3,1,72,Semi-Urban,Chartered Accountant (CA)
+67,62,37,72,98,93,4,8,5,7,92,Urban,BBA
+47,70,56,42,95,53,7,4,3,8,79,Urban,BBA
+87,56,53,52,99,59,1,5,8,10,17,Urban,BBA
+92,60,71,86,46,77,2,4,8,1,94,Semi-Urban,Economics / Finance
+61,81,88,92,96,78,3,7,4,1,48,Semi-Urban,Economics / Finance
+93,91,98,97,82,80,1,2,3,5,29,Urban,Economics / Finance
+59,73,82,62,70,62,6,8,6,10,69,Semi-Urban,BBA
+87,50,100,100,80,60,10,10,2,10,83,Urban,BBA
+86,70,83,61,87,88,3,6,1,10,45,Urban,BBA
+79,100,56,73,78,41,5,10,10,1,66,Urban,Economics / Finance
+95,62,87,86,59,96,9,5,5,2,53,Semi-Urban,Economics / Finance
+45,86,44,77,45,63,4,1,1,6,17,Urban,Economics / Finance
+52,86,86,68,82,72,8,9,7,9,49,Urban,Chartered Accountant (CA)
+66,65,39,52,40,81,2,8,5,10,66,Urban,Banking
+86,66,100,92,45,86,7,1,9,8,64,Semi-Urban,Chartered Accountant (CA)
+65,92,48,88,75,55,3,1,8,2,33,Urban,Economics / Finance
+80,55,35,61,85,50,8,6,3,7,26,Urban,BBA
+91,74,38,58,76,94,10,10,2,8,7,Semi-Urban,BBA
+53,85,48,90,45,69,3,5,7,2,23,Semi-Urban,Economics / Finance
+74,58,63,76,96,66,2,9,8,9,72,Urban,BBA
+67,92,66,70,66,98,7,2,10,4,26,Semi-Urban,Economics / Finance
+83,66,36,76,72,94,7,2,2,4,69,Semi-Urban,Economics / Finance
+92,91,40,80,59,73,9,4,3,1,64,Semi-Urban,Economics / Finance
+61,68,70,47,93,64,7,5,5,6,64,Semi-Urban,Banking
+65,83,70,71,76,74,5,6,5,8,68,Semi-Urban,BBA
+75,64,85,70,95,66,6,3,10,4,90,Urban,Economics / Finance
+71,81,40,60,58,91,7,7,10,2,86,Urban,Banking
+98,97,40,81,89,88,9,3,6,3,27,Semi-Urban,Economics / Finance
+81,89,96,58,82,55,7,9,7,6,79,Urban,Chartered Accountant (CA)
+48,94,60,72,96,65,3,7,1,8,7,Urban,BBA
+100,69,40,67,88,71,3,8,7,7,44,Rural,BBA
+97,92,58,45,78,54,10,6,2,8,44,Rural,BBA
+89,94,77,78,72,82,2,2,7,9,7,Semi-Urban,BBA
+74,86,79,72,70,56,5,10,3,1,17,Rural,Economics / Finance
+64,76,83,83,41,48,7,5,3,8,95,Rural,Chartered Accountant (CA)
+80,77,42,70,82,85,7,10,7,8,22,Urban,BBA
+56,87,97,85,92,66,7,7,2,8,86,Urban,Chartered Accountant (CA)
+77,71,86,97,41,69,9,5,5,2,45,Semi-Urban,Chartered Accountant (CA)
+52,86,63,73,61,92,10,4,7,4,89,Rural,Economics / Finance
+78,71,93,63,65,41,9,6,3,10,68,Urban,Chartered Accountant (CA)
+97,82,81,76,38,88,2,2,10,5,96,Semi-Urban,Economics / Finance
+47,93,45,69,84,99,6,3,6,7,12,Rural,BBA
+90,68,66,99,41,66,3,6,8,5,48,Semi-Urban,Economics / Finance
+75,93,53,62,47,91,10,9,7,2,85,Urban,Banking
+68,96,48,83,85,44,3,3,1,8,100,Urban,BBA
+59,91,84,93,41,86,9,5,7,8,7,Semi-Urban,Chartered Accountant (CA)
+83,99,78,80,47,76,10,7,6,4,18,Semi-Urban,Chartered Accountant (CA)
+70,94,68,67,44,81,10,10,9,2,89,Rural,Banking
+56,72,76,70,50,40,3,7,3,6,58,Semi-Urban,Economics / Finance
+75,84,58,80,42,52,3,2,9,6,57,Rural,Economics / Finance
+65,99,100,91,76,82,10,3,8,10,7,Urban,Chartered Accountant (CA)
+98,83,55,91,75,56,3,6,5,4,95,Urban,Economics / Finance
+88,84,89,44,72,88,8,2,3,8,20,Rural,Chartered Accountant (CA)
+67,66,67,51,76,56,10,2,4,9,60,Rural,BBA
+56,87,67,90,62,83,7,7,2,1,3,Semi-Urban,Economics / Finance
+93,63,89,71,40,83,8,9,8,1,13,Urban,Economics / Finance
+57,96,48,73,39,51,10,1,5,1,40,Semi-Urban,Economics / Finance
+54,71,53,75,50,100,3,4,9,4,63,Semi-Urban,Economics / Finance
+68,67,58,84,86,46,6,9,8,2,44,Urban,Economics / Finance
+67,98,42,77,42,68,1,2,5,1,68,Rural,Economics / Finance
+94,100,97,56,45,68,10,3,8,3,73,Semi-Urban,Chartered Accountant (CA)
+67,99,91,49,94,93,5,2,2,7,85,Semi-Urban,BBA
+89,88,93,93,56,83,2,9,1,6,55,Rural,Economics / Finance
+91,60,79,55,77,61,10,7,10,10,44,Rural,BBA
+92,81,84,57,85,77,9,5,9,4,24,Rural,Chartered Accountant (CA)
+87,62,98,79,90,87,8,7,9,3,38,Urban,Economics / Finance
+76,82,65,89,35,66,5,5,3,2,45,Rural,Economics / Finance
+52,45,54,42,72,45,2,10,10,9,54,Semi-Urban,BBA
+96,38,38,83,86,73,6,8,6,9,54,Urban,BBA
+100,100,100,77,72,57,6,8,6,9,21,Rural,BBA
+69,65,55,72,86,58,10,5,3,2,78,Semi-Urban,Economics / Finance
+52,80,69,77,64,48,1,3,2,8,88,Semi-Urban,Economics / Finance
+88,77,72,100,74,61,3,4,7,9,42,Semi-Urban,BBA
+47,73,41,89,42,71,3,6,9,10,77,Urban,Economics / Finance
+64,38,53,63,98,92,1,8,1,9,32,Semi-Urban,BBA
+98,85,40,93,88,56,10,8,9,2,19,Semi-Urban,Economics / Finance
+94,89,82,92,76,49,5,6,7,4,2,Semi-Urban,Economics / Finance
+54,84,38,97,90,88,6,1,9,1,46,Rural,Economics / Finance
+69,70,66,100,76,89,9,7,5,5,88,Rural,Economics / Finance
+61,66,39,43,68,84,1,8,6,2,98,Urban,Banking
+94,93,96,45,57,94,10,5,10,6,50,Semi-Urban,Chartered Accountant (CA)
+68,83,67,61,79,70,6,8,8,10,64,Rural,BBA
+77,91,59,73,67,68,10,2,8,8,10,Urban,Economics / Finance
+56,95,82,84,96,81,5,5,6,6,98,Rural,Economics / Finance
+80,77,51,78,97,62,7,4,10,2,9,Semi-Urban,Economics / Finance
+51,74,50,38,44,90,4,2,4,7,76,Urban,Banking
+54,72,66,88,91,82,9,9,6,6,35,Urban,Economics / Finance
+83,73,47,100,68,99,10,2,4,9,68,Rural,Economics / Finance
+49,77,42,97,69,46,10,1,6,8,49,Rural,Economics / Finance
+45,72,72,55,57,85,5,8,2,6,68,Semi-Urban,Banking
+57,55,95,72,74,66,10,10,2,10,19,Rural,BBA
+54,74,80,76,52,93,3,8,3,2,12,Urban,Economics / Finance
+65,69,88,84,78,60,4,10,9,4,23,Urban,Economics / Finance
+67,99,64,65,81,55,3,5,5,10,57,Semi-Urban,BBA
+48,46,51,63,70,79,3,9,7,8,54,Semi-Urban,BBA
+73,79,62,90,63,83,4,5,2,4,9,Rural,Economics / Finance
+88,61,69,84,36,56,8,9,7,3,15,Urban,Economics / Finance
+54,97,77,85,37,41,10,3,5,4,48,Urban,Chartered Accountant (CA)
+56,76,75,91,54,69,10,7,3,10,98,Rural,Chartered Accountant (CA)
+98,83,64,37,46,86,5,4,8,9,63,Rural,Banking
+93,76,79,55,63,67,8,8,10,4,70,Rural,Chartered Accountant (CA)
+69,77,42,97,97,45,10,10,1,4,20,Rural,Economics / Finance
+89,92,59,90,43,88,4,5,4,4,56,Urban,Economics / Finance
+74,49,57,46,86,80,9,10,8,8,22,Rural,BBA
+71,38,63,51,83,58,3,10,1,8,43,Semi-Urban,BBA
+98,75,91,90,66,70,1,10,10,2,98,Urban,Economics / Finance
+100,91,83,42,97,57,7,7,8,9,77,Rural,Chartered Accountant (CA)
+97,80,76,98,87,46,10,7,7,10,35,Urban,Chartered Accountant (CA)
+47,54,87,86,95,62,7,6,4,10,95,Semi-Urban,BBA
+91,66,85,90,48,55,2,1,10,2,81,Rural,Economics / Finance
+56,84,75,89,54,67,2,3,2,1,66,Semi-Urban,Economics / Finance
+47,72,74,53,74,92,7,4,3,6,88,Urban,Banking
+47,71,52,80,39,82,9,1,9,10,32,Urban,Economics / Finance
+61,68,96,68,53,91,2,1,8,7,65,Urban,Banking
+86,85,83,63,64,74,9,4,1,6,16,Urban,Chartered Accountant (CA)
+61,68,63,40,35,94,4,7,4,4,83,Semi-Urban,Banking
+52,100,61,89,88,85,4,5,1,2,86,Rural,Economics / Finance
+70,86,83,71,96,54,2,1,8,4,60,Rural,Economics / Finance
+81,72,36,37,77,49,3,9,8,6,95,Semi-Urban,Banking
+55,78,64,58,80,43,2,6,6,10,18,Urban,BBA
+98,78,69,85,85,78,5,4,6,8,59,Rural,BBA
+94,89,46,84,96,44,10,9,8,8,34,Urban,BBA
+88,80,87,35,45,89,9,6,7,5,24,Semi-Urban,Chartered Accountant (CA)
+89,53,87,89,83,81,4,8,6,7,60,Semi-Urban,BBA
+58,64,47,79,74,55,6,3,10,8,28,Rural,BBA
+46,37,49,66,84,86,4,3,7,8,7,Semi-Urban,BBA
+54,94,59,76,81,71,8,6,2,10,72,Urban,BBA
+85,50,83,50,72,44,7,8,1,10,83,Urban,BBA
+49,66,37,96,47,45,5,7,9,7,21,Urban,Economics / Finance
+76,76,86,88,96,60,10,3,6,1,38,Urban,Chartered Accountant (CA)
+89,80,47,86,43,96,5,7,6,6,94,Semi-Urban,Economics / Finance
+57,78,74,77,96,82,10,3,5,1,64,Urban,Economics / Finance
+64,75,57,92,77,80,1,7,8,2,9,Urban,Economics / Finance
+56,80,51,92,72,45,4,10,10,10,57,Urban,BBA
+58,39,54,85,80,54,3,3,7,9,10,Urban,BBA
+93,78,47,42,97,61,6,10,7,8,94,Urban,BBA
+54,81,95,80,38,70,4,9,9,3,58,Urban,Economics / Finance
+72,63,52,96,40,55,5,1,6,7,20,Rural,Economics / Finance
+82,62,78,73,76,81,9,7,3,1,76,Rural,Economics / Finance
+56,74,49,93,46,99,8,10,7,2,28,Urban,Economics / Finance
+46,88,93,67,56,86,6,8,1,5,93,Semi-Urban,Banking
+95,75,36,77,66,51,7,2,7,5,57,Rural,Economics / Finance
+69,69,79,41,66,92,5,9,4,6,76,Semi-Urban,Banking
+66,95,43,85,36,84,8,1,8,5,88,Urban,Economics / Finance
+65,80,46,66,73,74,1,7,7,10,34,Semi-Urban,BBA
+48,96,43,63,40,83,9,3,4,9,99,Urban,Banking
+96,91,49,98,41,59,3,6,3,7,64,Rural,Economics / Finance
+57,98,54,93,56,40,8,9,1,4,69,Semi-Urban,Economics / Finance
+77,100,50,89,70,47,7,5,7,8,2,Semi-Urban,BBA
+80,64,49,92,62,70,10,1,2,5,8,Semi-Urban,Economics / Finance
+45,72,40,82,78,54,7,2,4,2,93,Rural,Economics / Finance
+46,84,37,38,89,91,7,4,3,8,66,Rural,BBA
+52,52,63,80,70,42,6,9,10,8,83,Semi-Urban,BBA
+45,38,82,52,79,87,3,4,3,8,93,Rural,BBA
+72,91,88,99,81,95,10,6,4,6,33,Semi-Urban,Chartered Accountant (CA)
+86,69,66,88,79,87,6,5,1,2,15,Urban,Economics / Finance
+88,53,63,88,87,42,2,2,2,10,99,Rural,BBA
+100,97,38,45,37,66,2,8,6,2,75,Rural,Banking
+80,74,49,91,48,54,5,3,9,2,17,Urban,Economics / Finance
+55,72,93,100,75,63,2,5,5,6,3,Urban,Economics / Finance
+89,69,40,71,70,59,8,6,5,5,62,Rural,Economics / Finance
+87,53,52,51,75,72,4,7,2,8,76,Semi-Urban,BBA
+47,73,55,71,36,45,4,5,5,2,39,Urban,Economics / Finance
+83,82,100,49,56,59,9,8,8,2,42,Semi-Urban,Chartered Accountant (CA)
+86,64,43,75,85,96,9,5,6,7,25,Semi-Urban,BBA
+97,95,67,79,74,63,6,3,8,7,72,Rural,BBA
+50,81,83,66,88,75,9,3,2,3,36,Semi-Urban,Chartered Accountant (CA)
+88,83,85,39,92,85,7,9,1,8,55,Semi-Urban,Chartered Accountant (CA)
+80,93,36,64,92,67,1,4,8,5,88,Rural,Banking
+86,95,77,60,67,83,1,1,4,9,71,Rural,Banking
+68,75,94,66,81,60,10,7,6,9,1,Semi-Urban,Chartered Accountant (CA)
+60,90,87,83,97,55,8,6,2,7,47,Semi-Urban,Chartered Accountant (CA)
+97,87,98,35,61,56,9,9,10,10,56,Rural,Chartered Accountant (CA)
+82,100,79,57,54,75,10,7,6,10,21,Rural,Chartered Accountant (CA)
+76,97,84,77,53,88,9,5,2,6,34,Urban,Chartered Accountant (CA)
+79,72,96,99,85,69,4,10,2,1,100,Rural,Economics / Finance
+94,72,42,40,40,86,6,3,9,4,99,Semi-Urban,Banking
+76,70,58,77,80,86,5,4,10,6,49,Urban,Economics / Finance
+50,89,100,52,63,92,1,3,4,4,81,Semi-Urban,Banking
+52,83,97,66,53,75,2,6,7,10,66,Urban,Banking
+94,80,54,47,51,68,6,7,3,3,97,Rural,Banking
+50,73,39,74,55,98,9,4,8,3,85,Semi-Urban,Economics / Finance
+65,90,92,52,73,89,1,8,9,7,83,Rural,BBA
+48,64,96,91,71,94,8,5,1,4,2,Rural,Economics / Finance
+91,76,39,82,85,51,10,5,2,3,13,Urban,Economics / Finance
+93,86,60,81,37,41,7,9,6,5,80,Urban,Economics / Finance
+78,68,53,40,64,67,7,7,10,4,66,Rural,Banking
+79,86,83,57,84,56,9,2,5,5,12,Rural,Chartered Accountant (CA)
+58,63,65,62,84,75,3,3,4,8,75,Urban,BBA
+55,89,43,48,55,87,10,5,1,9,66,Semi-Urban,Banking
+51,81,59,84,67,49,6,3,3,7,3,Rural,Economics / Finance
+89,78,42,42,79,50,9,1,9,1,94,Urban,Banking
+99,90,78,87,69,78,2,2,9,6,67,Rural,Economics / Finance
+84,67,89,52,46,49,5,1,9,10,78,Semi-Urban,Banking
+99,80,75,39,78,55,4,3,5,10,25,Rural,BBA
+49,90,84,70,58,54,5,8,6,1,68,Rural,Economics / Finance
+61,71,88,57,91,90,8,10,3,9,24,Rural,Chartered Accountant (CA)
+69,85,69,84,49,63,1,4,7,1,53,Semi-Urban,Economics / Finance
+74,79,43,89,86,52,1,5,7,3,69,Rural,Economics / Finance
+95,91,89,76,86,100,3,1,9,8,47,Semi-Urban,BBA
+91,92,52,46,100,41,6,4,6,8,41,Urban,BBA
+76,66,89,74,62,56,7,7,10,4,57,Urban,Chartered Accountant (CA)
+88,66,99,81,47,49,2,4,6,6,26,Semi-Urban,Economics / Finance
+53,73,35,45,35,66,1,3,1,7,65,Rural,Banking
+85,93,59,51,53,57,2,3,10,7,85,Urban,Banking
+76,93,76,96,53,87,5,9,3,8,88,Rural,Economics / Finance
+64,69,73,81,39,88,5,1,6,8,6,Semi-Urban,Economics / Finance
+74,98,91,62,60,73,1,6,4,7,66,Semi-Urban,Banking
+66,84,54,96,77,44,8,2,9,7,70,Urban,BBA
+71,62,71,53,85,52,6,1,10,9,24,Semi-Urban,BBA
+55,61,74,78,91,87,8,7,4,3,54,Rural,Economics / Finance
+79,48,65,45,70,49,8,5,8,9,99,Semi-Urban,BBA
+85,79,50,53,71,82,5,10,8,7,33,Semi-Urban,BBA
+67,54,88,92,93,59,7,9,1,10,90,Urban,BBA
+76,75,55,58,50,71,3,10,3,3,81,Rural,Banking
+94,89,72,54,36,78,5,10,3,2,66,Semi-Urban,Banking
+86,74,43,36,62,42,4,7,6,6,73,Urban,Banking
+52,98,75,74,61,78,7,5,8,4,36,Rural,Chartered Accountant (CA)
+78,100,44,86,76,99,1,2,1,2,35,Semi-Urban,Economics / Finance
+93,70,37,78,50,99,10,3,10,5,24,Semi-Urban,Economics / Finance
+90,78,42,68,75,85,1,3,4,6,90,Urban,Banking
+87,81,53,81,39,82,4,4,9,7,31,Urban,Economics / Finance
+68,78,55,56,92,81,2,5,9,3,99,Rural,Banking
+57,95,45,63,59,53,6,9,6,9,60,Rural,Banking
+82,95,38,39,94,52,8,10,1,8,81,Rural,BBA
+51,65,82,76,64,92,4,3,3,3,86,Urban,Economics / Finance
+84,84,64,53,84,93,3,6,4,10,14,Semi-Urban,BBA
+63,87,91,43,63,46,8,9,1,7,82,Urban,Chartered Accountant (CA)
+56,81,44,58,84,43,5,10,6,7,42,Urban,BBA
+90,70,40,46,93,40,2,1,9,7,90,Rural,BBA
+75,66,95,88,92,60,4,8,5,2,54,Rural,Economics / Finance
+83,77,65,37,38,95,6,9,5,9,99,Rural,Banking
+80,80,95,76,41,69,2,4,8,9,4,Semi-Urban,Economics / Finance
+88,66,74,91,45,79,8,2,4,6,71,Rural,Economics / Finance
+82,50,61,62,100,84,1,2,3,9,57,Rural,BBA
+49,39,56,68,99,98,1,3,1,9,73,Rural,BBA
+61,68,42,79,94,95,6,5,6,1,49,Urban,Economics / Finance
+84,80,86,100,55,63,9,5,2,4,74,Semi-Urban,Chartered Accountant (CA)
+76,62,79,62,99,45,10,1,5,7,87,Rural,BBA
+54,71,40,40,62,77,9,9,10,7,98,Rural,Banking
+82,90,52,99,87,94,9,5,1,3,95,Rural,Economics / Finance
+54,96,71,81,83,63,2,10,10,7,6,Semi-Urban,BBA
+85,36,64,54,90,49,8,9,2,7,27,Rural,BBA
+60,73,99,90,74,85,7,6,7,10,83,Urban,Chartered Accountant (CA)
+56,89,72,77,87,66,3,5,4,3,32,Rural,Economics / Finance
+92,52,57,89,76,42,7,7,4,7,87,Semi-Urban,BBA
+69,75,71,89,43,84,3,4,9,2,19,Rural,Economics / Finance
+75,64,76,72,100,44,10,6,8,9,84,Rural,BBA
+48,78,85,72,75,97,3,2,2,6,85,Urban,Economics / Finance
+57,73,61,66,98,70,1,10,10,2,75,Urban,Banking
+57,70,95,92,49,68,10,5,5,10,89,Semi-Urban,Chartered Accountant (CA)
+52,88,42,47,63,52,10,7,8,10,86,Semi-Urban,Banking
+60,73,92,74,48,57,1,1,1,6,100,Rural,Economics / Finance
+59,55,100,93,82,64,9,4,2,10,51,Semi-Urban,BBA
+78,99,94,42,99,44,9,1,10,7,61,Urban,Chartered Accountant (CA)
+65,87,79,62,87,48,8,10,7,6,94,Rural,Chartered Accountant (CA)
+84,73,91,97,90,61,2,10,2,7,17,Semi-Urban,BBA
+78,88,65,56,48,44,1,2,3,7,89,Semi-Urban,Banking
+88,83,99,38,43,75,3,10,8,9,100,Rural,Banking
+64,92,74,100,47,66,5,7,5,3,98,Semi-Urban,Economics / Finance
+70,61,60,49,84,100,6,4,4,9,41,Rural,BBA
+85,67,94,98,96,78,7,2,7,7,46,Semi-Urban,Chartered Accountant (CA)
+70,92,85,86,50,87,1,7,3,4,82,Semi-Urban,Economics / Finance
+89,67,44,81,73,97,8,3,9,2,14,Rural,Economics / Finance
+70,75,78,56,71,93,5,4,8,2,62,Semi-Urban,Banking
+57,61,51,91,52,55,3,6,8,7,55,Urban,Economics / Finance
+98,78,80,66,82,100,2,6,4,5,100,Semi-Urban,Banking
+57,99,97,59,57,69,1,7,6,1,96,Semi-Urban,Banking
+58,82,75,89,95,41,2,4,2,5,75,Rural,Economics / Finance
+46,99,100,86,78,73,9,1,1,10,44,Urban,Chartered Accountant (CA)
+58,97,88,72,43,100,9,5,4,1,21,Rural,Chartered Accountant (CA)
+59,80,99,40,74,74,1,7,4,5,81,Semi-Urban,Banking
+51,90,66,57,88,86,9,6,5,6,89,Urban,Banking
+53,91,74,96,77,96,8,8,8,8,9,Urban,BBA
+99,78,82,61,64,85,7,8,3,8,67,Urban,Chartered Accountant (CA)
+80,75,61,75,39,96,10,5,9,2,74,Rural,Economics / Finance
+93,97,97,44,39,70,9,5,1,1,44,Urban,Chartered Accountant (CA)
+57,79,69,36,81,42,6,10,4,2,78,Urban,Banking
+45,97,90,66,100,71,9,4,4,7,50,Semi-Urban,Chartered Accountant (CA)
+82,62,97,73,98,99,4,6,10,7,57,Urban,BBA
+76,63,41,92,94,90,2,2,5,9,33,Rural,BBA
+68,62,80,85,40,77,6,5,4,9,10,Semi-Urban,Economics / Finance
+54,69,60,78,38,49,9,7,10,9,93,Semi-Urban,Economics / Finance
+45,70,55,66,97,57,5,5,2,8,45,Semi-Urban,BBA
+100,79,91,56,68,48,2,6,10,4,95,Semi-Urban,Banking
+74,82,74,50,98,47,5,6,3,8,99,Urban,BBA
+100,89,46,71,86,58,6,4,4,7,94,Urban,BBA
+76,55,87,63,82,61,1,3,6,7,86,Semi-Urban,BBA
+95,66,96,41,56,85,9,5,3,6,83,Semi-Urban,Chartered Accountant (CA)
+86,87,91,44,74,89,4,6,7,8,92,Urban,BBA
+49,61,38,79,81,63,10,1,3,2,15,Rural,Economics / Finance
+87,62,53,89,70,82,7,4,9,6,65,Urban,Economics / Finance
+82,42,92,83,98,89,1,10,7,8,30,Rural,BBA
+92,64,63,90,100,62,5,6,7,9,6,Rural,BBA
+88,83,96,93,47,84,8,7,4,3,7,Urban,Chartered Accountant (CA)
+86,98,73,42,96,57,7,4,2,9,20,Semi-Urban,BBA
+55,84,95,70,79,66,10,2,8,7,21,Rural,Chartered Accountant (CA)
+53,94,76,93,74,78,7,5,2,10,28,Urban,Chartered Accountant (CA)
+77,97,97,72,100,51,1,1,1,4,27,Urban,Economics / Finance
+58,93,83,79,40,90,4,5,4,4,57,Urban,Economics / Finance
+84,100,65,97,90,51,9,7,1,8,61,Urban,BBA
+91,94,93,36,50,61,10,5,7,8,87,Rural,Chartered Accountant (CA)
+81,83,73,49,89,88,3,8,9,3,93,Semi-Urban,Banking
+63,89,38,46,62,93,10,10,8,1,74,Rural,Banking
+75,72,43,40,86,42,3,2,4,9,70,Semi-Urban,BBA
+89,80,99,35,91,46,3,4,7,9,46,Urban,BBA
+82,71,46,54,64,49,7,5,2,3,93,Semi-Urban,Banking
+66,63,38,84,38,44,3,9,7,9,30,Semi-Urban,Economics / Finance
+50,48,35,42,78,98,3,7,7,9,74,Rural,BBA
+48,96,98,84,53,82,2,6,3,2,72,Urban,Economics / Finance
+73,39,79,98,98,82,4,3,10,9,67,Rural,BBA
+49,41,76,39,81,87,2,8,5,8,23,Urban,BBA
+59,87,65,85,81,78,1,5,9,2,56,Semi-Urban,Economics / Finance
+51,87,44,73,92,82,10,3,5,6,8,Semi-Urban,Economics / Finance
+74,92,56,74,62,85,5,1,4,6,46,Urban,Economics / Finance
+94,95,44,74,92,64,1,9,5,4,9,Semi-Urban,Economics / Finance
+69,66,76,79,55,84,10,5,1,9,2,Urban,Chartered Accountant (CA)
+97,62,84,73,36,100,5,5,3,2,18,Urban,Economics / Finance
+71,75,47,100,37,50,5,2,3,8,63,Semi-Urban,Economics / Finance
+56,52,52,51,73,61,6,5,3,8,18,Semi-Urban,BBA
+72,82,69,93,51,87,2,7,9,10,51,Rural,Economics / Finance
+47,65,81,78,51,65,1,8,3,7,89,Semi-Urban,Economics / Finance
+60,96,40,99,52,94,3,9,3,10,83,Rural,Economics / Finance
+76,71,38,47,92,41,9,9,10,10,21,Rural,BBA
+45,93,94,83,95,91,7,5,5,8,49,Rural,Chartered Accountant (CA)
+52,75,59,41,95,72,5,6,5,7,91,Urban,BBA
+96,80,75,36,83,70,4,6,10,8,67,Semi-Urban,BBA
+53,72,60,77,87,66,7,10,9,1,10,Semi-Urban,Economics / Finance
+64,66,62,91,53,70,4,5,8,9,50,Rural,Economics / Finance
+69,80,78,100,62,95,5,3,8,8,49,Rural,Economics / Finance
+67,68,43,93,100,61,3,3,10,2,77,Urban,Economics / Finance
+72,66,46,96,37,45,5,4,10,6,83,Urban,Economics / Finance
+93,99,65,62,46,55,1,3,4,10,97,Urban,Banking
+47,65,86,99,39,44,2,1,5,5,70,Semi-Urban,Economics / Finance
+86,100,95,94,48,95,5,5,9,2,73,Rural,Economics / Finance
+62,39,51,90,72,98,6,5,5,8,93,Urban,BBA
+93,97,44,81,58,96,9,2,9,8,45,Urban,Economics / Finance
+92,100,44,77,59,85,7,8,5,3,82,Rural,Economics / Finance
+99,50,73,40,86,64,8,3,3,9,92,Urban,BBA
+70,64,69,87,67,45,10,4,1,10,93,Urban,Economics / Finance
+54,98,63,52,36,64,5,3,6,9,90,Urban,Banking
+64,79,99,100,40,46,3,4,2,7,40,Rural,Economics / Finance
+61,97,41,61,73,69,7,4,7,10,46,Rural,BBA
+91,93,48,76,95,98,8,4,9,6,83,Urban,Economics / Finance
+72,83,57,88,57,43,4,1,2,3,62,Urban,Economics / Finance
+81,94,56,43,49,93,3,3,5,6,99,Urban,Banking
+83,79,91,74,98,49,10,2,6,5,64,Semi-Urban,Chartered Accountant (CA)
+48,74,41,72,66,44,10,3,8,4,63,Urban,Economics / Finance
+93,82,89,65,60,80,2,5,4,1,95,Semi-Urban,Banking
+67,67,78,100,84,71,7,9,7,6,2,Semi-Urban,Chartered Accountant (CA)
+78,94,47,70,82,68,6,5,1,3,49,Semi-Urban,Economics / Finance
+76,62,94,66,92,57,2,5,1,7,79,Urban,BBA
+66,86,92,68,51,63,8,7,7,1,28,Urban,Chartered Accountant (CA)
+49,71,60,58,88,60,1,10,10,10,28,Semi-Urban,BBA
+79,62,46,92,78,46,4,3,7,6,13,Semi-Urban,Economics / Finance
+86,65,99,73,54,48,4,2,1,7,50,Semi-Urban,Economics / Finance
+99,78,92,59,66,61,7,9,10,3,93,Semi-Urban,Chartered Accountant (CA)
+94,91,67,97,50,64,1,5,4,8,68,Urban,Economics / Finance
+61,74,35,47,52,43,5,1,10,7,60,Semi-Urban,Banking
+65,69,95,64,43,56,7,8,9,7,12,Semi-Urban,Chartered Accountant (CA)
+63,64,47,83,85,86,9,3,8,1,75,Urban,Economics / Finance
+85,100,57,95,77,99,3,3,10,8,33,Semi-Urban,BBA
+50,77,50,97,99,44,9,10,10,5,54,Rural,Economics / Finance
+75,93,78,98,76,82,9,1,4,6,6,Urban,Chartered Accountant (CA)
+49,70,41,95,63,76,8,3,8,6,61,Urban,Economics / Finance
+59,97,82,56,77,80,1,10,8,2,71,Semi-Urban,Banking
+70,89,80,80,77,99,1,5,7,5,36,Urban,Economics / Finance
+94,73,44,85,48,54,6,7,2,3,47,Urban,Economics / Finance
+100,67,99,74,59,96,4,4,7,7,79,Semi-Urban,Economics / Finance
+83,67,75,96,72,95,5,7,3,10,64,Urban,BBA
+66,61,91,89,38,40,8,5,7,2,100,Urban,Economics / Finance
+53,36,77,100,83,66,1,5,3,9,76,Rural,BBA
+79,98,69,67,82,99,4,4,4,8,87,Rural,BBA
+82,82,36,76,76,56,8,4,6,5,73,Urban,Economics / Finance
+84,70,85,81,51,65,5,3,3,8,80,Semi-Urban,Economics / Finance
+45,70,76,83,71,97,8,7,3,9,90,Urban,Chartered Accountant (CA)
+80,63,47,76,35,59,1,3,8,7,34,Semi-Urban,Economics / Finance
+94,63,35,92,99,66,1,9,7,10,27,Rural,BBA
+80,45,38,92,74,80,10,7,8,10,97,Rural,BBA
+53,82,60,39,65,63,5,6,6,6,84,Semi-Urban,Banking
+93,81,73,100,63,53,4,8,5,8,97,Semi-Urban,Economics / Finance
+59,68,77,95,97,41,6,4,4,8,27,Semi-Urban,BBA
+99,84,56,63,46,62,6,8,2,7,84,Urban,Banking
+83,83,52,57,67,87,9,3,6,4,79,Urban,Banking
+49,73,86,70,46,100,8,2,6,8,32,Urban,Chartered Accountant (CA)
+74,88,40,39,85,53,2,9,9,7,17,Rural,BBA
+85,69,72,72,76,81,1,9,4,6,9,Urban,Economics / Finance
+100,98,46,91,60,85,8,7,1,1,71,Semi-Urban,Economics / Finance
+100,51,58,92,95,55,3,1,3,8,93,Rural,BBA
+83,100,74,47,53,45,2,8,9,1,67,Semi-Urban,Banking
+81,70,50,100,55,46,5,8,6,9,57,Semi-Urban,Economics / Finance
+63,46,94,45,87,59,9,4,7,10,4,Urban,BBA
+69,66,88,79,61,61,2,7,9,9,33,Rural,Economics / Finance
+49,95,92,56,91,94,1,10,9,6,79,Rural,Banking
+52,80,82,37,64,67,9,9,5,5,50,Rural,Chartered Accountant (CA)
+66,73,63,65,99,54,3,10,9,8,44,Semi-Urban,BBA
+54,81,40,97,81,73,5,9,6,4,27,Urban,Economics / Finance
+78,36,43,65,70,88,9,1,2,9,42,Rural,BBA
+87,69,45,72,73,60,8,4,8,4,42,Semi-Urban,Economics / Finance
+65,69,98,66,70,80,5,4,4,7,97,Rural,BBA
+80,61,54,91,57,75,2,2,8,8,32,Urban,Economics / Finance
+66,63,48,96,49,89,3,3,6,1,86,Rural,Economics / Finance
+63,92,77,79,53,76,8,9,3,5,44,Rural,Chartered Accountant (CA)
+58,68,94,98,85,81,5,8,5,2,69,Urban,Economics / Finance
+52,100,96,54,38,54,8,4,8,9,20,Rural,Chartered Accountant (CA)
+76,76,45,86,44,47,4,6,6,2,72,Semi-Urban,Economics / Finance
+49,95,97,54,98,56,5,4,1,10,33,Rural,BBA
+91,81,51,63,82,41,1,6,4,10,38,Urban,BBA
+96,98,37,45,62,87,7,3,7,2,95,Rural,Banking
+66,75,87,94,73,94,7,9,2,8,62,Urban,Chartered Accountant (CA)
+72,72,52,96,57,100,1,8,5,5,98,Semi-Urban,Economics / Finance
+80,63,60,94,70,77,2,2,10,10,12,Semi-Urban,BBA
+60,81,80,89,73,45,4,9,1,5,10,Semi-Urban,Economics / Finance
+45,93,41,95,91,61,2,4,9,2,45,Semi-Urban,Economics / Finance
+80,80,76,64,45,93,1,8,6,7,85,Urban,Banking
+63,65,97,59,75,89,1,4,5,10,70,Urban,BBA
+88,71,44,81,57,95,6,6,3,9,66,Urban,Economics / Finance
+66,81,97,63,83,82,9,7,1,6,22,Urban,Chartered Accountant (CA)
+49,73,69,64,90,41,3,7,10,10,10,Urban,BBA
+72,87,88,87,99,92,8,9,6,10,98,Urban,Chartered Accountant (CA)
+81,36,82,35,93,71,8,2,3,9,48,Semi-Urban,BBA
+100,96,68,57,53,91,1,10,1,10,94,Rural,Banking
+82,63,87,98,70,79,5,4,8,1,40,Semi-Urban,Economics / Finance
+58,90,86,100,63,95,5,4,3,3,9,Semi-Urban,Economics / Finance
+51,95,90,98,75,43,2,5,2,10,49,Semi-Urban,BBA
+59,74,52,83,95,40,4,6,7,8,87,Semi-Urban,BBA
+47,86,44,59,79,53,1,4,9,7,72,Semi-Urban,BBA
+85,59,82,89,100,64,2,8,2,8,34,Semi-Urban,BBA
+50,83,50,47,46,50,1,4,6,8,90,Semi-Urban,Banking
+92,66,79,39,65,64,8,1,3,5,91,Semi-Urban,Chartered Accountant (CA)
+80,85,91,93,56,76,5,6,7,8,98,Urban,Economics / Finance
+97,77,83,52,50,79,3,10,4,6,80,Semi-Urban,Banking
+71,88,94,74,79,74,4,10,4,4,62,Urban,Economics / Finance
+98,74,75,95,99,40,9,4,7,2,9,Rural,Chartered Accountant (CA)
+92,71,67,40,89,83,2,6,9,9,1,Urban,BBA
+63,94,36,85,68,57,8,3,3,4,84,Semi-Urban,Economics / Finance
+70,69,97,38,37,44,7,3,3,1,33,Urban,Chartered Accountant (CA)
+83,78,88,68,99,77,9,3,9,6,44,Semi-Urban,Chartered Accountant (CA)
+70,60,96,95,36,80,5,5,2,5,1,Semi-Urban,Economics / Finance
+85,59,80,43,95,76,10,1,3,8,24,Rural,BBA
+95,84,97,68,44,66,9,3,4,9,48,Rural,Chartered Accountant (CA)
+46,69,56,82,98,42,6,9,8,10,52,Rural,BBA
+84,96,88,92,46,87,2,3,4,1,88,Urban,Economics / Finance
+58,85,61,74,43,95,7,9,2,4,60,Urban,Economics / Finance
+60,87,46,59,59,60,10,3,8,7,75,Rural,Banking
+55,83,68,50,49,79,7,5,8,2,69,Rural,Banking
+55,47,44,93,72,59,5,8,8,7,68,Urban,BBA
+87,76,40,86,71,59,6,9,5,5,50,Rural,Economics / Finance
+67,71,80,59,71,62,7,10,8,4,2,Rural,Chartered Accountant (CA)
+59,62,68,99,63,43,4,7,6,3,1,Urban,Economics / Finance
+68,74,99,89,85,44,8,6,8,5,57,Urban,Chartered Accountant (CA)
+63,67,83,37,72,97,3,7,6,9,60,Rural,BBA
+94,44,84,76,86,85,9,8,10,9,23,Urban,BBA
+65,74,54,63,71,98,4,2,4,5,63,Rural,Banking
+58,79,62,38,50,77,7,7,4,5,82,Semi-Urban,Banking
+67,68,68,91,71,45,7,9,7,4,4,Rural,Economics / Finance
+61,99,89,43,38,81,10,1,7,3,16,Semi-Urban,Chartered Accountant (CA)
+48,90,98,79,94,59,5,9,3,1,29,Semi-Urban,Economics / Finance
+73,79,65,49,92,92,3,10,1,8,37,Urban,BBA
+75,82,81,67,98,97,1,5,3,7,71,Semi-Urban,BBA
+93,99,45,72,36,93,7,1,8,6,88,Rural,Economics / Finance
+78,42,66,52,74,50,8,5,7,7,35,Semi-Urban,BBA
+50,97,68,51,95,53,2,4,5,5,94,Rural,Banking
+58,65,85,53,66,96,10,5,10,9,24,Semi-Urban,Chartered Accountant (CA)
+84,91,95,38,65,95,2,3,9,10,67,Rural,Banking
+58,48,90,58,83,82,3,7,4,7,32,Semi-Urban,BBA
+96,50,45,52,90,81,8,9,5,10,65,Semi-Urban,BBA
+68,50,40,86,89,51,9,1,10,8,55,Urban,BBA
+46,83,85,77,40,96,9,4,8,8,90,Rural,Chartered Accountant (CA)
+87,98,85,95,79,42,9,4,8,4,20,Rural,Chartered Accountant (CA)
+47,44,90,55,90,96,2,7,2,7,58,Rural,BBA
+46,76,98,78,85,76,10,1,7,1,53,Rural,Chartered Accountant (CA)
+91,86,71,79,48,96,2,2,3,3,43,Semi-Urban,Economics / Finance
+61,100,45,83,92,96,3,3,1,5,33,Semi-Urban,Economics / Finance
+63,74,100,98,51,77,10,8,8,7,87,Semi-Urban,Chartered Accountant (CA)
+74,69,100,78,38,44,2,8,8,4,27,Rural,Economics / Finance
+88,81,39,39,82,96,9,4,1,8,90,Rural,BBA
+97,39,100,49,80,85,8,4,9,8,36,Urban,BBA
+51,77,74,66,89,84,3,5,9,9,8,Urban,BBA
+89,95,72,80,98,70,3,6,10,5,31,Rural,Economics / Finance
+74,94,100,93,94,61,9,10,5,3,48,Urban,Chartered Accountant (CA)
+94,61,53,64,80,81,5,7,4,10,58,Semi-Urban,BBA
+96,77,49,72,78,99,2,7,7,8,57,Urban,BBA
+100,36,68,83,98,100,7,8,5,10,92,Semi-Urban,BBA
+96,67,54,93,94,87,8,5,10,9,87,Urban,BBA
+67,67,56,84,61,87,2,2,7,10,62,Rural,Economics / Finance
+65,83,43,55,87,91,3,8,7,9,5,Rural,BBA
+73,95,69,86,67,64,5,8,7,5,71,Urban,Economics / Finance
+76,100,59,74,92,72,3,6,3,9,27,Rural,BBA
+60,76,84,82,91,48,2,8,3,2,10,Rural,Economics / Finance
+66,63,79,79,55,99,6,5,1,1,38,Semi-Urban,Economics / Finance
+51,79,92,35,45,93,6,9,10,1,90,Semi-Urban,Banking
+100,91,89,36,99,85,3,4,9,5,65,Urban,Banking
+86,90,80,39,90,62,8,1,6,3,61,Urban,Chartered Accountant (CA)
+46,99,100,75,61,51,5,5,6,10,8,Rural,Economics / Finance
+87,91,41,93,93,86,4,3,3,5,26,Semi-Urban,Economics / Finance
+66,51,69,73,89,44,9,3,8,8,83,Rural,BBA
+60,92,99,98,68,88,9,10,3,7,34,Urban,Chartered Accountant (CA)
+72,61,42,72,43,87,9,2,1,7,21,Semi-Urban,Economics / Finance
+57,76,62,93,45,48,1,7,5,5,37,Semi-Urban,Economics / Finance
+71,98,59,86,72,52,3,3,9,9,60,Rural,BBA
+59,83,64,55,75,42,9,8,1,9,87,Semi-Urban,BBA
+56,71,57,99,79,49,3,6,1,3,71,Rural,Economics / Finance
+64,66,41,89,77,53,4,4,9,8,90,Semi-Urban,BBA
+69,48,62,64,88,98,5,7,2,8,74,Semi-Urban,BBA
+47,49,38,78,73,80,6,6,5,10,31,Semi-Urban,BBA
+98,68,38,82,82,88,5,2,8,10,5,Urban,BBA
+62,70,69,59,83,94,9,9,6,7,47,Rural,BBA
+65,79,54,70,94,53,2,1,3,2,100,Semi-Urban,Economics / Finance
+66,90,66,57,51,97,4,8,9,6,90,Semi-Urban,Banking
+77,55,58,54,94,85,1,2,6,10,29,Urban,BBA
+89,95,47,43,69,57,7,9,2,6,97,Urban,Banking
+50,88,40,70,89,89,6,7,2,6,48,Rural,Economics / Finance
+80,71,59,88,55,76,6,10,7,4,46,Urban,Economics / Finance
+80,74,47,83,38,73,10,5,2,7,57,Rural,Economics / Finance
+69,80,73,81,71,80,7,4,7,1,46,Semi-Urban,Economics / Finance
+59,94,39,82,56,70,7,8,4,7,45,Rural,Economics / Finance
+68,73,77,90,44,95,1,4,10,7,85,Rural,Economics / Finance
+72,64,92,96,35,97,4,9,7,6,58,Urban,Economics / Finance
+78,43,80,43,99,46,7,10,2,10,99,Semi-Urban,BBA
+58,79,73,76,45,50,6,9,10,10,8,Semi-Urban,Economics / Finance
+91,87,78,72,55,70,3,3,3,6,19,Rural,Economics / Finance
+90,42,85,60,85,93,1,10,6,9,34,Rural,BBA
+50,63,64,74,71,93,7,2,6,2,7,Semi-Urban,Economics / Finance
+80,89,82,92,50,64,8,4,4,7,51,Rural,Chartered Accountant (CA)
+57,60,59,60,81,61,1,8,6,7,1,Semi-Urban,BBA
+63,55,54,55,74,43,9,3,7,7,32,Semi-Urban,BBA
+58,40,46,68,98,76,5,8,5,8,96,Urban,BBA
+90,65,45,70,51,97,10,7,1,5,36,Semi-Urban,Economics / Finance
+64,52,74,40,77,45,1,10,3,7,91,Urban,BBA
+65,91,78,68,85,44,4,10,10,9,2,Urban,BBA
+84,99,64,77,87,53,9,5,5,9,5,Urban,BBA
+83,96,68,42,59,65,6,3,7,9,79,Rural,Banking
+90,71,74,51,54,90,4,2,2,2,66,Urban,Banking
+81,70,69,75,93,49,1,6,4,8,22,Urban,BBA
+87,70,60,61,96,91,2,1,10,4,62,Urban,Banking
+78,61,70,38,87,89,7,5,4,8,78,Urban,BBA
+90,76,97,67,38,81,10,2,8,5,25,Semi-Urban,Chartered Accountant (CA)
+85,68,78,35,66,71,3,6,8,5,75,Urban,Banking
+95,70,94,85,83,54,9,4,9,2,35,Urban,Chartered Accountant (CA)
+71,99,44,84,44,65,6,3,4,5,69,Urban,Economics / Finance
+48,35,55,86,87,60,8,10,7,9,86,Rural,BBA
+75,98,80,90,73,52,9,9,1,1,34,Rural,Chartered Accountant (CA)
+47,38,58,70,90,78,4,8,3,10,61,Urban,BBA
+87,52,37,93,96,78,9,1,9,10,4,Semi-Urban,BBA
+78,68,98,51,85,96,9,8,9,4,61,Rural,Chartered Accountant (CA)
+65,54,68,76,75,100,9,1,4,9,13,Semi-Urban,BBA
+62,48,59,44,82,87,5,1,9,10,12,Rural,BBA
+92,88,80,91,89,99,4,1,9,1,20,Rural,Economics / Finance
+64,58,95,86,70,70,3,1,5,8,73,Urban,BBA
+49,65,43,66,75,44,3,6,8,5,71,Semi-Urban,Banking
+78,84,81,70,50,62,1,1,4,9,75,Urban,Economics / Finance
+71,47,86,98,92,58,3,3,3,10,5,Semi-Urban,BBA
+45,88,77,89,48,88,6,10,9,1,15,Semi-Urban,Economics / Finance
+92,64,71,89,73,96,1,1,3,6,33,Urban,Economics / Finance
+97,73,96,63,65,99,7,1,8,3,100,Rural,Chartered Accountant (CA)
+65,88,77,88,36,53,10,3,5,1,38,Rural,Chartered Accountant (CA)
+72,93,49,80,41,81,3,7,8,10,77,Rural,Economics / Finance
+97,50,96,100,99,87,3,4,3,8,68,Urban,BBA
+63,75,71,93,42,63,3,7,9,3,7,Urban,Economics / Finance
+90,69,79,75,95,71,10,5,3,3,58,Semi-Urban,Chartered Accountant (CA)
+50,91,50,57,75,69,3,7,10,7,79,Semi-Urban,BBA
+48,91,94,81,39,75,3,9,4,9,42,Urban,Economics / Finance
+80,89,77,72,95,84,10,6,2,5,44,Semi-Urban,Chartered Accountant (CA)
+78,75,98,76,78,70,6,4,4,7,38,Urban,BBA
+74,76,71,75,80,71,6,8,10,8,0,Semi-Urban,BBA
+96,69,50,39,65,84,5,7,9,1,61,Rural,Banking
+98,72,82,98,36,44,3,4,6,7,81,Rural,Economics / Finance
+79,78,89,79,55,91,4,9,9,10,70,Urban,Economics / Finance
+70,91,99,82,86,78,6,6,9,8,44,Urban,BBA
+90,72,89,44,45,42,7,6,9,9,40,Rural,Chartered Accountant (CA)
+47,85,89,97,83,47,6,5,8,8,98,Semi-Urban,BBA
+99,42,91,41,80,61,1,5,2,9,46,Rural,BBA
+74,71,44,90,76,69,6,6,6,7,37,Rural,BBA
+94,70,45,41,68,41,7,2,4,7,85,Urban,Banking
+81,80,76,94,66,77,7,10,9,7,8,Urban,Chartered Accountant (CA)
+63,86,75,99,84,80,1,4,6,2,16,Rural,Economics / Finance
+99,80,93,91,54,80,7,6,9,4,37,Urban,Chartered Accountant (CA)
+69,81,68,91,59,48,7,7,8,2,75,Rural,Economics / Finance
+90,59,45,53,83,88,2,2,6,8,59,Rural,BBA
+62,99,62,38,55,45,5,5,4,9,95,Urban,Banking
+75,59,51,54,79,86,4,2,3,8,91,Semi-Urban,BBA
+75,91,76,90,62,94,6,7,7,6,76,Urban,Economics / Finance
+65,71,40,44,61,100,4,10,10,9,91,Semi-Urban,Banking
+99,61,73,76,76,90,8,6,7,9,23,Rural,BBA
+60,61,83,37,76,77,2,8,4,8,27,Semi-Urban,BBA
+72,87,88,59,40,81,1,5,2,8,76,Rural,Banking
+50,85,59,57,84,85,7,1,9,9,29,Semi-Urban,BBA
+69,65,57,86,88,86,1,4,8,8,21,Semi-Urban,BBA
+55,99,64,77,70,65,9,10,8,10,81,Urban,BBA
+50,82,52,73,41,45,2,5,1,2,28,Urban,Economics / Finance
+65,83,93,47,79,85,10,7,8,5,19,Urban,Chartered Accountant (CA)
+70,64,35,97,49,94,9,5,4,6,88,Urban,Economics / Finance
+80,71,80,61,53,58,6,5,3,1,94,Rural,Banking
+95,70,87,96,65,64,4,9,5,3,55,Urban,Economics / Finance
+98,81,75,85,84,92,7,7,6,3,31,Semi-Urban,Chartered Accountant (CA)
+60,51,65,50,91,60,9,7,5,9,52,Urban,BBA
+97,98,67,72,42,40,10,3,6,1,15,Urban,Economics / Finance
+88,67,58,72,84,82,9,1,1,2,38,Semi-Urban,Economics / Finance
+56,85,44,78,74,68,6,8,5,9,57,Urban,BBA
+50,40,76,77,48,51,9,4,2,8,62,Rural,B.Com
+86,35,49,88,68,91,2,4,7,8,31,Semi-Urban,B.Com
+57,48,51,50,66,54,7,1,3,5,42,Rural,B.Com
+71,86,90,49,53,65,10,2,6,1,25,Urban,Chartered Accountant (CA)
+76,55,79,89,46,87,7,10,6,5,81,Rural,B.Com
+79,37,93,67,70,49,3,3,10,6,27,Semi-Urban,B.Com
+73,44,61,97,96,71,2,5,2,6,16,Urban,B.Com
+70,39,78,58,91,96,8,3,7,4,55,Urban,B.Com
+52,53,98,77,78,64,1,7,9,3,38,Rural,B.Com
+90,100,50,87,63,78,2,10,10,2,90,Semi-Urban,Economics / Finance
+46,76,48,85,83,77,4,2,7,7,15,Rural,BBA
+89,99,53,79,35,51,9,7,9,8,9,Urban,Economics / Finance
+81,36,38,57,75,77,7,8,8,9,27,Rural,BBA
+54,63,65,97,52,46,9,4,5,5,91,Urban,Economics / Finance
+47,51,55,66,82,77,2,6,10,6,80,Semi-Urban,B.Com
+46,59,72,35,47,46,9,1,3,8,66,Rural,B.Com
+48,62,78,64,70,92,10,10,4,7,74,Rural,BBA
+93,87,88,79,51,97,1,3,4,4,81,Urban,Economics / Finance
+92,91,63,81,39,95,6,8,3,5,49,Rural,Economics / Finance
+71,58,55,36,79,91,2,10,5,7,44,Urban,BBA
+98,40,99,52,74,77,1,10,10,6,89,Rural,B.Com
+94,57,79,72,45,47,6,2,1,5,95,Semi-Urban,B.Com
+74,70,38,55,95,69,6,7,9,6,61,Semi-Urban,Banking
+66,91,37,57,38,67,6,6,9,5,6,Urban,B.Com
+68,68,86,44,94,45,4,8,7,6,20,Rural,B.Com
+91,70,57,89,61,73,4,10,4,7,74,Rural,Economics / Finance
+55,88,67,71,41,63,7,10,1,6,30,Rural,Economics / Finance
+56,99,86,64,89,78,10,2,6,8,7,Rural,Chartered Accountant (CA)
+85,50,36,98,45,63,3,4,3,8,67,Urban,B.Com
+53,59,99,100,89,84,1,6,10,10,77,Rural,BBA
+66,43,91,65,52,51,8,10,5,1,0,Rural,B.Com
+46,38,79,80,43,57,9,3,4,9,82,Rural,B.Com
+97,40,39,80,61,90,2,10,9,4,89,Semi-Urban,B.Com
+76,87,64,87,65,51,9,2,3,5,27,Semi-Urban,Economics / Finance
+70,55,44,58,59,91,10,1,5,4,100,Semi-Urban,B.Com
+68,61,61,99,73,52,4,6,4,5,4,Semi-Urban,Economics / Finance
+54,50,87,48,63,67,6,5,1,5,65,Semi-Urban,B.Com
+84,80,79,43,70,44,9,9,2,1,96,Rural,Chartered Accountant (CA)
+80,65,83,75,42,69,3,3,10,4,51,Semi-Urban,Economics / Finance
+55,94,84,35,71,62,1,5,2,10,63,Rural,BBA
+59,85,61,43,98,60,5,5,9,10,96,Semi-Urban,BBA
+50,69,51,78,77,79,9,6,5,8,43,Semi-Urban,BBA
+85,59,83,94,36,40,2,3,2,6,35,Urban,B.Com
+54,43,84,69,80,81,1,2,1,9,34,Rural,BBA
+89,89,50,46,93,48,5,9,3,6,44,Rural,B.Com
+94,46,39,60,54,100,8,6,10,2,44,Urban,B.Com
+75,57,55,46,38,76,10,8,5,9,25,Rural,B.Com
+73,96,84,36,60,68,5,3,6,7,16,Urban,B.Com
+96,58,69,81,85,41,5,8,9,5,34,Rural,B.Com
+100,59,65,86,69,88,7,1,6,10,49,Rural,B.Com
+85,88,51,38,90,69,2,6,10,5,64,Urban,Banking
+69,67,70,52,85,96,8,10,7,8,48,Semi-Urban,BBA
+67,41,79,89,89,52,6,3,6,9,10,Rural,BBA
+63,41,68,45,39,91,7,4,5,8,4,Urban,B.Com
+71,66,49,88,54,95,8,2,2,3,45,Semi-Urban,Economics / Finance
+65,73,74,78,70,94,9,7,2,2,57,Semi-Urban,Economics / Finance
+82,58,93,79,60,69,3,1,1,2,57,Semi-Urban,B.Com
+82,50,93,35,75,67,7,1,9,9,74,Semi-Urban,BBA
+55,68,84,78,48,47,9,4,2,5,31,Semi-Urban,Chartered Accountant (CA)
+96,59,86,90,56,86,6,3,2,6,86,Rural,B.Com
+45,56,75,81,94,89,4,6,4,9,81,Semi-Urban,BBA
+61,51,79,80,42,68,9,1,1,10,61,Semi-Urban,B.Com
+81,97,45,69,38,92,2,1,9,3,37,Semi-Urban,B.Com
+75,67,78,87,54,90,2,3,1,1,60,Urban,Economics / Finance
+78,84,49,76,54,67,4,7,2,9,22,Rural,Economics / Finance
+75,45,35,73,65,48,8,2,3,3,29,Semi-Urban,B.Com
+94,36,54,63,43,43,8,7,6,9,25,Rural,B.Com
+85,76,95,96,55,70,5,7,10,8,44,Urban,Economics / Finance
+65,100,36,71,71,44,6,8,5,3,72,Urban,Economics / Finance
+55,89,73,89,64,79,10,5,5,2,11,Semi-Urban,Economics / Finance
+91,86,66,69,40,61,9,7,9,10,58,Urban,B.Com
+81,64,78,83,50,89,9,6,6,10,83,Urban,Economics / Finance
+46,76,98,42,55,90,1,2,4,4,88,Semi-Urban,Banking
+91,84,60,71,89,75,2,8,1,10,80,Rural,BBA
+99,38,69,99,63,47,8,4,2,4,54,Urban,B.Com
+55,93,37,46,55,73,6,2,6,9,78,Rural,Banking
+84,86,78,96,63,94,3,10,3,7,30,Rural,Economics / Finance
+58,84,93,92,43,96,9,10,1,4,67,Rural,Chartered Accountant (CA)
+60,96,37,85,91,59,6,1,2,3,17,Rural,Economics / Finance
+70,49,96,55,46,88,1,7,9,9,38,Rural,B.Com
+73,84,89,62,91,78,2,7,4,8,34,Semi-Urban,BBA
+97,50,83,56,52,61,10,7,8,3,52,Urban,B.Com
+83,55,99,91,81,73,7,7,2,8,29,Urban,BBA
+94,50,37,95,36,65,2,2,8,3,16,Semi-Urban,B.Com
+50,74,60,91,83,96,8,6,5,6,33,Rural,Economics / Finance
+85,53,63,66,44,94,4,9,4,10,14,Urban,B.Com
+74,72,94,66,84,46,3,1,7,5,30,Urban,B.Com
+97,35,99,49,86,77,8,7,7,8,30,Urban,BBA
+48,88,86,82,100,85,6,3,6,4,44,Rural,Economics / Finance
+68,69,71,68,58,68,4,9,2,8,97,Rural,Banking
+79,63,70,45,89,88,9,5,3,7,54,Semi-Urban,BBA
+48,59,36,53,42,45,4,8,6,9,70,Urban,B.Com
+74,42,48,82,62,45,7,4,4,10,66,Semi-Urban,B.Com
+71,79,69,47,89,62,9,4,8,2,30,Urban,B.Com
+61,73,100,53,56,79,8,4,7,6,17,Semi-Urban,Chartered Accountant (CA)
+48,75,85,46,71,41,3,5,7,6,77,Semi-Urban,Banking
+57,48,75,74,82,49,9,9,6,3,23,Semi-Urban,B.Com
+55,84,55,62,89,66,1,4,3,4,5,Semi-Urban,B.Com
+61,53,95,51,83,42,2,4,7,2,33,Rural,B.Com
+89,43,69,44,72,68,6,3,10,9,44,Semi-Urban,BBA
+88,87,36,38,53,74,3,9,1,5,24,Rural,B.Com
+56,83,52,35,38,51,10,5,4,3,89,Semi-Urban,Banking
+98,42,97,51,50,93,1,4,10,3,38,Urban,B.Com
+48,66,98,58,62,62,6,8,5,10,72,Semi-Urban,Banking
+72,60,94,94,89,64,5,6,9,10,37,Rural,BBA
+72,38,53,96,58,61,7,9,8,3,83,Semi-Urban,B.Com
+48,46,59,55,53,73,6,4,6,3,2,Urban,B.Com
+51,61,35,74,52,74,1,7,5,3,76,Semi-Urban,Economics / Finance
+82,88,68,62,95,41,9,2,5,8,74,Rural,BBA
+48,57,50,87,44,73,2,5,4,4,56,Rural,B.Com
+84,48,52,70,73,79,9,1,1,7,83,Urban,BBA
+45,52,48,53,41,41,7,10,1,5,100,Semi-Urban,B.Com
+59,61,44,56,57,91,10,9,5,3,88,Urban,B.Com
+100,58,49,78,83,62,1,4,6,2,73,Semi-Urban,B.Com
+86,93,44,87,76,47,4,8,3,7,59,Urban,BBA
+50,65,46,47,83,70,9,4,5,1,50,Rural,B.Com
+84,96,92,49,73,45,8,3,10,10,41,Rural,Chartered Accountant (CA)
+46,75,35,67,71,99,9,9,4,10,46,Urban,BBA
+48,89,46,100,71,89,7,7,3,3,87,Semi-Urban,Economics / Finance
+56,69,61,77,98,68,7,4,1,3,98,Urban,Economics / Finance
+79,54,79,84,92,69,6,2,9,2,51,Rural,B.Com
+93,61,99,47,74,71,3,8,8,10,91,Semi-Urban,BBA
+65,93,99,67,80,57,10,6,2,4,53,Rural,Chartered Accountant (CA)
+61,89,82,83,57,66,9,8,4,5,82,Semi-Urban,Chartered Accountant (CA)
+46,37,90,100,59,84,4,2,7,2,70,Urban,B.Com
+85,94,78,67,100,57,7,6,9,3,7,Urban,Chartered Accountant (CA)
+70,93,62,87,89,75,6,1,6,5,28,Urban,Economics / Finance
+71,46,57,84,61,98,9,1,6,3,96,Semi-Urban,B.Com
+48,37,47,60,68,52,5,8,8,3,73,Urban,B.Com
+67,76,69,36,86,56,6,9,4,3,21,Rural,B.Com
+62,61,47,51,95,57,3,1,8,6,24,Rural,B.Com
+58,84,63,62,55,63,3,4,4,6,67,Urban,Banking
+88,96,55,45,94,76,6,4,2,5,32,Urban,B.Com
+80,48,71,65,38,45,2,5,6,5,37,Semi-Urban,B.Com
+73,66,64,64,39,43,3,10,9,7,32,Urban,B.Com
+75,88,95,100,54,51,2,5,4,4,19,Semi-Urban,Economics / Finance
+97,52,52,98,68,54,3,8,3,10,16,Semi-Urban,B.Com
+87,42,74,54,62,67,10,6,6,7,67,Semi-Urban,B.Com
+85,88,48,78,83,56,8,10,10,7,2,Rural,BBA
+68,95,64,39,41,78,2,3,3,10,69,Rural,Banking
+97,43,75,84,44,49,1,2,6,10,6,Rural,B.Com
+98,97,68,77,39,58,1,2,6,10,48,Rural,Economics / Finance
+46,44,55,35,80,70,10,4,5,5,100,Semi-Urban,B.Com
+49,58,94,57,81,77,4,3,4,3,7,Semi-Urban,B.Com
+61,39,84,46,78,52,4,10,5,7,92,Urban,BBA
+46,57,45,36,47,84,8,10,1,8,20,Semi-Urban,B.Com
+87,40,45,100,83,88,4,5,4,6,55,Rural,B.Com
+55,52,79,60,93,45,4,7,2,1,76,Semi-Urban,B.Com
+85,47,40,67,38,53,2,3,6,10,62,Rural,B.Com
+72,63,62,75,89,71,5,6,9,9,21,Urban,BBA
+87,68,36,93,70,79,8,1,1,4,17,Urban,Economics / Finance
+63,44,84,56,73,77,1,5,3,10,62,Rural,BBA
+83,75,46,51,52,41,1,8,4,7,73,Urban,Banking
+68,42,60,69,91,54,5,5,5,1,89,Urban,B.Com
+62,59,95,71,100,93,9,8,10,4,69,Semi-Urban,B.Com
+69,76,44,77,62,63,3,9,5,1,10,Urban,Economics / Finance
+76,98,39,68,43,77,10,3,7,2,86,Rural,Banking
+55,61,55,47,79,86,9,9,6,3,27,Urban,B.Com
+48,58,51,39,91,65,4,8,9,1,55,Urban,B.Com
+54,84,89,48,61,44,5,6,10,8,58,Rural,B.Com
+60,89,77,75,44,73,4,4,7,5,74,Rural,Economics / Finance
+88,71,78,99,40,77,9,6,1,7,34,Semi-Urban,Chartered Accountant (CA)
+47,85,95,74,88,41,3,6,7,4,23,Semi-Urban,Economics / Finance
+66,74,61,86,71,93,1,9,3,2,38,Rural,Economics / Finance
+74,54,49,98,59,88,3,10,10,6,31,Urban,B.Com
+61,80,87,38,62,46,5,7,1,9,55,Rural,B.Com
+86,52,56,38,37,100,8,4,3,5,60,Semi-Urban,B.Com
+79,65,91,44,52,83,8,4,3,3,80,Urban,Chartered Accountant (CA)
+55,39,79,79,82,83,5,5,9,6,92,Rural,B.Com
+46,40,64,95,36,90,3,1,5,8,8,Urban,B.Com
+52,50,50,46,45,57,3,2,5,3,28,Semi-Urban,B.Com
+91,39,39,83,60,46,2,2,9,1,24,Urban,B.Com
+97,73,91,45,59,69,2,4,4,5,1,Rural,B.Com
+71,93,38,80,70,40,3,8,3,7,81,Urban,BBA
+67,78,35,100,46,52,4,3,5,2,5,Urban,Economics / Finance
+83,55,79,78,93,69,10,1,10,9,79,Semi-Urban,BBA
+91,48,37,74,67,59,7,3,7,5,92,Rural,B.Com
+69,74,77,78,63,85,2,10,6,9,8,Semi-Urban,Economics / Finance
+50,61,86,83,57,56,5,10,8,6,13,Rural,Economics / Finance
+62,81,86,71,64,69,4,7,6,4,73,Rural,Economics / Finance
+59,78,57,82,57,89,7,9,6,6,42,Semi-Urban,Economics / Finance
+62,78,52,91,49,48,10,10,2,5,42,Semi-Urban,Economics / Finance
+97,46,41,62,59,41,3,9,2,8,31,Urban,B.Com
+63,81,72,44,44,74,9,7,5,8,70,Urban,Banking
+54,77,72,61,66,90,7,10,6,10,75,Semi-Urban,Banking
+94,80,92,66,50,65,6,1,6,6,11,Rural,B.Com
+83,58,49,97,84,71,5,1,1,3,21,Semi-Urban,B.Com
+68,41,83,35,99,65,1,3,10,2,31,Rural,B.Com
+70,90,43,39,41,75,1,8,9,9,9,Urban,B.Com
+79,71,50,67,87,74,7,6,1,2,20,Urban,B.Com
+71,82,78,70,62,64,9,5,7,2,64,Semi-Urban,Chartered Accountant (CA)
+57,69,66,59,77,67,10,8,2,3,94,Urban,Banking
+91,69,98,46,87,83,6,9,2,3,20,Semi-Urban,B.Com
+96,82,53,38,66,65,10,10,9,3,32,Rural,B.Com
+62,87,76,70,59,91,5,8,3,6,69,Semi-Urban,Economics / Finance
+67,43,55,87,35,70,9,3,6,4,86,Semi-Urban,B.Com
+50,46,96,82,41,96,8,3,4,9,74,Rural,B.Com
+91,99,65,70,48,76,5,1,7,6,31,Semi-Urban,Economics / Finance
+91,35,53,92,41,57,3,2,4,2,67,Semi-Urban,B.Com
+58,41,90,48,76,84,6,9,6,3,66,Rural,B.Com
+90,84,94,37,88,41,7,10,3,8,82,Semi-Urban,Chartered Accountant (CA)
+98,90,77,87,35,69,2,6,2,6,60,Semi-Urban,Economics / Finance
+97,54,80,65,60,70,4,6,9,9,25,Urban,B.Com
+81,61,90,58,59,89,10,4,10,2,44,Urban,B.Com
+58,92,57,42,84,55,9,1,2,3,81,Semi-Urban,Banking
+93,49,83,55,40,94,3,7,8,10,50,Urban,B.Com
+68,99,51,97,48,77,6,9,5,3,85,Rural,Economics / Finance
+51,45,69,70,86,44,10,7,5,5,81,Rural,B.Com
+54,79,90,53,76,69,2,9,9,4,26,Semi-Urban,B.Com
+78,98,72,100,92,71,2,2,5,6,10,Rural,Economics / Finance
+63,82,74,55,39,93,4,10,7,8,30,Urban,B.Com
+82,90,68,78,41,78,3,9,7,10,26,Rural,Economics / Finance
+83,72,90,68,63,84,8,5,7,3,77,Rural,Chartered Accountant (CA)
+67,84,55,82,92,70,2,7,9,4,82,Urban,Economics / Finance
+87,62,66,79,52,50,3,2,2,3,28,Semi-Urban,Economics / Finance
+92,99,76,40,93,56,3,4,8,2,78,Rural,Banking
+77,84,95,53,56,42,5,3,7,7,27,Semi-Urban,B.Com
+89,79,85,85,62,97,2,8,8,9,24,Urban,Economics / Finance
+78,73,80,72,67,92,4,6,5,5,34,Rural,Economics / Finance
+94,44,62,71,75,72,3,8,5,2,57,Urban,B.Com
+77,53,64,48,70,46,4,2,2,10,32,Semi-Urban,BBA
+69,62,73,65,58,90,4,9,4,6,23,Semi-Urban,B.Com
+45,51,71,84,79,59,10,7,4,1,76,Rural,B.Com
+88,48,86,68,97,97,6,6,6,4,55,Semi-Urban,B.Com
+84,55,66,46,60,75,2,1,8,8,90,Urban,B.Com
+73,65,97,77,53,90,10,8,8,2,0,Urban,Chartered Accountant (CA)
+100,59,62,79,58,79,2,7,1,4,77,Rural,B.Com
+76,38,65,93,35,44,6,7,7,7,15,Rural,B.Com
+99,65,95,79,41,96,3,2,6,2,16,Urban,Economics / Finance
+90,88,63,82,56,47,8,7,5,4,0,Semi-Urban,Economics / Finance
+84,98,45,86,41,90,5,7,9,9,38,Semi-Urban,Economics / Finance
+73,80,37,39,90,42,9,1,2,4,40,Rural,B.Com
+91,100,45,93,38,68,6,2,9,3,1,Semi-Urban,Economics / Finance
+92,78,96,53,78,70,3,3,6,4,6,Urban,B.Com
+85,56,91,92,61,77,8,7,1,2,72,Rural,B.Com
+92,49,74,64,57,48,3,1,9,5,36,Urban,B.Com
+52,81,70,44,35,97,4,10,7,3,31,Semi-Urban,B.Com
+79,76,94,90,81,63,9,4,3,8,0,Rural,Chartered Accountant (CA)
+54,70,76,82,52,64,5,3,9,8,19,Urban,Economics / Finance
+71,74,88,49,85,44,8,5,5,5,42,Rural,Chartered Accountant (CA)
+46,64,86,67,43,50,10,4,6,1,19,Rural,B.Com
+68,66,65,78,53,81,8,6,2,5,99,Rural,Economics / Finance
+97,48,63,59,93,75,9,2,2,4,47,Rural,B.Com
+92,87,69,61,85,80,3,3,3,5,70,Urban,Banking
+98,99,64,53,80,99,3,8,4,1,58,Semi-Urban,B.Com
+83,42,82,75,69,92,6,5,4,2,20,Semi-Urban,B.Com
+45,42,73,95,94,44,10,6,7,3,90,Urban,B.Com
+68,63,61,72,36,64,2,6,2,10,6,Urban,Economics / Finance
+54,85,58,70,44,87,5,7,5,5,98,Rural,Economics / Finance
+80,68,86,40,48,98,9,8,5,10,82,Semi-Urban,Chartered Accountant (CA)
+65,95,91,86,82,54,5,2,8,10,46,Semi-Urban,BBA
+56,84,74,98,53,62,4,4,7,7,75,Urban,Economics / Finance
+75,45,51,100,66,63,8,6,3,5,93,Urban,B.Com
+92,50,41,60,65,79,4,8,9,8,12,Rural,B.Com
+53,87,66,89,59,80,10,2,4,4,96,Rural,Economics / Finance
+87,68,40,65,66,81,9,9,8,8,49,Semi-Urban,B.Com
+74,70,60,84,36,81,7,1,8,5,25,Semi-Urban,Economics / Finance
+45,36,98,98,94,64,9,5,6,7,27,Semi-Urban,BBA
+79,100,60,54,96,60,1,5,6,10,21,Urban,BBA
+52,87,45,60,53,58,4,10,8,9,6,Urban,B.Com
+50,79,56,66,50,41,4,3,9,3,13,Semi-Urban,B.Com
+93,83,61,73,70,49,4,5,5,2,78,Urban,Economics / Finance
+70,64,43,35,90,95,4,10,1,1,30,Urban,B.Com
+95,52,45,89,37,53,8,9,4,9,67,Semi-Urban,B.Com
+99,56,83,55,89,43,10,6,6,10,73,Urban,BBA
+83,35,91,82,55,70,10,7,7,1,87,Urban,B.Com
+79,65,81,69,68,78,10,5,7,1,41,Semi-Urban,Chartered Accountant (CA)
+82,98,63,44,51,71,3,4,1,7,55,Rural,B.Com
+88,72,84,66,87,87,1,1,7,6,89,Urban,Banking
+88,67,60,76,76,71,7,8,10,4,32,Rural,Economics / Finance
+73,53,62,44,50,75,1,6,2,4,68,Rural,B.Com
+64,97,69,79,91,96,8,4,2,9,37,Semi-Urban,BBA
+82,59,51,92,54,41,3,9,8,3,67,Rural,B.Com
+65,97,64,55,57,100,2,4,1,3,21,Rural,B.Com
+95,99,49,62,76,59,4,5,3,2,78,Urban,Banking
+67,46,80,67,78,84,9,3,3,1,42,Semi-Urban,B.Com
+75,62,45,66,100,99,3,1,3,4,94,Rural,B.Com
+87,88,78,64,88,87,3,4,10,8,87,Urban,BBA
+100,98,63,93,59,47,3,6,7,4,46,Semi-Urban,Economics / Finance
+99,43,88,98,73,58,8,5,3,1,95,Urban,B.Com
+54,50,45,53,98,91,10,4,3,6,85,Urban,B.Com
+64,83,89,56,77,89,4,3,8,2,9,Urban,B.Com
+85,49,57,61,40,63,6,9,10,3,69,Urban,B.Com
+58,76,94,82,90,78,7,5,1,6,37,Urban,Chartered Accountant (CA)
+53,58,44,55,49,52,4,2,7,7,39,Rural,B.Com
+100,72,86,36,56,94,6,4,4,7,0,Semi-Urban,B.Com
+74,100,89,47,62,53,3,9,9,3,97,Urban,Banking
+73,74,53,54,55,59,2,9,2,5,42,Urban,B.Com
+63,98,80,75,48,59,3,7,9,4,56,Semi-Urban,Economics / Finance
+69,55,86,49,80,90,2,4,9,8,43,Urban,BBA
+99,52,79,73,60,87,5,8,5,10,94,Urban,B.Com
+94,73,65,70,73,71,5,7,6,4,14,Semi-Urban,Economics / Finance
+50,72,99,84,35,60,9,3,2,10,33,Urban,Chartered Accountant (CA)
+62,88,66,38,64,70,2,5,3,5,34,Urban,B.Com
+58,52,72,72,89,50,3,5,9,9,54,Rural,BBA
+56,41,83,48,63,86,7,3,3,7,7,Urban,B.Com
+81,50,54,66,64,59,10,8,1,9,26,Rural,B.Com
+65,51,66,78,56,81,9,3,8,2,4,Urban,B.Com
+80,35,40,89,86,52,5,8,6,8,85,Semi-Urban,BBA
+78,49,85,38,87,53,1,1,2,2,92,Semi-Urban,B.Com
+80,84,75,61,64,71,3,6,5,5,20,Semi-Urban,B.Com
+75,93,77,88,52,94,3,7,5,4,59,Rural,Economics / Finance
+91,84,60,74,89,87,3,7,1,5,12,Semi-Urban,Economics / Finance
+95,84,70,86,67,46,8,5,9,7,67,Semi-Urban,Economics / Finance
+52,100,71,90,95,61,1,7,10,1,48,Urban,Economics / Finance
+52,92,88,82,88,80,5,2,1,2,87,Urban,Economics / Finance
+98,87,70,68,95,99,3,6,4,4,100,Rural,Banking
+51,96,72,70,68,45,7,2,2,10,26,Urban,Economics / Finance
+95,53,68,58,59,51,3,6,8,1,78,Semi-Urban,B.Com
+95,59,39,36,97,99,6,6,1,1,5,Semi-Urban,B.Com
+80,42,44,58,97,79,2,4,1,1,13,Semi-Urban,B.Com
+99,71,40,67,84,67,4,4,6,8,82,Semi-Urban,BBA
+95,100,95,62,78,57,3,9,10,9,91,Semi-Urban,BBA
+83,87,99,88,73,69,3,10,4,9,10,Semi-Urban,BBA
+96,88,41,46,36,78,5,10,5,6,75,Urban,Banking
+97,53,37,94,68,68,10,4,9,9,39,Rural,B.Com
+63,56,85,83,86,98,6,1,1,8,6,Urban,BBA
+75,38,41,37,59,73,1,8,6,4,47,Urban,B.Com
+81,95,99,95,35,45,7,10,5,3,82,Semi-Urban,Chartered Accountant (CA)
+71,66,46,99,80,82,8,9,2,4,15,Rural,Economics / Finance
+79,94,37,87,93,75,2,9,5,5,86,Rural,Economics / Finance
+91,40,55,91,62,60,8,3,6,2,36,Urban,B.Com
+95,77,56,49,55,91,4,2,7,6,34,Rural,B.Com
+85,44,96,99,46,66,10,8,2,1,56,Rural,B.Com
+83,79,96,99,89,77,4,3,5,5,50,Semi-Urban,Economics / Finance
+88,69,38,66,46,93,9,3,1,7,75,Rural,Banking
+99,100,77,36,82,97,8,3,5,4,62,Semi-Urban,Chartered Accountant (CA)
+58,67,53,77,88,48,3,4,10,1,17,Urban,Economics / Finance
+83,99,82,70,79,49,9,1,10,3,32,Semi-Urban,Chartered Accountant (CA)
+60,48,35,69,35,82,9,5,6,8,95,Urban,B.Com
+47,97,56,90,86,87,1,3,10,3,12,Semi-Urban,Economics / Finance
+73,64,78,82,43,87,8,4,6,3,64,Semi-Urban,Economics / Finance
+47,55,64,91,89,41,6,9,10,1,36,Rural,B.Com
+63,62,91,95,77,96,10,3,8,10,43,Urban,BBA
+95,79,94,87,59,77,4,4,10,3,1,Rural,Economics / Finance
+82,67,52,66,67,73,3,2,4,4,42,Semi-Urban,B.Com
+61,37,93,88,36,43,6,4,7,6,53,Semi-Urban,B.Com
+58,52,63,91,58,77,6,4,6,10,99,Semi-Urban,B.Com
+77,80,88,76,85,43,5,8,10,6,11,Rural,Economics / Finance
+63,43,47,56,74,75,5,9,7,5,54,Urban,B.Com
+74,47,54,92,57,92,5,4,8,3,17,Urban,B.Com
+52,80,82,54,68,79,7,2,5,6,72,Rural,Chartered Accountant (CA)
+99,93,97,51,60,90,1,10,6,3,94,Semi-Urban,Banking
+78,97,51,75,73,72,5,5,2,1,70,Rural,Economics / Finance
+72,75,70,73,75,80,5,5,6,8,18,Rural,BBA
+81,98,93,41,76,64,8,5,2,5,73,Rural,Chartered Accountant (CA)
+77,60,51,55,36,54,2,7,4,2,95,Rural,B.Com
+94,67,79,59,71,75,3,3,3,1,17,Semi-Urban,B.Com
+75,73,56,86,44,92,8,2,10,5,17,Semi-Urban,Economics / Finance
+76,36,51,86,36,66,10,9,1,1,94,Urban,B.Com
+72,62,86,48,40,57,5,10,3,3,16,Rural,B.Com
+68,44,85,86,98,72,1,1,2,1,6,Semi-Urban,B.Com
+92,99,96,44,65,64,9,1,8,3,54,Urban,Chartered Accountant (CA)
+51,94,48,48,43,60,2,4,8,4,89,Rural,Banking
+78,55,43,74,60,82,6,9,7,3,90,Urban,B.Com
+77,55,74,81,95,53,8,8,3,6,15,Semi-Urban,B.Com
+89,57,60,100,36,61,3,6,9,10,27,Urban,B.Com
+95,93,36,84,49,57,6,8,4,10,34,Urban,Economics / Finance
+70,52,78,41,69,51,9,1,9,6,0,Urban,B.Com
+59,37,79,79,85,81,7,4,5,7,78,Rural,BBA
+79,63,54,76,46,87,8,3,9,5,97,Semi-Urban,Economics / Finance
+68,95,35,79,43,87,1,9,8,7,81,Rural,Economics / Finance
+62,86,36,70,82,92,8,3,6,1,93,Semi-Urban,Economics / Finance
+54,72,60,65,86,99,8,3,2,10,39,Urban,BBA
+71,53,91,88,49,70,5,2,6,4,20,Rural,B.Com
+59,98,48,71,88,98,5,7,4,7,76,Semi-Urban,BBA
+80,86,78,80,74,55,5,9,3,5,77,Semi-Urban,Economics / Finance
+75,54,78,77,41,81,5,2,6,4,37,Urban,B.Com
+91,47,94,98,89,82,7,1,5,6,4,Semi-Urban,B.Com
+97,71,91,37,45,89,10,7,6,8,8,Semi-Urban,Chartered Accountant (CA)
+62,44,46,81,44,40,9,4,7,7,10,Rural,B.Com
+48,95,44,39,95,87,9,9,1,5,81,Rural,Banking
+91,57,41,53,49,92,6,6,6,9,5,Semi-Urban,B.Com
+69,38,91,95,90,76,6,3,3,7,53,Semi-Urban,BBA
+88,62,89,87,78,74,1,3,7,9,80,Semi-Urban,BBA
+83,61,69,81,86,44,2,9,2,4,70,Rural,Economics / Finance
+50,58,70,39,54,92,9,8,2,7,49,Rural,B.Com
+93,69,98,71,79,84,6,7,5,5,26,Urban,Economics / Finance
+53,37,93,64,50,68,6,10,8,4,23,Urban,B.Com
+81,80,82,59,77,94,2,1,9,5,33,Semi-Urban,B.Com
+96,97,60,46,56,48,8,6,4,10,100,Rural,Banking
+76,86,85,60,75,50,5,5,6,4,95,Semi-Urban,Banking
+84,87,90,53,99,44,7,5,3,2,47,Urban,Chartered Accountant (CA)
+62,73,85,57,67,99,6,2,10,1,52,Urban,B.Com
+66,77,82,54,69,72,1,3,2,2,75,Semi-Urban,Banking
+76,55,39,62,82,71,5,3,10,6,82,Semi-Urban,B.Com
+58,45,73,75,58,82,2,10,10,2,29,Semi-Urban,B.Com
+91,91,93,53,88,45,8,7,3,1,65,Rural,Chartered Accountant (CA)
+70,52,99,66,38,61,4,4,9,2,32,Semi-Urban,B.Com
+92,71,39,84,95,61,5,5,6,2,14,Urban,Economics / Finance
+71,35,63,41,63,70,6,8,5,6,57,Semi-Urban,B.Com
+92,45,57,68,67,56,1,2,1,4,11,Semi-Urban,B.Com
+86,76,91,84,100,46,9,6,1,6,19,Semi-Urban,Chartered Accountant (CA)
+47,92,61,38,98,66,6,10,3,3,93,Urban,Banking
+75,77,55,99,68,100,4,10,6,9,33,Urban,Economics / Finance
+45,56,94,88,56,100,2,8,1,5,63,Rural,B.Com
+55,62,39,46,78,84,10,4,3,1,7,Rural,B.Com
+49,50,90,75,42,93,10,8,5,9,65,Semi-Urban,B.Com
+61,99,64,81,65,99,5,10,9,6,60,Urban,Economics / Finance
+50,79,99,71,51,77,3,9,2,7,30,Rural,Economics / Finance
+92,51,95,91,91,45,9,9,1,3,14,Urban,B.Com
+76,70,88,70,87,99,2,10,1,7,73,Rural,BBA
+79,85,41,35,47,48,2,4,10,10,49,Urban,B.Com
+89,97,51,51,73,82,9,1,10,6,95,Urban,Banking
+95,80,99,62,75,87,7,10,6,7,81,Semi-Urban,Chartered Accountant (CA)
+69,66,84,85,53,42,4,1,1,4,96,Urban,Economics / Finance
+78,88,36,51,52,92,4,1,5,5,44,Semi-Urban,B.Com
+96,98,96,39,45,61,7,10,3,3,59,Urban,Chartered Accountant (CA)
+61,37,37,74,97,93,3,1,3,4,80,Rural,B.Com
+83,83,91,73,51,54,7,9,6,1,24,Urban,Chartered Accountant (CA)
+90,87,85,52,54,62,5,7,1,3,95,Semi-Urban,Banking
+56,37,42,71,87,94,8,1,5,9,58,Urban,BBA
+58,80,97,66,100,60,4,1,7,3,53,Urban,B.Com
+60,78,54,91,86,55,1,2,10,5,79,Semi-Urban,Economics / Finance
+52,52,78,77,56,99,5,2,8,1,28,Urban,B.Com
+53,55,62,52,86,82,2,3,2,8,61,Semi-Urban,BBA
+50,89,91,45,50,91,5,6,3,3,20,Semi-Urban,B.Com
+69,71,90,73,54,40,3,10,5,10,44,Rural,Economics / Finance
+87,86,75,75,43,85,1,9,2,8,75,Urban,Economics / Finance
+97,93,69,86,70,52,10,4,8,2,27,Urban,Economics / Finance
+50,97,86,94,70,79,2,10,4,7,4,Rural,BBA
+94,50,86,37,44,90,5,5,7,6,42,Rural,B.Com
+61,56,93,86,81,89,9,6,1,8,89,Rural,BBA
+87,77,39,38,49,41,1,7,8,5,7,Rural,B.Com
+64,58,89,88,94,70,4,6,9,4,33,Urban,B.Com
+60,40,69,37,55,46,6,7,9,3,4,Rural,B.Com
+86,43,82,71,54,60,2,8,7,7,48,Rural,B.Com
+93,40,74,88,51,90,2,2,4,7,15,Rural,B.Com
+99,91,79,86,81,72,2,8,3,5,87,Urban,Economics / Finance
+73,52,92,82,45,42,10,2,9,5,64,Rural,B.Com
+71,65,62,85,61,48,9,6,4,9,90,Rural,Economics / Finance
+94,85,92,82,93,51,8,9,9,2,78,Rural,Chartered Accountant (CA)
+92,91,46,85,63,67,3,3,7,5,56,Semi-Urban,Economics / Finance
+64,93,70,35,37,83,7,3,5,2,30,Urban,B.Com
+93,78,86,65,83,85,6,4,8,1,84,Semi-Urban,Banking
+73,43,68,54,37,40,1,2,8,2,29,Semi-Urban,B.Com
+61,43,56,44,43,86,8,4,3,2,1,Rural,B.Com
+63,67,98,60,68,67,6,6,4,4,15,Semi-Urban,B.Com
+52,79,82,38,82,73,4,8,3,5,41,Semi-Urban,B.Com
+69,37,99,57,39,70,9,3,1,7,87,Semi-Urban,B.Com
+91,52,59,35,96,48,9,6,6,9,65,Urban,BBA
+96,54,46,98,66,44,8,1,7,4,12,Semi-Urban,B.Com
+55,62,52,100,80,56,1,3,1,4,29,Urban,Economics / Finance
+97,80,78,68,62,74,4,9,6,9,84,Urban,Banking
+61,75,41,93,67,75,1,1,4,8,59,Semi-Urban,Economics / Finance
+88,82,71,59,59,96,3,8,10,4,83,Rural,Banking
+75,76,95,72,39,59,3,6,10,6,42,Semi-Urban,Economics / Finance
+68,52,89,84,55,73,9,8,7,6,24,Urban,B.Com
+66,91,81,51,83,84,2,4,10,5,12,Rural,B.Com
+48,79,51,93,93,71,1,10,8,3,16,Rural,Economics / Finance
+68,98,83,54,63,49,9,7,1,8,79,Semi-Urban,Chartered Accountant (CA)
+58,56,57,60,83,83,6,3,10,4,16,Urban,B.Com
+74,47,60,66,80,73,3,7,2,4,75,Rural,B.Com
+92,68,50,61,85,59,6,3,1,8,67,Semi-Urban,BBA
+66,35,48,41,98,47,8,6,8,7,0,Urban,BBA
+52,66,35,100,76,85,10,9,10,8,18,Urban,BBA
+46,44,40,96,100,47,4,2,4,8,94,Rural,BBA
+90,42,77,97,46,59,2,8,1,4,10,Semi-Urban,B.Com
+53,70,80,63,75,83,8,8,5,6,46,Urban,Chartered Accountant (CA)
+75,46,54,53,39,54,9,9,3,7,62,Rural,B.Com
+47,98,56,36,59,100,5,1,2,7,37,Rural,B.Com
+62,48,66,78,92,77,4,3,1,3,16,Rural,B.Com
+56,81,41,46,88,97,5,8,9,1,79,Rural,Banking
+46,47,39,82,67,71,5,10,5,2,99,Semi-Urban,B.Com
+77,75,72,67,42,75,4,1,9,8,60,Rural,Banking
+94,89,86,77,60,91,10,6,7,2,54,Semi-Urban,Chartered Accountant (CA)
+71,84,79,49,41,56,3,8,1,6,59,Urban,B.Com
+62,86,83,83,60,90,6,3,7,9,43,Semi-Urban,Economics / Finance
+46,70,37,88,55,83,3,9,8,3,36,Urban,Economics / Finance
+84,90,97,60,80,92,4,2,4,2,22,Urban,B.Com
+48,71,45,70,49,76,3,9,7,1,64,Rural,Economics / Finance
+53,66,79,91,55,62,10,9,5,8,29,Urban,Chartered Accountant (CA)
+68,98,69,56,73,94,6,7,7,4,55,Semi-Urban,B.Com
+59,55,68,69,39,95,3,7,5,10,41,Semi-Urban,B.Com
+50,38,48,75,81,72,5,5,2,3,44,Urban,B.Com
+90,37,51,51,54,43,9,8,4,6,17,Urban,B.Com
+65,58,45,52,69,94,8,4,8,1,93,Urban,B.Com
+57,50,77,84,47,46,3,10,2,9,34,Urban,B.Com
+65,87,73,53,78,85,5,8,6,2,6,Rural,B.Com
+86,54,93,38,74,40,3,8,7,6,22,Rural,B.Com
+77,70,52,67,43,81,7,4,7,8,23,Urban,B.Com
+67,89,49,85,84,86,3,9,7,4,45,Urban,Economics / Finance
+99,47,72,70,71,81,8,3,3,5,88,Urban,B.Com
+65,73,60,76,96,92,3,2,9,5,28,Semi-Urban,Economics / Finance
+62,94,48,74,98,69,3,10,10,6,39,Urban,Economics / Finance
+90,65,49,68,96,49,9,5,7,6,88,Urban,Banking
+51,52,78,90,51,81,7,5,5,7,47,Semi-Urban,B.Com
+90,86,51,72,35,50,1,8,4,5,41,Urban,Economics / Finance
+86,52,43,100,94,83,5,2,9,2,0,Urban,B.Com
+100,54,36,35,88,58,2,8,4,6,19,Rural,B.Com
+53,94,50,47,87,45,9,6,2,1,13,Semi-Urban,B.Com
+46,54,50,64,85,90,9,7,3,3,76,Rural,B.Com
+90,74,63,57,51,96,5,5,5,9,84,Semi-Urban,Banking
+67,57,41,77,96,73,6,9,1,3,43,Rural,B.Com
+46,92,77,95,72,67,9,9,9,9,49,Urban,Chartered Accountant (CA)
+70,95,97,60,60,92,9,7,4,8,72,Semi-Urban,Chartered Accountant (CA)
+48,35,40,90,63,83,3,8,10,9,80,Rural,B.Com
+82,76,84,48,79,72,4,2,3,4,66,Urban,Banking
+83,77,73,78,35,72,2,10,8,4,61,Rural,Economics / Finance
+58,42,82,75,70,66,9,1,5,10,77,Urban,BBA
+92,93,63,72,68,40,4,10,3,7,70,Rural,Economics / Finance
+81,100,49,78,85,40,6,9,1,1,51,Urban,Economics / Finance
+82,71,68,69,94,78,4,6,8,1,46,Rural,B.Com
+57,51,90,70,76,57,3,7,7,8,28,Semi-Urban,BBA
+78,36,61,81,91,97,3,1,2,10,9,Urban,BBA
+69,54,49,45,50,69,6,8,2,8,35,Rural,B.Com
+57,81,58,81,52,71,3,4,10,5,36,Urban,Economics / Finance
+45,61,51,80,68,42,8,10,8,10,62,Rural,Economics / Finance
+56,60,92,72,83,82,3,5,3,3,88,Urban,Economics / Finance
+58,42,41,93,36,44,2,2,4,6,91,Rural,B.Com
+98,56,38,55,57,81,9,4,10,1,53,Rural,B.Com
+51,75,96,91,67,98,10,8,8,1,72,Semi-Urban,Chartered Accountant (CA)
+75,59,50,40,51,48,10,7,8,2,100,Rural,B.Com
+76,41,54,53,96,53,9,4,1,10,83,Rural,BBA
+68,64,42,44,70,78,8,1,8,1,73,Rural,B.Com
+82,67,65,96,69,83,6,7,6,9,79,Urban,Economics / Finance
+84,92,37,77,42,48,8,10,3,7,42,Rural,Economics / Finance
+77,48,67,61,46,85,7,4,2,10,13,Rural,B.Com
+71,59,49,64,78,48,1,2,6,3,65,Rural,B.Com
+64,63,97,75,82,66,5,9,1,6,63,Rural,Economics / Finance
+50,69,55,81,94,87,1,9,10,9,16,Rural,BBA
+69,68,60,40,44,56,3,5,7,5,55,Semi-Urban,B.Com
+62,41,51,43,80,76,7,1,7,9,63,Urban,BBA
+65,79,42,44,88,41,7,2,6,6,79,Urban,Banking
+54,43,66,36,55,87,3,6,2,10,83,Urban,B.Com
+52,70,48,49,69,95,6,4,9,9,81,Urban,Banking
+75,75,60,64,46,70,2,2,4,10,19,Semi-Urban,B.Com
+81,53,86,78,61,77,5,4,6,5,41,Semi-Urban,B.Com
+72,91,86,56,51,72,1,6,10,7,70,Urban,Banking
+92,85,64,75,67,89,7,2,10,4,65,Semi-Urban,Economics / Finance
+87,47,35,66,44,54,3,1,10,6,22,Semi-Urban,B.Com
+80,40,100,66,87,83,5,3,2,7,39,Rural,BBA
+90,54,48,48,83,42,5,2,5,9,9,Semi-Urban,BBA
+91,53,87,83,42,96,5,9,8,8,81,Rural,B.Com
+93,64,60,54,79,69,5,2,10,10,30,Rural,BBA
+91,46,79,100,66,80,2,7,5,5,62,Rural,B.Com
+85,46,71,89,79,67,7,5,8,9,51,Semi-Urban,BBA
+94,82,88,40,84,88,2,8,5,3,40,Rural,B.Com
+68,97,53,35,67,72,7,2,6,1,73,Urban,Banking
+53,42,93,79,67,82,6,3,8,6,33,Rural,B.Com
+83,50,65,83,78,54,1,10,4,7,83,Semi-Urban,BBA
+92,87,67,79,98,69,3,8,7,8,80,Semi-Urban,BBA
+59,55,55,94,99,60,7,5,10,7,84,Semi-Urban,BBA
+50,88,38,79,88,56,5,7,8,4,33,Semi-Urban,Economics / Finance
+82,67,89,57,78,75,3,8,8,3,90,Urban,Banking
+52,60,84,83,47,78,7,7,4,10,57,Urban,Economics / Finance
+56,72,37,96,65,52,8,5,8,4,63,Semi-Urban,Economics / Finance
+48,74,92,79,87,66,6,4,4,4,12,Semi-Urban,Economics / Finance
+86,85,48,77,37,64,2,6,8,8,64,Semi-Urban,Economics / Finance
+92,53,69,67,76,90,6,7,6,6,72,Urban,B.Com
+91,99,76,89,93,41,10,6,3,7,72,Semi-Urban,Chartered Accountant (CA)
+82,47,86,64,46,51,5,8,7,9,43,Rural,B.Com
+68,76,83,54,42,90,1,4,6,6,35,Rural,B.Com
+52,94,58,51,99,78,10,7,7,5,27,Rural,B.Com
+58,48,88,85,64,69,7,6,5,3,66,Semi-Urban,B.Com
+65,50,38,54,79,52,2,9,3,1,43,Semi-Urban,B.Com
+95,51,38,67,96,56,10,8,10,4,41,Semi-Urban,B.Com
+87,82,76,91,88,72,8,1,3,9,83,Urban,Chartered Accountant (CA)
+92,90,43,39,98,91,3,4,9,4,38,Semi-Urban,B.Com
+68,55,70,52,35,68,1,5,9,7,5,Rural,B.Com
+89,82,84,90,43,97,5,9,1,9,60,Urban,Economics / Finance
+94,99,48,57,62,68,10,8,1,2,42,Rural,B.Com
+54,97,75,98,52,45,1,7,4,7,40,Urban,Economics / Finance
+55,89,61,46,81,73,8,4,7,10,33,Semi-Urban,BBA
+45,93,84,42,74,85,4,1,10,4,2,Rural,B.Com
+63,99,91,69,86,72,3,1,4,10,75,Semi-Urban,BBA
+71,58,45,42,82,71,10,8,9,8,4,Urban,BBA
+69,76,44,60,60,60,7,7,4,8,57,Semi-Urban,B.Com
+86,36,94,67,80,56,4,9,9,7,84,Urban,BBA
+47,66,67,98,44,44,4,3,6,6,40,Urban,Economics / Finance
+59,86,42,90,64,49,8,2,8,6,12,Rural,Economics / Finance
+73,96,41,78,40,74,5,4,6,1,48,Urban,Economics / Finance
+100,46,91,63,96,73,5,8,9,6,14,Urban,B.Com
+60,78,81,67,60,74,8,7,10,1,42,Rural,Chartered Accountant (CA)
+91,78,76,46,70,54,2,9,8,1,64,Urban,Banking
+93,61,54,52,98,100,9,10,6,9,0,Semi-Urban,BBA
+91,67,56,99,45,82,10,10,6,1,62,Semi-Urban,Economics / Finance
+93,51,91,48,42,95,7,2,3,5,12,Semi-Urban,B.Com
+45,55,90,36,65,52,6,9,8,8,94,Semi-Urban,B.Com
+74,61,94,49,90,63,7,5,6,6,13,Rural,B.Com
+87,46,89,93,54,99,5,7,1,10,43,Urban,B.Com
+66,99,54,81,82,68,10,8,8,2,85,Rural,Economics / Finance
+77,89,97,53,92,65,1,5,8,3,68,Urban,Banking
+58,42,49,79,79,42,9,4,1,2,79,Semi-Urban,B.Com
+50,78,39,91,83,58,5,8,7,2,61,Rural,Economics / Finance
+49,88,71,67,83,40,5,9,2,6,84,Semi-Urban,Banking
+83,97,37,52,71,59,4,4,8,1,98,Rural,Banking
+93,87,44,63,43,65,5,1,4,3,5,Semi-Urban,B.Com
+81,45,55,43,36,88,4,10,3,9,82,Semi-Urban,B.Com
+73,73,94,68,93,47,6,9,8,4,87,Rural,Banking
+91,87,45,56,39,87,2,5,10,7,42,Semi-Urban,B.Com
+82,66,96,59,67,91,7,1,4,6,9,Rural,Chartered Accountant (CA)
+76,62,43,65,91,70,8,10,9,10,73,Urban,BBA
+81,51,82,36,76,81,9,4,9,8,72,Urban,BBA
+73,68,54,52,94,92,7,4,9,2,27,Urban,B.Com
+64,71,50,69,89,75,1,8,3,6,81,Rural,Banking
+57,93,85,85,53,92,10,6,3,10,47,Urban,Chartered Accountant (CA)
+67,49,90,49,39,83,3,6,1,7,46,Rural,B.Com
+74,46,88,66,35,55,1,7,4,6,67,Urban,B.Com
+78,51,67,64,47,51,7,2,3,4,88,Semi-Urban,B.Com
+74,68,67,65,90,70,8,5,3,1,97,Urban,Banking
+52,70,90,80,44,77,10,4,8,4,17,Rural,Chartered Accountant (CA)
+90,37,49,94,89,45,9,4,4,6,15,Semi-Urban,B.Com
+62,50,48,96,52,47,5,8,9,9,41,Semi-Urban,B.Com
+62,82,62,71,54,77,9,7,4,7,49,Rural,Economics / Finance
+53,77,70,37,95,93,4,3,4,1,25,Urban,B.Com
+66,78,75,70,64,88,7,1,9,4,75,Urban,Chartered Accountant (CA)
+66,41,96,92,78,97,5,6,10,8,8,Semi-Urban,BBA
+63,54,98,61,41,93,8,8,3,4,65,Rural,B.Com
+68,46,97,47,58,77,7,10,7,8,26,Rural,B.Com
+97,36,42,51,82,100,2,5,4,2,83,Urban,B.Com
+75,50,47,38,36,89,1,10,6,6,19,Urban,B.Com
+96,44,75,95,36,56,7,1,1,6,85,Urban,B.Com
+80,58,69,67,51,44,3,3,2,9,58,Semi-Urban,B.Com
+83,61,49,70,91,51,9,4,10,3,100,Semi-Urban,Economics / Finance
+48,99,39,36,80,50,9,8,10,7,62,Rural,BBA
+53,76,84,85,59,61,2,6,5,10,68,Semi-Urban,Economics / Finance
+74,98,56,47,61,86,5,9,6,7,35,Urban,B.Com
+55,68,39,54,97,84,10,9,5,6,95,Urban,Banking
+72,62,77,75,78,68,4,2,9,4,13,Semi-Urban,Economics / Finance
+94,51,53,63,100,84,7,6,8,10,20,Urban,BBA
+65,59,54,56,83,64,6,3,2,3,42,Rural,B.Com
+59,70,76,79,64,78,10,8,5,10,87,Semi-Urban,Chartered Accountant (CA)
+81,56,58,67,51,91,10,6,3,5,9,Semi-Urban,B.Com
+88,53,49,73,39,90,6,9,6,4,14,Rural,B.Com
+79,49,81,90,54,76,9,5,6,7,90,Semi-Urban,B.Com
+64,55,85,64,82,40,3,10,9,1,39,Urban,B.Com
+71,58,84,88,62,43,3,5,4,5,8,Rural,B.Com
+76,84,59,73,60,99,4,6,10,6,40,Urban,Economics / Finance
+94,55,59,52,49,81,4,7,1,5,17,Rural,B.Com
+94,52,98,59,60,44,8,10,6,1,89,Rural,B.Com
+51,84,80,42,36,57,4,8,7,2,41,Rural,B.Com
+96,83,90,64,89,67,3,9,4,2,51,Semi-Urban,B.Com
+60,94,81,49,90,66,1,9,2,8,47,Semi-Urban,BBA
+60,49,51,86,44,86,1,8,2,8,64,Rural,B.Com
+49,70,43,48,56,55,9,3,1,6,31,Rural,B.Com
+70,65,54,75,78,89,2,10,7,6,62,Urban,Economics / Finance
+77,41,64,45,55,71,5,10,3,5,43,Rural,B.Com
+67,89,44,76,89,89,8,4,10,1,17,Urban,Economics / Finance
+65,99,59,65,53,69,9,4,1,2,67,Urban,Banking
+50,41,35,93,68,73,4,8,3,8,86,Urban,B.Com
+59,62,48,92,91,91,5,2,2,2,57,Urban,Economics / Finance
+88,88,64,93,92,95,8,6,10,8,82,Urban,BBA
+90,75,91,87,72,40,4,1,4,1,76,Semi-Urban,Economics / Finance
+80,40,84,36,40,50,10,6,3,2,18,Urban,B.Com
+96,92,56,79,96,81,3,9,10,5,94,Urban,Economics / Finance
+66,88,92,87,53,73,2,6,8,8,71,Rural,Economics / Finance
+46,97,76,68,63,65,7,4,6,9,84,Rural,Chartered Accountant (CA)
+51,57,66,57,50,44,10,8,2,4,0,Semi-Urban,B.Com
+63,62,39,64,53,79,10,9,3,9,95,Semi-Urban,B.Com
+59,80,71,94,96,70,2,7,1,7,37,Rural,BBA
+53,66,64,40,95,56,5,7,4,2,62,Urban,Banking
+66,83,52,95,41,46,1,8,4,8,31,Urban,Economics / Finance
+83,37,41,46,57,64,1,3,1,6,27,Rural,B.Com
+62,78,98,71,37,53,7,7,1,6,82,Rural,Chartered Accountant (CA)
+49,86,60,73,79,52,7,8,5,4,80,Semi-Urban,Economics / Finance
+55,76,73,90,81,77,2,2,9,6,53,Semi-Urban,Economics / Finance
+87,38,41,91,64,98,1,5,8,7,28,Rural,B.Com
+93,82,53,97,36,92,1,4,8,9,94,Urban,Economics / Finance
+79,55,51,66,57,45,6,1,1,4,57,Semi-Urban,B.Com
+71,50,40,41,48,42,1,1,4,4,28,Rural,B.Com
+84,75,56,38,57,77,4,4,2,1,31,Semi-Urban,B.Com
+70,75,83,75,93,43,3,3,6,1,48,Rural,Economics / Finance
+58,71,64,48,61,42,6,7,3,9,97,Rural,Banking
+54,81,57,93,54,84,4,2,10,9,0,Urban,Economics / Finance
+51,80,58,70,84,95,5,10,6,6,88,Semi-Urban,Economics / Finance
+88,95,89,68,52,95,9,3,5,9,5,Semi-Urban,Chartered Accountant (CA)
+76,73,38,50,86,88,3,9,1,2,1,Semi-Urban,B.Com
+99,38,46,88,94,68,4,1,1,8,17,Urban,BBA
+54,58,51,90,86,46,4,3,1,2,14,Urban,B.Com
+100,53,62,56,62,55,2,1,2,9,44,Semi-Urban,B.Com
+95,97,60,35,96,68,8,10,7,3,76,Rural,Banking
+99,39,79,46,82,56,5,10,10,4,82,Urban,B.Com
+77,76,55,95,100,76,5,10,1,4,38,Urban,Economics / Finance
+58,81,36,100,82,41,1,2,3,4,80,Rural,Economics / Finance
+97,47,92,97,99,79,10,4,9,2,39,Semi-Urban,B.Com
+65,67,76,71,35,52,10,1,7,8,57,Urban,Chartered Accountant (CA)
+67,79,99,38,95,100,9,3,6,4,0,Rural,Chartered Accountant (CA)
+73,53,77,73,57,40,9,4,8,1,39,Urban,B.Com
+99,77,44,100,51,99,6,9,1,10,51,Semi-Urban,Economics / Finance
+90,81,43,80,88,93,4,4,9,1,84,Urban,Economics / Finance
+53,59,60,90,83,57,1,9,10,5,35,Rural,B.Com
+52,69,38,96,97,70,8,7,5,3,36,Rural,Economics / Finance
+65,92,50,87,52,96,6,1,3,4,47,Semi-Urban,Economics / Finance
+90,79,79,49,52,70,6,10,9,1,100,Rural,Banking
+67,80,50,89,64,68,9,3,8,1,25,Urban,Economics / Finance
+61,98,92,37,62,71,4,8,6,9,64,Rural,Banking
+60,68,79,66,78,85,1,4,9,4,24,Urban,B.Com
+70,38,60,47,85,86,1,10,7,8,86,Semi-Urban,BBA
+80,90,82,92,49,47,5,5,7,4,18,Semi-Urban,Economics / Finance
+90,72,47,78,56,46,4,3,3,3,15,Semi-Urban,Economics / Finance
+82,72,58,84,91,83,8,6,1,2,77,Urban,Economics / Finance
+100,96,48,100,94,60,3,1,7,9,43,Rural,BBA
+79,40,37,70,35,73,1,10,2,4,5,Semi-Urban,B.Com
+88,74,64,65,92,94,4,7,1,10,42,Semi-Urban,BBA
+45,58,54,42,64,57,6,10,4,3,12,Semi-Urban,B.Com
+53,87,43,60,67,72,9,4,8,4,27,Rural,B.Com
+78,83,40,67,39,58,2,3,2,10,1,Rural,B.Com
+95,69,78,63,70,53,10,1,2,7,12,Urban,Chartered Accountant (CA)
+89,88,36,91,68,83,5,5,1,5,0,Rural,Economics / Finance
+69,38,44,54,74,42,4,3,7,6,96,Urban,B.Com
+82,98,91,63,100,83,3,9,6,1,1,Semi-Urban,B.Com
+58,52,56,47,44,66,9,9,10,9,95,Rural,B.Com
+70,75,64,63,48,84,4,7,5,7,5,Semi-Urban,B.Com
+69,38,68,56,90,85,8,8,5,10,34,Rural,BBA
+58,58,96,78,48,48,3,6,3,9,48,Urban,B.Com
+72,37,94,93,57,72,6,7,9,9,84,Rural,B.Com
+75,83,94,98,72,46,7,8,5,10,9,Rural,Chartered Accountant (CA)
+100,38,65,51,42,91,5,4,7,10,50,Semi-Urban,B.Com
+88,45,46,44,88,73,8,6,8,6,99,Semi-Urban,B.Com
+49,54,83,86,100,58,10,4,7,9,79,Rural,BBA
+66,39,58,49,60,94,2,2,5,6,44,Urban,B.Com
+60,89,90,63,98,40,10,4,10,5,49,Rural,Chartered Accountant (CA)
+80,69,63,41,96,46,2,5,5,8,71,Urban,BBA
+96,35,72,41,90,87,9,8,3,9,41,Semi-Urban,BBA
+99,58,53,84,52,69,9,7,7,5,44,Rural,B.Com
+89,60,83,52,74,57,1,1,7,7,13,Urban,BBA
+88,71,71,62,41,84,9,4,1,5,13,Rural,B.Com
+99,91,38,83,69,85,5,6,9,9,9,Urban,Economics / Finance
+46,97,50,50,37,64,2,7,10,8,31,Semi-Urban,B.Com
+93,37,39,91,78,64,6,7,8,10,9,Urban,BBA
+62,61,69,96,52,46,7,6,10,4,75,Rural,Economics / Finance
+92,60,74,80,45,90,8,4,5,9,12,Semi-Urban,Economics / Finance
+78,37,49,90,77,96,10,9,3,5,47,Semi-Urban,B.Com
+97,70,57,89,89,100,6,1,3,5,19,Urban,Economics / Finance
+76,91,63,80,69,54,10,4,9,1,50,Rural,Economics / Finance
+64,50,70,73,45,59,10,8,1,3,89,Rural,B.Com
+50,69,42,71,84,98,5,9,5,3,45,Rural,Economics / Finance
+84,55,39,40,77,65,6,3,7,9,11,Rural,BBA
+45,68,50,48,95,92,6,10,2,1,54,Semi-Urban,B.Com
+83,47,47,50,88,69,7,1,8,6,11,Urban,B.Com
+59,86,69,72,76,84,8,1,7,8,4,Urban,BBA
+71,99,100,99,76,74,2,7,2,9,5,Rural,BBA
+97,53,43,67,42,77,7,2,7,1,6,Semi-Urban,B.Com
+62,90,66,44,74,49,2,4,1,8,96,Urban,BBA
+66,82,66,79,36,98,3,7,1,9,82,Semi-Urban,Economics / Finance
+54,93,49,65,63,50,8,9,9,10,92,Urban,Banking
+65,65,87,98,36,99,6,5,4,6,60,Semi-Urban,Economics / Finance
+64,56,77,54,82,96,7,6,3,4,12,Rural,B.Com
+55,35,75,44,37,47,4,8,7,4,46,Semi-Urban,B.Com
+95,71,97,61,37,78,6,1,10,5,28,Rural,B.Com
+46,46,47,73,73,77,5,9,2,3,8,Urban,B.Com
+78,53,52,80,75,84,1,6,4,10,42,Urban,BBA
+82,72,81,41,46,91,9,1,9,8,47,Semi-Urban,Chartered Accountant (CA)
+67,49,72,62,55,83,8,10,9,5,13,Rural,B.Com
+50,62,71,67,46,51,3,3,2,6,86,Rural,B.Com
+75,93,47,53,70,61,4,4,7,6,43,Urban,B.Com
+61,42,67,86,47,95,10,2,10,3,43,Urban,B.Com
+81,90,85,90,76,52,2,4,2,5,2,Semi-Urban,Economics / Finance
+87,71,86,40,55,97,5,3,4,3,31,Rural,B.Com
+54,91,60,36,83,87,3,3,4,4,93,Urban,Banking
+64,94,93,76,57,80,9,1,9,1,1,Rural,Chartered Accountant (CA)
+59,91,75,48,42,82,7,3,10,3,45,Urban,Chartered Accountant (CA)
+76,80,48,37,47,47,8,6,2,6,45,Rural,B.Com
+71,69,96,80,58,40,10,3,3,8,45,Semi-Urban,Chartered Accountant (CA)
+81,73,92,60,91,45,8,9,8,2,87,Urban,Chartered Accountant (CA)
+54,56,46,63,65,45,7,5,1,8,93,Rural,B.Com
+63,56,94,56,51,70,7,1,7,8,3,Semi-Urban,B.Com
+60,93,75,94,92,77,8,9,10,10,10,Rural,Chartered Accountant (CA)
+57,67,86,62,38,67,2,3,3,10,51,Urban,B.Com
+62,100,74,100,56,55,5,10,9,2,47,Urban,Economics / Finance
+78,97,74,90,82,76,2,7,10,8,20,Urban,BBA
+83,81,96,72,60,79,3,2,8,6,60,Urban,Economics / Finance
+54,81,78,96,41,77,5,3,1,8,22,Semi-Urban,Economics / Finance
+80,87,55,71,83,64,7,2,6,1,1,Rural,Economics / Finance
+83,57,40,75,76,92,5,8,7,1,9,Urban,B.Com
+99,84,42,35,35,42,7,7,8,4,30,Rural,B.Com
+68,96,53,74,51,89,3,7,10,3,72,Rural,Economics / Finance
+100,59,38,86,41,80,4,7,6,9,8,Rural,B.Com
+57,97,36,65,72,91,7,8,10,1,36,Semi-Urban,B.Com
+46,39,90,76,98,97,1,7,6,2,66,Semi-Urban,B.Com
+92,61,51,86,91,69,8,3,7,1,15,Urban,Economics / Finance
+84,61,81,48,36,78,7,6,10,5,37,Urban,B.Com
+96,51,59,98,45,57,4,3,3,6,86,Rural,B.Com
+91,43,100,81,84,84,3,10,1,8,36,Rural,BBA
+55,92,68,73,50,46,4,5,6,7,12,Semi-Urban,Economics / Finance
+78,47,63,81,45,77,3,4,7,7,30,Urban,B.Com
+54,64,63,77,56,87,7,8,9,6,26,Rural,Economics / Finance
+48,37,74,62,49,90,10,3,5,8,1,Urban,B.Com
+92,71,91,46,69,61,4,5,8,4,6,Urban,B.Com
+57,54,39,80,69,40,10,1,8,4,60,Semi-Urban,B.Com
+59,56,43,81,37,91,2,7,4,4,87,Urban,B.Com
+95,79,62,42,76,56,9,4,5,10,98,Urban,BBA
+56,88,66,99,77,44,3,4,5,1,25,Rural,Economics / Finance
+69,88,81,70,69,82,1,5,4,10,51,Rural,Economics / Finance
+87,84,61,44,96,97,4,1,2,10,34,Urban,BBA
+78,60,92,40,84,88,10,9,1,10,20,Urban,BBA
+76,97,100,69,67,90,2,8,10,7,80,Urban,Banking
+80,97,90,97,53,60,7,8,3,8,25,Rural,Chartered Accountant (CA)
+62,40,41,94,95,44,8,6,1,9,11,Urban,BBA
+81,49,51,71,85,81,3,10,8,9,44,Rural,BBA
+68,88,53,47,91,82,9,3,3,5,95,Semi-Urban,Banking
+56,63,99,83,38,52,7,2,3,4,96,Semi-Urban,Economics / Finance
+74,40,57,62,74,73,2,5,4,10,33,Urban,BBA
+73,86,42,50,64,62,4,1,10,9,38,Urban,B.Com
+58,65,55,84,40,99,7,10,9,10,43,Rural,Economics / Finance
+83,79,89,83,95,79,2,2,1,9,11,Rural,BBA
+87,43,54,83,48,44,9,8,1,6,42,Semi-Urban,B.Com
+71,98,36,35,98,80,8,5,8,2,58,Semi-Urban,B.Com
+100,39,89,70,89,49,5,4,2,2,3,Rural,B.Com
+66,84,95,57,64,98,9,8,9,7,79,Rural,Chartered Accountant (CA)
+55,70,86,39,48,59,4,7,4,4,24,Semi-Urban,B.Com
+49,36,46,62,78,52,5,7,8,5,11,Rural,B.Com
+63,94,61,61,48,71,8,8,6,2,51,Urban,B.Com
+65,76,35,56,47,53,10,1,6,4,79,Rural,Banking
+88,66,61,95,96,42,1,7,4,9,30,Semi-Urban,BBA
+87,66,64,95,62,84,10,10,10,1,27,Rural,Economics / Finance
+83,98,48,42,37,49,9,8,6,9,23,Urban,B.Com
+50,85,94,63,50,93,4,5,7,7,59,Urban,B.Com
+50,63,52,58,85,56,4,5,3,7,90,Rural,BBA
+70,88,45,77,42,98,7,9,5,7,39,Semi-Urban,Economics / Finance
+50,38,95,98,70,80,7,6,2,1,29,Rural,B.Com
+69,38,52,79,99,73,9,1,8,9,33,Semi-Urban,BBA
+99,44,92,37,90,66,10,6,9,5,67,Rural,B.Com
+100,87,53,38,63,84,9,5,6,4,72,Rural,Banking
+92,52,51,78,58,88,6,2,3,9,11,Urban,B.Com
+50,89,71,87,48,89,5,8,5,3,95,Rural,Economics / Finance
+47,82,90,73,75,87,2,6,7,7,95,Urban,BBA
+60,70,100,83,37,87,7,5,7,9,71,Semi-Urban,Chartered Accountant (CA)
+48,45,42,54,96,82,7,2,9,6,99,Rural,B.Com
+51,44,74,38,53,85,1,6,6,7,0,Urban,B.Com
+65,41,41,57,94,61,10,2,5,7,65,Rural,BBA
+58,59,67,82,73,97,4,5,1,5,58,Urban,B.Com
+58,97,88,79,84,98,9,1,2,8,12,Rural,Chartered Accountant (CA)
+95,36,44,64,99,84,10,3,5,3,84,Urban,B.Com
+84,60,64,58,72,80,5,10,7,1,79,Urban,B.Com
+92,72,51,75,88,79,10,10,8,2,97,Rural,Economics / Finance
+100,90,64,79,86,43,7,4,10,6,33,Rural,Economics / Finance
+76,84,62,71,66,56,2,3,9,9,60,Semi-Urban,Economics / Finance
+78,42,69,57,72,58,6,4,1,8,72,Semi-Urban,BBA
+79,93,35,39,53,97,9,10,9,6,84,Semi-Urban,Banking
+97,91,85,39,56,98,2,7,9,10,24,Urban,B.Com
+98,54,78,75,76,50,6,8,2,4,14,Rural,B.Com
+71,53,59,56,96,76,10,1,4,4,95,Semi-Urban,B.Com
+90,74,55,49,37,56,1,5,8,9,89,Urban,Banking
+80,46,53,61,58,41,2,5,10,10,16,Rural,B.Com
+53,80,84,44,50,40,9,2,9,8,54,Urban,Chartered Accountant (CA)
+96,82,41,88,35,62,2,8,2,4,23,Rural,Economics / Finance
+95,64,72,35,67,84,1,9,6,10,61,Semi-Urban,B.Com
+92,40,64,57,59,52,9,1,6,5,95,Rural,B.Com
+86,71,93,44,35,84,4,7,2,7,4,Semi-Urban,B.Com
+98,82,67,91,59,83,9,7,2,2,67,Urban,Economics / Finance
+67,75,67,62,42,72,8,5,3,8,58,Urban,B.Com
+100,69,70,87,46,67,7,1,8,3,54,Urban,Economics / Finance
+57,84,63,92,60,62,1,5,7,5,4,Semi-Urban,Economics / Finance
+70,77,93,92,36,83,10,10,9,3,48,Urban,Chartered Accountant (CA)
+50,57,77,78,100,84,3,3,8,4,96,Urban,B.Com
+62,43,82,70,52,79,6,9,2,1,87,Urban,B.Com
+94,76,87,96,96,43,2,3,3,9,60,Rural,BBA
+93,56,57,41,56,78,8,3,5,10,40,Semi-Urban,B.Com
+53,80,92,63,87,57,9,5,8,8,67,Semi-Urban,Chartered Accountant (CA)
+61,55,82,43,39,69,6,6,8,1,78,Urban,B.Com
+47,65,41,50,49,46,3,6,8,8,79,Urban,Banking
+63,53,38,98,36,51,7,8,5,2,95,Urban,B.Com
+75,92,70,46,69,55,4,6,1,5,73,Semi-Urban,Banking
+49,44,59,75,51,90,4,1,9,2,30,Semi-Urban,B.Com
+73,38,65,38,52,98,2,8,2,10,86,Urban,B.Com
+86,66,77,91,49,89,4,3,7,6,8,Semi-Urban,Economics / Finance
+79,35,70,80,71,47,10,2,5,4,75,Semi-Urban,B.Com
+58,85,43,68,99,66,8,8,6,5,4,Urban,B.Com
+62,70,88,68,66,90,3,10,1,5,12,Semi-Urban,B.Com
+52,92,42,95,87,46,2,4,6,10,61,Semi-Urban,BBA
+88,54,36,64,85,83,10,6,10,3,2,Rural,B.Com
+91,72,68,85,65,79,3,5,9,2,24,Urban,Economics / Finance
+59,59,85,87,44,88,6,9,1,2,45,Semi-Urban,B.Com
+55,50,66,36,92,65,5,6,9,7,58,Rural,BBA
+59,92,37,92,61,54,3,1,5,4,10,Rural,Economics / Finance
+48,88,94,62,44,98,5,4,1,3,45,Urban,B.Com
+48,76,61,42,80,47,9,10,1,1,82,Semi-Urban,Banking
+70,73,43,61,54,77,1,6,4,3,21,Urban,B.Com
+98,42,41,35,88,51,4,3,3,10,92,Urban,BBA
+89,49,97,57,77,49,4,1,2,7,31,Semi-Urban,BBA
+61,56,69,57,59,44,6,7,10,6,5,Rural,B.Com
+63,46,47,84,65,52,7,6,10,3,70,Semi-Urban,B.Com
+75,78,42,62,89,42,7,1,2,5,79,Urban,Banking
+69,51,71,40,80,53,3,5,2,8,75,Urban,BBA
+73,83,36,99,80,94,2,5,5,1,26,Rural,Economics / Finance
+80,73,92,79,48,61,1,6,10,2,57,Urban,Economics / Finance
+100,57,54,38,83,69,10,9,3,8,36,Rural,BBA
+95,91,37,97,46,54,10,3,6,2,24,Semi-Urban,Economics / Finance
+68,92,70,70,55,69,1,4,6,10,61,Rural,Economics / Finance
+55,37,91,87,100,51,9,2,5,7,18,Urban,BBA
+70,69,53,65,78,58,4,10,1,3,89,Urban,Banking
+52,59,59,47,76,54,7,4,3,3,49,Rural,B.Com
+84,76,49,94,92,44,1,8,2,1,24,Rural,Economics / Finance
+71,90,59,39,96,82,8,4,1,9,90,Semi-Urban,BBA
+54,56,62,82,94,59,1,2,7,3,97,Semi-Urban,B.Com
+58,35,49,49,77,44,8,6,7,6,62,Rural,B.Com
+95,77,85,60,80,51,9,9,4,2,45,Semi-Urban,Chartered Accountant (CA)
+73,73,74,85,36,65,1,3,8,8,30,Semi-Urban,Economics / Finance
+63,50,57,45,88,49,3,9,5,4,56,Semi-Urban,B.Com
+70,38,50,56,98,82,6,10,5,10,38,Rural,BBA
+66,64,64,67,64,76,5,10,6,6,55,Rural,B.Com
+80,97,37,91,50,79,5,8,6,5,76,Urban,Economics / Finance
+87,62,79,92,63,70,9,6,9,1,69,Urban,Economics / Finance
+60,37,97,56,52,96,10,2,9,8,22,Urban,B.Com
+88,81,44,75,83,54,8,10,4,5,45,Semi-Urban,Economics / Finance
+82,73,76,85,84,67,9,2,9,10,3,Urban,Chartered Accountant (CA)
+47,66,81,96,50,43,2,10,6,10,64,Urban,Economics / Finance
+53,97,93,68,71,73,5,1,5,3,13,Semi-Urban,B.Com
+96,35,51,90,39,56,2,9,7,3,46,Rural,B.Com
+93,57,55,63,94,85,4,10,4,5,6,Urban,B.Com
+99,99,55,41,78,43,7,8,2,2,100,Rural,Banking
+93,77,61,38,70,58,2,4,8,3,85,Semi-Urban,Banking
+61,57,78,80,46,93,10,4,7,6,65,Semi-Urban,B.Com
+53,58,95,37,63,60,6,4,6,9,86,Rural,B.Com
+50,61,94,61,66,68,1,5,6,9,12,Semi-Urban,B.Com
+98,40,70,84,95,87,3,1,2,7,56,Urban,BBA
+75,80,41,48,43,48,1,10,5,2,85,Semi-Urban,Banking
+59,57,62,77,97,100,1,4,3,5,22,Rural,B.Com
+45,61,77,59,88,45,4,1,9,10,45,Rural,BBA
+99,89,58,58,37,79,4,7,5,4,76,Semi-Urban,Banking
+46,42,89,71,48,87,9,2,3,4,4,Semi-Urban,B.Com
+72,52,45,38,54,44,6,1,6,9,2,Semi-Urban,B.Com
+100,92,86,49,35,47,1,5,7,3,44,Rural,B.Com
+61,64,71,52,45,99,7,6,10,6,8,Urban,B.Com
+94,80,78,76,57,90,10,2,6,6,68,Semi-Urban,Chartered Accountant (CA)
+62,89,49,100,87,54,10,4,10,1,68,Rural,Economics / Finance
+88,41,86,47,66,78,4,9,3,6,100,Urban,B.Com
+58,64,68,73,83,76,8,10,5,5,42,Rural,Economics / Finance
+49,51,53,80,90,65,2,4,4,3,78,Semi-Urban,B.Com
+94,98,44,90,50,76,4,1,7,6,31,Urban,Economics / Finance
+53,86,67,36,48,76,1,1,6,1,52,Semi-Urban,B.Com
+71,71,36,77,53,90,3,4,10,1,28,Rural,Economics / Finance
+68,77,86,87,39,58,3,8,1,3,1,Rural,Economics / Finance
+50,82,70,82,63,95,9,8,9,8,4,Urban,Economics / Finance
+68,40,62,54,53,47,2,5,6,2,54,Rural,B.Com
+55,39,54,46,91,88,1,4,3,9,86,Semi-Urban,BBA
+96,87,76,79,58,62,4,1,6,5,26,Rural,Economics / Finance
+75,81,98,40,90,93,6,7,8,4,55,Urban,B.Com
+57,40,54,88,36,50,8,6,4,7,46,Rural,B.Com
+86,76,85,37,71,61,1,6,7,2,48,Semi-Urban,B.Com
+79,63,100,84,48,87,2,8,1,3,70,Semi-Urban,Economics / Finance
+76,43,91,80,92,95,7,3,5,7,34,Semi-Urban,BBA
+92,68,65,46,99,86,1,1,10,3,13,Semi-Urban,B.Com
+47,84,70,45,37,63,7,10,10,3,31,Rural,B.Com
+57,87,87,49,87,60,9,10,5,9,78,Rural,Chartered Accountant (CA)
+90,98,78,48,59,66,2,3,1,7,73,Rural,Banking
+90,43,95,58,99,77,6,5,4,3,29,Rural,B.Com
+51,85,66,60,77,84,7,8,7,8,8,Rural,BBA
+83,78,75,47,46,63,3,6,2,6,20,Rural,B.Com
+60,74,72,91,37,76,4,6,2,6,2,Rural,Economics / Finance
+86,61,97,72,78,47,7,6,9,9,57,Semi-Urban,BBA
+59,81,74,53,78,74,10,4,5,8,13,Rural,BBA
+100,47,45,36,64,90,8,5,2,7,69,Semi-Urban,B.Com
+55,41,81,44,64,87,9,9,1,8,11,Rural,B.Com
+78,37,40,93,61,58,8,4,7,4,81,Urban,B.Com
+49,76,48,99,46,58,2,3,3,3,76,Rural,Economics / Finance
+58,68,79,43,44,47,6,7,1,7,71,Semi-Urban,Banking
+67,93,84,98,90,82,4,8,10,4,72,Semi-Urban,Economics / Finance
+76,99,94,88,58,68,8,9,7,8,90,Semi-Urban,Chartered Accountant (CA)
+64,56,41,91,96,97,6,2,10,10,54,Urban,BBA
+70,59,86,52,58,93,8,9,3,8,84,Urban,B.Com
+70,60,100,74,48,72,9,7,1,5,17,Rural,Economics / Finance
+93,64,79,55,88,55,1,2,2,5,75,Semi-Urban,B.Com
+85,38,49,87,93,94,10,9,10,7,10,Semi-Urban,BBA
+96,59,90,74,97,94,2,6,4,4,30,Semi-Urban,B.Com
+60,90,78,39,43,43,5,10,5,1,15,Rural,B.Com
+94,49,86,65,78,92,4,2,8,1,37,Semi-Urban,B.Com
+69,48,78,59,69,68,8,1,9,7,95,Rural,B.Com
+67,51,63,36,45,55,3,1,5,5,5,Urban,B.Com
+67,92,91,95,73,84,6,9,2,6,36,Rural,Economics / Finance
+50,97,87,37,53,84,7,7,2,8,62,Urban,Chartered Accountant (CA)
+57,61,98,43,41,50,6,7,8,6,41,Semi-Urban,B.Com
+70,89,89,79,64,41,3,10,9,1,92,Rural,Economics / Finance
+82,99,59,76,78,44,9,8,10,4,39,Rural,Economics / Finance
+49,35,45,38,72,56,4,5,6,5,81,Urban,B.Com
+55,59,76,69,93,92,9,5,3,8,68,Urban,BBA
+68,81,87,79,91,60,6,8,3,1,13,Semi-Urban,Economics / Finance
+46,59,38,75,97,87,7,1,2,7,47,Rural,BBA
+59,85,58,54,90,77,9,6,4,3,46,Rural,B.Com
+51,91,73,63,60,53,4,7,2,10,93,Semi-Urban,Banking
+88,87,99,64,100,54,6,6,8,9,24,Semi-Urban,BBA
+61,86,36,94,91,84,1,9,7,10,21,Rural,BBA
+94,53,35,90,48,76,7,5,4,6,43,Urban,B.Com
+79,70,68,71,85,76,9,6,5,8,52,Rural,BBA
+71,95,99,79,37,100,10,8,2,9,46,Rural,Chartered Accountant (CA)
+71,96,40,41,47,76,1,4,1,9,72,Urban,Banking
+97,63,41,88,45,81,3,5,7,2,42,Urban,Economics / Finance
+99,97,93,64,36,63,10,1,2,8,36,Urban,Chartered Accountant (CA)
+67,64,75,85,49,95,1,10,10,7,75,Semi-Urban,Economics / Finance
+55,76,37,75,83,58,2,5,7,6,57,Urban,Economics / Finance
+63,73,62,91,36,45,5,9,8,9,54,Semi-Urban,Economics / Finance
+89,35,37,48,82,76,3,1,5,8,88,Urban,BBA
+98,47,87,84,53,98,10,5,9,7,37,Semi-Urban,B.Com
+74,38,84,39,68,73,1,2,10,7,1,Rural,B.Com
+98,56,44,93,46,54,2,7,1,6,87,Urban,B.Com
+50,72,82,49,63,41,9,10,8,2,42,Urban,Chartered Accountant (CA)
+82,59,75,67,77,56,7,4,9,3,14,Urban,B.Com
+80,87,36,52,66,86,1,1,4,3,79,Rural,Banking
+72,61,42,57,66,83,4,8,9,5,9,Urban,B.Com
+72,86,97,85,43,77,9,8,9,10,29,Urban,Chartered Accountant (CA)
+90,41,77,82,91,56,9,7,7,3,80,Rural,B.Com
+89,66,60,56,89,96,8,5,4,4,51,Semi-Urban,B.Com
+86,46,89,65,66,81,8,9,8,5,67,Rural,B.Com
+59,47,79,59,59,49,3,8,8,9,36,Rural,B.Com
+55,74,97,56,49,48,2,6,10,6,95,Urban,Banking
+79,77,96,86,60,69,7,4,9,8,64,Urban,Chartered Accountant (CA)
+73,72,70,88,43,81,5,8,2,8,39,Rural,Economics / Finance
+52,88,45,90,63,81,6,3,10,2,64,Urban,Economics / Finance
+76,90,45,35,40,66,10,8,8,1,23,Urban,B.Com
+50,57,51,59,72,42,3,10,10,2,70,Urban,B.Com
+61,44,83,96,82,42,9,7,9,7,42,Urban,BBA
+87,63,100,61,37,95,5,8,10,4,51,Semi-Urban,B.Com
+70,77,71,64,49,58,4,9,6,8,58,Urban,B.Com
+45,75,96,94,44,83,9,2,9,9,41,Urban,Chartered Accountant (CA)
+86,100,45,45,38,54,10,4,1,2,21,Semi-Urban,B.Com
+64,84,65,78,65,67,4,9,4,2,13,Semi-Urban,Economics / Finance
+73,67,64,43,72,64,2,7,8,8,84,Semi-Urban,BBA
+99,69,77,45,36,54,5,4,8,5,8,Rural,B.Com
+61,100,60,79,89,79,4,3,10,9,49,Semi-Urban,BBA
+63,58,100,55,76,99,8,7,4,10,1,Urban,BBA
+51,89,49,57,35,91,5,10,4,7,28,Semi-Urban,B.Com
+71,84,76,44,43,42,6,6,6,5,29,Semi-Urban,B.Com
+77,42,52,47,80,89,6,8,8,2,37,Rural,B.Com
+69,69,50,79,47,63,2,10,10,3,85,Semi-Urban,Economics / Finance
+49,68,98,46,93,60,9,3,5,3,72,Semi-Urban,Chartered Accountant (CA)
+86,73,65,80,91,81,5,2,1,2,3,Urban,Economics / Finance
+89,58,76,94,58,95,5,10,2,4,64,Urban,B.Com
+79,38,78,62,45,42,8,4,3,9,75,Urban,B.Com
+100,87,44,53,81,93,7,8,7,7,49,Semi-Urban,BBA
+47,59,59,40,49,59,10,8,3,4,5,Urban,B.Com
+96,53,60,82,89,64,10,6,4,5,41,Semi-Urban,B.Com
+79,37,75,66,70,69,4,1,7,10,88,Semi-Urban,BBA
+98,92,60,39,90,72,9,9,7,8,94,Semi-Urban,BBA
+92,100,96,90,70,75,8,7,1,10,19,Rural,Chartered Accountant (CA)
+80,60,67,35,84,74,3,1,6,8,4,Rural,BBA
+54,89,49,76,43,99,7,9,10,9,12,Semi-Urban,Economics / Finance
+52,94,65,89,68,72,4,7,6,10,65,Rural,Economics / Finance
+86,93,75,100,81,66,5,2,1,7,21,Urban,BBA
+56,62,59,35,66,68,4,9,8,7,7,Urban,B.Com
+72,65,49,94,73,72,6,7,8,5,7,Rural,Economics / Finance
+61,54,95,45,66,43,5,2,7,9,22,Semi-Urban,B.Com
+88,45,82,68,55,77,1,1,2,3,66,Semi-Urban,B.Com
+54,39,65,58,45,90,7,4,8,7,98,Semi-Urban,B.Com
+66,70,63,95,87,47,5,6,6,4,68,Semi-Urban,Economics / Finance
+94,81,47,48,43,67,6,5,7,6,51,Urban,B.Com
+66,85,71,79,71,53,2,1,7,10,59,Semi-Urban,BBA
+99,68,79,37,74,51,4,5,7,8,64,Rural,BBA
+91,46,35,45,85,76,1,2,3,8,30,Urban,BBA
+89,75,62,96,36,47,1,5,7,8,85,Urban,Economics / Finance
+70,73,41,91,65,73,8,9,3,8,96,Semi-Urban,Economics / Finance
+65,67,79,40,71,92,2,10,9,5,50,Rural,B.Com
+66,77,72,98,71,75,6,7,8,2,51,Rural,Economics / Finance
+47,39,76,41,52,96,6,10,2,1,62,Rural,B.Com
+72,38,49,36,57,98,7,3,10,1,33,Rural,B.Com
+54,73,38,86,90,66,8,5,6,4,42,Rural,Economics / Finance
+95,97,47,81,40,57,6,8,9,4,84,Semi-Urban,Economics / Finance
+76,36,100,66,56,65,9,10,7,5,11,Urban,B.Com
+76,74,52,98,35,92,5,10,5,2,93,Urban,Economics / Finance
+82,51,96,62,56,85,6,7,9,9,99,Urban,B.Com
+45,78,94,63,97,51,10,3,7,7,66,Urban,Chartered Accountant (CA)
+48,36,69,67,84,52,3,3,7,10,38,Rural,BBA
+93,37,51,59,48,68,5,7,3,3,32,Rural,B.Com
+95,51,95,65,49,79,8,1,4,9,33,Semi-Urban,B.Com
+73,79,45,67,72,40,6,9,5,4,23,Rural,B.Com
+89,91,99,94,77,59,8,1,3,2,69,Urban,Chartered Accountant (CA)
+70,63,75,49,53,95,9,9,1,10,52,Semi-Urban,B.Com
+72,53,36,52,74,97,5,8,4,9,76,Urban,BBA
+72,78,94,65,47,84,4,2,2,5,65,Rural,Banking
+78,36,71,97,90,85,8,7,5,6,42,Rural,B.Com
+60,86,88,71,52,98,1,3,1,6,26,Rural,Economics / Finance
+57,87,94,84,100,90,3,8,5,8,19,Rural,BBA
+46,93,81,70,36,53,6,4,10,4,92,Urban,Economics / Finance
+69,48,69,86,57,85,4,10,3,9,77,Semi-Urban,B.Com
+88,74,100,37,98,68,6,7,9,8,42,Rural,BBA
+59,74,95,55,92,84,9,4,1,8,20,Urban,Chartered Accountant (CA)
+79,74,40,45,98,81,10,8,8,7,38,Rural,BBA
+56,37,77,79,50,44,8,3,3,3,30,Urban,B.Com
+73,89,67,85,64,73,3,7,6,2,95,Urban,Economics / Finance
+61,53,48,83,85,73,4,5,3,10,77,Rural,BBA
+51,63,43,78,62,77,9,8,4,2,21,Semi-Urban,Economics / Finance
+81,41,35,66,43,82,1,6,5,4,48,Urban,B.Com
+77,52,75,51,47,88,1,9,8,1,22,Semi-Urban,B.Com
+80,84,64,74,46,68,1,10,2,1,49,Rural,Economics / Finance
+67,94,39,55,99,70,2,5,7,1,22,Semi-Urban,B.Com
+78,91,50,82,59,43,10,8,5,1,70,Rural,Economics / Finance
+79,57,90,50,86,66,6,10,7,8,86,Rural,BBA
+66,87,65,69,53,73,3,2,1,9,52,Semi-Urban,B.Com
+84,96,89,45,86,71,10,10,7,7,32,Semi-Urban,Chartered Accountant (CA)
+53,36,48,70,69,81,4,9,1,9,76,Semi-Urban,B.Com
+77,43,88,47,58,79,8,1,1,7,26,Urban,B.Com
+88,91,77,96,60,63,5,8,9,7,73,Urban,Economics / Finance
+75,87,77,61,35,88,3,2,5,9,60,Urban,Banking
+79,56,78,64,94,68,7,7,9,9,0,Urban,BBA
+55,38,67,67,79,59,5,4,2,5,57,Rural,B.Com
+60,70,84,82,63,81,2,7,8,10,66,Semi-Urban,Economics / Finance
+52,75,45,58,60,74,8,5,10,5,17,Rural,B.Com
+84,80,91,74,79,55,7,8,9,3,90,Rural,Chartered Accountant (CA)
+95,35,79,38,89,64,10,7,10,5,14,Urban,B.Com
+56,59,53,93,87,62,7,5,8,5,57,Semi-Urban,B.Com
+50,53,58,53,93,100,10,3,6,8,1,Semi-Urban,BBA
+89,67,57,70,43,91,9,9,8,1,25,Rural,Economics / Finance
+71,75,40,100,95,42,2,9,3,8,96,Urban,BBA
+75,72,42,92,64,58,7,6,1,2,79,Rural,Economics / Finance
+81,89,40,100,76,58,1,6,9,10,39,Rural,BBA
+65,86,39,70,56,47,4,1,4,5,23,Urban,Economics / Finance
+51,36,97,75,57,89,10,7,1,3,54,Semi-Urban,B.Com
+81,97,79,83,35,93,4,1,9,2,95,Rural,Economics / Finance
+91,44,78,78,38,59,6,3,9,6,29,Semi-Urban,B.Com
+85,42,66,74,96,65,6,7,1,2,78,Rural,B.Com
+64,47,63,44,92,61,3,10,8,1,69,Semi-Urban,B.Com
+92,77,48,78,62,100,6,7,1,3,21,Urban,Economics / Finance
+50,98,88,77,89,67,10,8,2,10,61,Semi-Urban,Chartered Accountant (CA)
+90,95,35,80,35,90,4,5,5,2,74,Semi-Urban,Economics / Finance
+76,42,36,59,53,90,7,8,4,1,36,Semi-Urban,B.Com
+91,61,47,72,86,78,9,7,2,8,37,Rural,BBA
+49,98,90,83,93,71,5,7,10,7,74,Rural,BBA
+97,42,50,60,66,57,8,7,4,5,59,Semi-Urban,B.Com
+56,93,93,68,64,83,6,9,8,1,60,Urban,Banking
+64,82,86,98,70,80,4,10,8,2,11,Semi-Urban,Economics / Finance
+66,76,84,75,58,65,5,5,6,6,33,Rural,Economics / Finance
+76,37,58,69,54,80,1,4,10,1,71,Rural,B.Com
+99,60,65,88,90,95,5,8,2,4,73,Urban,Economics / Finance
+92,45,52,65,96,62,8,5,10,1,40,Urban,B.Com
+52,65,83,91,82,92,8,10,10,2,54,Rural,Chartered Accountant (CA)
+76,91,39,99,84,70,10,9,3,9,96,Rural,BBA
+70,97,100,68,40,76,5,9,6,9,35,Urban,B.Com
+92,36,61,52,45,53,4,7,3,7,58,Rural,B.Com
+95,89,99,59,71,81,10,2,9,6,72,Rural,Chartered Accountant (CA)
+90,86,98,72,78,62,6,4,8,6,49,Semi-Urban,Economics / Finance
+77,65,91,44,46,46,8,4,8,1,26,Semi-Urban,Chartered Accountant (CA)
+54,78,53,99,96,72,10,2,5,1,12,Semi-Urban,Economics / Finance
+68,71,53,100,64,61,1,8,6,4,79,Semi-Urban,Economics / Finance
+84,72,42,73,94,88,8,10,2,8,20,Rural,BBA
+56,40,65,95,91,100,4,1,3,8,2,Semi-Urban,BBA
+83,61,35,38,38,64,1,9,10,8,25,Rural,B.Com
+80,88,36,43,98,88,3,1,5,10,14,Urban,BBA
+83,50,69,57,46,95,4,3,2,8,86,Rural,B.Com
+87,71,59,58,68,86,2,10,7,4,78,Urban,Banking
+63,56,51,36,41,94,5,4,10,6,87,Rural,B.Com
+62,45,88,35,87,71,1,7,3,9,68,Semi-Urban,BBA
+48,58,80,46,96,59,10,1,10,6,67,Semi-Urban,B.Com
+63,77,67,71,62,85,2,6,6,5,22,Semi-Urban,Economics / Finance
+96,77,98,98,71,54,7,8,1,7,72,Rural,Chartered Accountant (CA)
+78,61,38,97,48,41,5,7,10,10,34,Semi-Urban,Economics / Finance
+75,77,78,78,77,91,4,5,3,1,62,Urban,Economics / Finance
+73,87,62,87,51,92,8,10,2,8,87,Urban,Economics / Finance
+80,66,60,90,67,78,4,10,5,6,83,Rural,Economics / Finance
+52,47,39,79,39,62,3,1,6,10,48,Semi-Urban,B.Com
+85,71,56,42,91,87,7,7,2,9,27,Urban,BBA
+54,85,70,60,53,45,1,2,4,1,21,Semi-Urban,B.Com
+54,54,95,93,56,43,4,3,10,10,53,Urban,B.Com
+57,73,91,98,64,61,2,6,7,2,80,Semi-Urban,Economics / Finance
+75,62,42,66,40,47,6,6,8,3,46,Rural,B.Com
+50,41,61,100,88,53,9,7,6,5,55,Semi-Urban,B.Com
+95,50,40,35,46,63,9,2,9,5,39,Urban,B.Com
+72,99,80,67,100,75,8,6,2,3,51,Urban,Chartered Accountant (CA)
+74,49,43,66,57,66,10,8,5,3,43,Semi-Urban,B.Com
+77,89,47,70,60,49,6,4,7,8,13,Rural,Economics / Finance
+62,74,59,59,51,43,5,4,9,1,98,Rural,Banking
+65,77,88,86,55,63,5,10,2,8,43,Urban,Economics / Finance
+88,40,37,99,65,94,2,10,7,3,80,Rural,B.Com
+60,86,38,76,88,48,9,8,10,2,43,Semi-Urban,Economics / Finance
+93,78,72,99,44,69,10,1,2,2,19,Rural,Economics / Finance
+80,39,54,37,37,75,6,7,4,8,46,Urban,B.Com
+52,35,79,44,77,62,9,8,8,1,25,Rural,B.Com
+69,65,90,71,38,47,9,3,9,1,86,Semi-Urban,Chartered Accountant (CA)
+48,44,38,55,76,59,1,4,6,2,72,Rural,B.Com
+75,77,92,84,75,87,1,4,2,1,14,Semi-Urban,Economics / Finance
+70,78,67,40,74,45,5,4,5,9,93,Rural,BBA
+82,87,61,82,59,47,7,7,1,7,14,Semi-Urban,Economics / Finance
+60,91,45,52,79,59,7,1,8,9,12,Semi-Urban,BBA
+100,41,49,90,90,76,9,1,5,9,85,Urban,BBA
+57,46,80,91,54,43,5,9,2,4,53,Semi-Urban,B.Com
+67,86,84,67,43,70,8,7,5,1,91,Rural,Chartered Accountant (CA)
+52,86,71,38,95,61,10,1,4,1,62,Semi-Urban,Banking
+84,98,90,48,36,76,3,7,9,1,87,Urban,Banking
+86,78,99,91,58,77,9,4,6,3,33,Urban,Chartered Accountant (CA)
+71,52,39,78,39,100,2,6,7,8,98,Semi-Urban,B.Com
+95,77,75,64,93,62,4,9,9,6,41,Urban,B.Com
+51,79,75,97,81,75,1,4,3,1,92,Rural,Economics / Finance
+62,63,78,41,65,77,9,2,6,6,53,Semi-Urban,B.Com
+53,96,63,77,96,52,3,5,5,2,37,Semi-Urban,Economics / Finance
+98,73,54,54,63,74,1,4,3,8,20,Rural,B.Com
+95,40,86,42,67,40,8,7,1,6,1,Urban,B.Com
+54,100,49,95,65,92,6,8,9,10,22,Urban,Economics / Finance
+82,62,35,54,63,47,6,3,3,7,77,Rural,B.Com
+88,78,77,75,61,67,5,7,10,9,83,Rural,Economics / Finance
+73,62,45,49,58,74,4,10,4,7,93,Rural,B.Com
+64,92,98,48,70,52,1,7,2,3,7,Semi-Urban,B.Com
+96,92,61,52,91,99,2,9,7,3,72,Semi-Urban,Banking
+67,86,41,51,37,46,9,9,7,5,67,Semi-Urban,Banking
+86,98,52,69,57,70,4,7,5,1,56,Urban,B.Com
+59,36,81,90,48,66,4,6,8,4,1,Urban,B.Com
+68,43,53,96,75,67,8,2,2,10,83,Rural,BBA
+64,46,73,63,92,42,7,7,9,4,83,Rural,B.Com
+91,61,92,43,35,89,2,1,8,3,13,Semi-Urban,B.Com
+60,66,40,57,53,64,9,4,2,10,40,Rural,B.Com
+88,42,77,67,77,58,7,2,4,4,86,Rural,B.Com
+46,53,69,54,75,97,4,7,10,6,15,Urban,B.Com
+100,100,72,87,68,60,5,1,10,3,24,Rural,Economics / Finance
+54,37,100,75,96,92,8,9,1,1,90,Urban,B.Com
+83,63,59,53,99,74,8,7,5,10,59,Urban,BBA

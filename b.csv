@@ -1,0 +1,1028 @@
+HSC_Percentage,Biology_Marks,Chemistry_Marks,Physics_Marks,English_Marks,Logical_Reasoning,Study_Hours_Per_Day,Interest_Biology,Interest_Chemistry,Interest_Medicine,Interest_Arts,School_Type,Location,Suggested_Career
+83,92,87,78,98,41,5,9,4,9,3,Private,Semi-Urban,Doctor / MBBS
+65,87,82,86,71,62,3,6,9,7,3,Private,Semi-Urban,Biotechnology / Geneticist
+63,73,93,82,47,89,7,6,10,10,2,Private,Urban,Pharmacy / Biomedical Scientist
+84,80,93,93,53,68,4,9,9,6,3,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+66,94,82,98,92,95,7,6,7,9,1,Government,Urban,Doctor / MBBS
+82,94,99,49,72,59,2,9,5,9,2,Government,Urban,Doctor / MBBS
+46,71,79,37,69,84,3,9,10,6,4,Private,Urban,Pharmacy / Biomedical Scientist
+86,99,66,48,72,88,5,8,6,10,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+91,98,72,68,54,83,7,6,9,9,1,Private,Rural,Pharmacy / Biomedical Scientist
+96,86,84,51,77,41,2,8,5,10,5,Private,Urban,Doctor / MBBS
+69,80,77,46,91,42,6,10,4,10,1,Private,Urban,Pharmacy / Biomedical Scientist
+70,73,74,45,58,68,7,8,8,8,2,Government,Urban,Pharmacy / Biomedical Scientist
+51,81,77,45,64,76,2,8,9,5,5,Government,Urban,Pharmacy / Biomedical Scientist
+91,90,74,42,73,100,5,6,4,9,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+58,81,84,48,62,46,7,7,10,5,3,Government,Urban,Pharmacy / Biomedical Scientist
+61,93,96,88,44,45,5,9,9,5,3,Private,Semi-Urban,Biotechnology / Geneticist
+50,92,72,43,93,96,6,7,6,9,4,Private,Urban,Pharmacy / Biomedical Scientist
+98,95,97,72,100,85,2,10,9,8,4,Private,Urban,Doctor / MBBS
+92,80,88,85,86,56,5,7,6,9,1,Government,Urban,Pharmacy / Biomedical Scientist
+65,84,95,93,78,90,7,6,4,5,4,Government,Urban,Pharmacy / Biomedical Scientist
+89,98,94,90,40,72,2,8,5,6,5,Private,Rural,Biotechnology / Geneticist
+62,78,74,91,66,76,6,8,8,10,3,Government,Urban,Pharmacy / Biomedical Scientist
+91,87,70,82,96,86,2,9,10,6,2,Private,Rural,Pharmacy / Biomedical Scientist
+45,72,95,86,54,64,5,7,9,9,1,Private,Urban,Pharmacy / Biomedical Scientist
+69,82,88,65,74,96,6,7,5,6,5,Private,Rural,Pharmacy / Biomedical Scientist
+53,97,89,67,76,51,7,7,8,6,1,Government,Urban,Biotechnology / Geneticist
+77,75,94,86,41,78,5,7,7,10,1,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+51,80,95,67,48,98,3,8,8,5,1,Private,Rural,Pharmacy / Biomedical Scientist
+52,88,86,47,67,76,7,6,8,6,3,Private,Urban,Biotechnology / Geneticist
+77,74,80,53,91,41,2,10,9,5,2,Government,Rural,Pharmacy / Biomedical Scientist
+84,100,95,68,52,62,3,6,6,7,2,Private,Urban,Biotechnology / Geneticist
+45,78,73,91,54,72,5,9,5,5,5,Private,Urban,Pharmacy / Biomedical Scientist
+81,95,75,60,83,41,5,10,7,9,4,Private,Rural,Pharmacy / Biomedical Scientist
+58,96,66,62,49,54,6,8,9,7,1,Private,Urban,Pharmacy / Biomedical Scientist
+83,96,80,36,75,49,3,8,5,6,1,Private,Urban,Pharmacy / Biomedical Scientist
+59,92,100,57,83,96,7,10,5,8,1,Private,Urban,Doctor / MBBS
+95,75,67,49,69,99,5,9,6,5,4,Private,Urban,Pharmacy / Biomedical Scientist
+67,89,73,74,50,72,6,10,9,7,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+83,79,81,62,48,94,5,9,10,7,2,Government,Rural,Pharmacy / Biomedical Scientist
+57,78,81,60,88,93,2,6,6,10,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+66,90,74,74,64,91,6,10,6,5,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+72,93,81,57,98,68,3,6,7,6,4,Government,Rural,Biotechnology / Geneticist
+72,97,68,78,58,42,2,8,4,8,3,Private,Urban,Pharmacy / Biomedical Scientist
+88,83,82,43,48,49,3,9,10,10,4,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+64,92,98,88,69,99,3,7,6,10,2,Government,Rural,Doctor / MBBS
+74,95,95,88,89,40,2,6,7,7,2,Government,Semi-Urban,Biotechnology / Geneticist
+96,83,92,85,64,82,5,9,7,9,4,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+57,85,83,77,55,43,5,6,4,10,4,Private,Urban,Pharmacy / Biomedical Scientist
+47,100,99,72,65,46,3,7,5,7,1,Government,Semi-Urban,Biotechnology / Geneticist
+76,76,75,52,49,81,7,9,5,6,2,Private,Urban,Pharmacy / Biomedical Scientist
+68,78,85,77,74,56,4,10,5,5,3,Private,Rural,Pharmacy / Biomedical Scientist
+93,71,100,38,47,43,7,9,5,10,3,Private,Urban,Pharmacy / Biomedical Scientist
+93,72,75,75,67,58,3,6,8,5,2,Private,Urban,Pharmacy / Biomedical Scientist
+96,75,79,79,62,41,4,10,8,9,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+93,100,91,69,43,64,6,7,4,9,2,Government,Rural,Doctor / MBBS
+93,99,82,73,88,62,2,10,4,8,2,Government,Rural,Doctor / MBBS
+46,74,100,83,65,92,6,8,8,9,1,Government,Urban,Pharmacy / Biomedical Scientist
+81,81,70,38,91,43,4,7,9,8,4,Private,Urban,Pharmacy / Biomedical Scientist
+50,77,98,89,50,90,2,8,5,5,5,Private,Rural,Pharmacy / Biomedical Scientist
+99,91,93,91,61,48,5,10,9,5,2,Government,Urban,Biotechnology / Geneticist
+48,98,89,49,54,51,7,8,5,7,5,Private,Urban,Biotechnology / Geneticist
+100,81,94,64,66,44,4,10,6,9,2,Private,Urban,Pharmacy / Biomedical Scientist
+68,78,96,89,91,61,7,9,9,6,2,Private,Rural,Pharmacy / Biomedical Scientist
+49,90,83,90,67,44,5,9,8,7,2,Private,Urban,Biotechnology / Geneticist
+50,95,95,92,70,100,2,9,9,7,5,Government,Urban,Biotechnology / Geneticist
+92,71,70,62,76,61,4,6,4,6,2,Private,Urban,Pharmacy / Biomedical Scientist
+73,93,92,53,88,81,7,6,10,5,5,Private,Urban,Biotechnology / Geneticist
+64,85,78,79,79,90,4,7,4,9,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+77,84,98,89,46,64,6,8,10,10,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+83,78,96,76,80,90,3,7,8,5,4,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+62,72,76,75,49,89,5,10,9,8,3,Private,Rural,Pharmacy / Biomedical Scientist
+45,79,95,44,87,43,7,6,6,7,3,Private,Urban,Pharmacy / Biomedical Scientist
+86,81,74,43,89,74,5,7,8,10,2,Government,Urban,Pharmacy / Biomedical Scientist
+70,77,78,96,91,45,3,7,7,7,1,Private,Urban,Pharmacy / Biomedical Scientist
+85,82,79,83,100,86,4,7,7,9,2,Private,Urban,Pharmacy / Biomedical Scientist
+68,82,87,55,65,74,3,8,6,9,3,Private,Rural,Pharmacy / Biomedical Scientist
+52,88,97,52,82,79,5,9,10,6,1,Private,Urban,Biotechnology / Geneticist
+92,94,80,76,45,45,7,6,6,5,5,Private,Urban,Pharmacy / Biomedical Scientist
+79,83,82,74,78,47,3,8,4,10,1,Government,Rural,Pharmacy / Biomedical Scientist
+73,78,90,89,71,90,5,6,10,7,5,Government,Urban,Pharmacy / Biomedical Scientist
+60,82,72,41,70,96,3,9,5,10,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+85,100,82,97,46,82,6,7,8,7,4,Government,Semi-Urban,Biotechnology / Geneticist
+92,71,95,81,60,72,2,9,9,6,3,Private,Rural,Pharmacy / Biomedical Scientist
+64,78,69,36,70,95,6,9,4,7,1,Private,Urban,Pharmacy / Biomedical Scientist
+47,80,69,51,96,100,4,9,4,10,5,Private,Urban,Pharmacy / Biomedical Scientist
+61,77,93,73,74,97,5,7,9,5,1,Private,Rural,Pharmacy / Biomedical Scientist
+93,97,97,83,57,49,5,9,5,9,2,Government,Urban,Doctor / MBBS
+61,90,93,35,67,76,3,8,7,5,2,Government,Semi-Urban,Biotechnology / Geneticist
+72,95,85,81,94,85,7,6,10,9,4,Private,Semi-Urban,Doctor / MBBS
+50,88,76,66,92,78,4,9,7,9,3,Private,Rural,Pharmacy / Biomedical Scientist
+68,81,66,83,53,95,4,6,4,6,1,Private,Urban,Pharmacy / Biomedical Scientist
+67,83,93,39,66,58,6,6,8,7,3,Private,Urban,Pharmacy / Biomedical Scientist
+62,84,99,38,63,51,7,8,4,6,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+75,94,99,59,67,100,7,6,9,6,3,Government,Rural,Biotechnology / Geneticist
+94,81,84,82,81,84,2,9,4,5,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+46,82,77,41,84,74,5,10,5,10,2,Private,Urban,Pharmacy / Biomedical Scientist
+77,91,90,52,70,98,3,10,4,10,4,Private,Urban,Doctor / MBBS
+98,98,71,96,41,54,5,6,5,7,2,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+86,76,88,92,45,96,5,6,9,7,1,Government,Rural,Pharmacy / Biomedical Scientist
+70,75,74,68,47,68,5,6,5,10,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+58,83,93,51,76,63,3,7,10,10,4,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+56,94,90,86,90,41,7,10,6,7,4,Government,Rural,Biotechnology / Geneticist
+72,78,69,58,89,44,3,8,7,7,5,Private,Urban,Pharmacy / Biomedical Scientist
+95,78,87,82,49,74,4,8,7,5,2,Private,Urban,Pharmacy / Biomedical Scientist
+93,78,98,74,80,67,6,6,9,8,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+87,78,92,70,46,75,2,7,5,9,1,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+81,92,68,36,58,72,3,6,5,8,3,Private,Rural,Pharmacy / Biomedical Scientist
+88,89,66,77,78,56,3,6,5,9,4,Private,Urban,Pharmacy / Biomedical Scientist
+88,96,86,56,63,79,3,7,6,9,5,Private,Rural,Doctor / MBBS
+60,99,73,79,96,49,4,6,6,5,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+97,86,80,91,61,68,5,9,10,8,3,Private,Rural,Pharmacy / Biomedical Scientist
+67,96,96,84,67,49,6,9,9,5,2,Government,Urban,Biotechnology / Geneticist
+97,89,74,73,48,75,2,7,9,10,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+78,77,96,57,85,95,2,8,6,6,3,Private,Urban,Pharmacy / Biomedical Scientist
+98,94,99,36,57,56,3,6,8,7,4,Private,Rural,Biotechnology / Geneticist
+69,83,89,83,55,84,6,8,8,6,1,Private,Urban,Pharmacy / Biomedical Scientist
+84,76,87,86,72,72,6,10,10,10,5,Private,Urban,Pharmacy / Biomedical Scientist
+89,72,90,67,68,73,4,8,10,9,5,Private,Urban,Pharmacy / Biomedical Scientist
+72,100,78,93,63,51,5,10,7,7,5,Private,Urban,Pharmacy / Biomedical Scientist
+91,88,94,79,87,49,6,10,5,7,3,Private,Urban,Biotechnology / Geneticist
+96,99,89,92,63,67,2,8,10,8,2,Government,Semi-Urban,Doctor / MBBS
+49,88,73,61,66,63,2,10,6,7,5,Government,Urban,Pharmacy / Biomedical Scientist
+56,86,93,60,76,44,4,6,7,6,4,Government,Semi-Urban,Biotechnology / Geneticist
+81,94,66,82,68,41,7,6,8,8,5,Government,Urban,Pharmacy / Biomedical Scientist
+75,97,72,37,49,86,2,6,4,8,1,Private,Rural,Pharmacy / Biomedical Scientist
+46,84,75,69,45,62,5,8,4,10,3,Private,Urban,Pharmacy / Biomedical Scientist
+68,96,76,97,95,97,2,8,5,10,5,Private,Rural,Pharmacy / Biomedical Scientist
+45,84,80,70,44,83,2,7,7,5,1,Private,Urban,Pharmacy / Biomedical Scientist
+84,97,93,83,75,91,7,9,4,6,3,Private,Semi-Urban,Biotechnology / Geneticist
+54,96,93,37,71,78,4,6,7,5,3,Private,Urban,Biotechnology / Geneticist
+79,92,77,86,52,55,7,9,8,8,1,Government,Urban,Pharmacy / Biomedical Scientist
+70,99,74,89,86,60,4,10,7,10,2,Government,Rural,Pharmacy / Biomedical Scientist
+73,87,86,100,77,79,2,9,4,9,2,Government,Urban,Doctor / MBBS
+70,79,87,88,64,78,3,10,10,6,4,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+78,94,67,92,98,44,4,8,7,5,4,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+85,97,86,80,72,92,3,10,9,8,3,Private,Rural,Doctor / MBBS
+48,86,88,42,80,81,6,6,8,7,1,Government,Urban,Biotechnology / Geneticist
+55,86,66,98,87,47,7,9,5,7,3,Private,Urban,Pharmacy / Biomedical Scientist
+80,72,91,92,86,56,5,9,10,8,2,Government,Rural,Pharmacy / Biomedical Scientist
+80,76,96,43,51,96,6,7,4,7,1,Private,Urban,Pharmacy / Biomedical Scientist
+81,98,99,60,63,82,5,9,4,6,1,Private,Semi-Urban,Biotechnology / Geneticist
+92,94,66,75,71,94,3,7,5,6,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+80,82,74,62,81,65,4,6,6,8,2,Private,Rural,Pharmacy / Biomedical Scientist
+76,94,84,48,58,87,4,10,5,6,5,Private,Semi-Urban,Biotechnology / Geneticist
+93,83,83,76,48,73,6,10,10,7,4,Private,Rural,Pharmacy / Biomedical Scientist
+57,94,100,76,56,92,7,7,8,10,4,Private,Semi-Urban,Doctor / MBBS
+67,79,97,70,99,53,7,9,10,8,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+61,77,90,59,88,49,6,8,6,5,4,Private,Urban,Pharmacy / Biomedical Scientist
+64,85,100,35,99,51,4,8,4,8,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+63,86,66,36,76,96,3,8,8,9,2,Private,Rural,Pharmacy / Biomedical Scientist
+91,98,97,80,77,43,7,9,7,9,4,Government,Urban,Doctor / MBBS
+97,72,72,98,100,67,3,8,9,10,4,Private,Rural,Pharmacy / Biomedical Scientist
+69,84,90,58,73,56,5,7,4,7,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+97,96,68,50,48,90,2,10,4,6,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+62,74,68,83,66,63,4,7,7,6,3,Private,Rural,Pharmacy / Biomedical Scientist
+54,93,82,36,71,90,5,9,9,10,2,Private,Semi-Urban,Doctor / MBBS
+82,78,100,54,98,84,3,6,5,10,3,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+53,73,72,90,60,69,5,8,10,8,3,Private,Urban,Pharmacy / Biomedical Scientist
+71,81,86,64,55,67,2,6,10,6,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+48,84,89,100,50,48,6,6,7,7,2,Government,Rural,Pharmacy / Biomedical Scientist
+50,78,90,78,74,98,5,8,10,5,4,Government,Rural,Pharmacy / Biomedical Scientist
+63,77,93,73,77,77,5,7,8,8,2,Government,Urban,Pharmacy / Biomedical Scientist
+98,95,99,88,92,98,7,8,5,6,1,Private,Semi-Urban,Biotechnology / Geneticist
+83,90,94,51,82,68,7,8,7,5,1,Government,Semi-Urban,Biotechnology / Geneticist
+89,73,95,93,74,94,5,7,8,6,2,Government,Rural,Pharmacy / Biomedical Scientist
+72,92,90,85,55,65,3,10,7,5,2,Private,Rural,Biotechnology / Geneticist
+83,99,89,46,58,45,5,7,9,6,3,Government,Urban,Biotechnology / Geneticist
+47,98,74,41,56,76,7,9,9,6,5,Government,Rural,Pharmacy / Biomedical Scientist
+93,80,97,39,61,62,2,8,10,6,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+100,100,76,77,97,77,3,10,8,5,1,Private,Rural,Pharmacy / Biomedical Scientist
+88,92,96,52,75,83,7,6,9,5,3,Private,Semi-Urban,Biotechnology / Geneticist
+89,88,81,43,82,86,4,8,10,7,4,Private,Rural,Biotechnology / Geneticist
+55,92,69,63,48,47,5,10,7,6,5,Private,Urban,Pharmacy / Biomedical Scientist
+85,88,69,98,81,53,7,9,10,7,3,Private,Urban,Pharmacy / Biomedical Scientist
+59,80,92,54,82,65,7,7,6,7,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+97,91,68,86,96,98,7,9,4,9,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+56,92,98,43,52,52,5,6,5,8,4,Private,Rural,Doctor / MBBS
+72,83,69,96,62,71,4,9,6,9,2,Government,Rural,Pharmacy / Biomedical Scientist
+80,97,69,37,41,63,5,10,5,9,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+72,92,66,47,70,42,6,6,5,8,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+81,98,78,69,53,66,5,10,7,7,1,Government,Urban,Pharmacy / Biomedical Scientist
+80,82,95,43,50,86,4,8,5,10,3,Private,Rural,Pharmacy / Biomedical Scientist
+98,89,84,95,46,66,3,10,9,10,4,Private,Rural,Doctor / MBBS
+61,89,99,75,70,92,2,9,10,5,4,Government,Semi-Urban,Biotechnology / Geneticist
+77,97,70,98,87,80,7,8,5,7,3,Government,Urban,Pharmacy / Biomedical Scientist
+64,91,92,81,86,64,7,7,7,8,3,Government,Urban,Doctor / MBBS
+90,81,96,68,58,85,4,6,7,10,3,Private,Rural,Pharmacy / Biomedical Scientist
+50,81,79,89,98,47,6,8,6,7,1,Private,Urban,Pharmacy / Biomedical Scientist
+89,80,100,76,93,94,4,9,6,8,2,Private,Rural,Pharmacy / Biomedical Scientist
+99,98,91,45,44,48,3,10,9,10,2,Private,Semi-Urban,Doctor / MBBS
+45,98,94,78,75,96,3,8,5,10,4,Private,Semi-Urban,Doctor / MBBS
+66,88,66,53,43,84,4,10,6,5,3,Government,Urban,Pharmacy / Biomedical Scientist
+57,94,74,74,51,88,3,8,8,9,4,Private,Urban,Pharmacy / Biomedical Scientist
+72,89,66,67,100,86,6,10,9,9,5,Government,Urban,Pharmacy / Biomedical Scientist
+67,91,94,60,43,55,6,10,7,7,2,Private,Semi-Urban,Biotechnology / Geneticist
+90,76,75,73,42,97,4,6,4,10,2,Government,Urban,Pharmacy / Biomedical Scientist
+84,71,98,80,74,99,4,7,8,5,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+76,83,98,84,92,48,2,9,8,6,4,Government,Rural,Pharmacy / Biomedical Scientist
+75,95,88,61,98,75,6,7,10,6,2,Government,Semi-Urban,Biotechnology / Geneticist
+70,84,93,96,42,83,7,7,8,10,1,Private,Rural,Pharmacy / Biomedical Scientist
+98,95,91,56,58,47,6,10,8,9,3,Government,Urban,Doctor / MBBS
+47,95,81,40,68,76,4,6,9,9,2,Private,Semi-Urban,Doctor / MBBS
+56,92,76,73,72,53,7,6,7,8,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+45,77,94,46,75,97,6,9,9,6,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+49,83,93,85,97,91,5,10,8,8,1,Government,Rural,Pharmacy / Biomedical Scientist
+67,91,97,89,66,68,2,10,10,5,5,Government,Semi-Urban,Biotechnology / Geneticist
+65,85,77,36,87,91,7,7,7,5,5,Government,Urban,Pharmacy / Biomedical Scientist
+46,74,97,47,62,43,5,9,8,7,3,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+55,72,70,85,60,63,6,6,6,7,3,Government,Urban,Pharmacy / Biomedical Scientist
+83,93,70,68,62,72,3,9,8,6,2,Government,Urban,Pharmacy / Biomedical Scientist
+78,98,81,37,60,40,3,7,10,6,1,Private,Urban,Biotechnology / Geneticist
+86,100,89,56,42,92,5,9,4,6,1,Private,Urban,Biotechnology / Geneticist
+73,76,97,63,93,100,2,7,9,8,1,Government,Urban,Pharmacy / Biomedical Scientist
+61,77,88,83,88,95,6,10,4,6,5,Government,Urban,Pharmacy / Biomedical Scientist
+68,85,79,66,98,81,7,9,9,9,2,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+46,75,96,72,52,100,3,7,4,5,3,Private,Urban,Pharmacy / Biomedical Scientist
+87,89,86,60,88,60,7,9,10,10,2,Private,Rural,Doctor / MBBS
+92,81,70,59,94,74,7,10,4,9,4,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+95,82,72,99,77,54,2,6,8,10,4,Government,Urban,Pharmacy / Biomedical Scientist
+91,76,91,87,78,44,7,7,8,6,3,Private,Urban,Pharmacy / Biomedical Scientist
+52,74,71,78,70,46,5,9,10,6,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+69,82,76,37,52,48,7,8,6,9,1,Private,Urban,Pharmacy / Biomedical Scientist
+94,80,95,65,52,64,6,10,6,8,1,Private,Urban,Pharmacy / Biomedical Scientist
+65,97,66,80,89,92,2,7,8,8,1,Private,Urban,Pharmacy / Biomedical Scientist
+53,94,81,60,63,44,5,10,6,7,5,Government,Rural,Biotechnology / Geneticist
+70,78,87,75,61,77,5,6,4,8,2,Government,Urban,Pharmacy / Biomedical Scientist
+61,96,77,59,95,55,2,10,6,9,1,Government,Urban,Pharmacy / Biomedical Scientist
+45,86,88,39,72,85,3,6,9,9,1,Private,Rural,Doctor / MBBS
+93,75,83,91,88,51,3,6,7,6,5,Government,Urban,Pharmacy / Biomedical Scientist
+59,92,94,37,47,87,5,10,8,7,5,Government,Semi-Urban,Biotechnology / Geneticist
+91,91,88,87,54,54,4,6,9,5,3,Private,Urban,Biotechnology / Geneticist
+66,82,72,67,43,84,7,8,7,8,5,Private,Urban,Pharmacy / Biomedical Scientist
+70,100,71,94,65,54,6,9,7,9,4,Private,Urban,Pharmacy / Biomedical Scientist
+51,73,75,75,93,62,5,10,7,9,4,Private,Urban,Pharmacy / Biomedical Scientist
+67,97,100,52,72,92,4,8,4,6,3,Private,Rural,Biotechnology / Geneticist
+87,92,74,38,59,48,7,10,4,7,1,Government,Rural,Pharmacy / Biomedical Scientist
+89,81,82,89,60,96,5,9,4,7,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+79,97,94,57,95,82,2,7,6,9,5,Government,Semi-Urban,Doctor / MBBS
+59,91,99,83,62,46,3,9,6,10,1,Government,Semi-Urban,Doctor / MBBS
+69,87,85,67,57,92,2,10,8,10,5,Private,Urban,Doctor / MBBS
+99,80,70,59,70,81,6,7,7,7,5,Private,Urban,Pharmacy / Biomedical Scientist
+54,74,68,67,89,60,6,6,5,6,4,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+62,82,79,51,73,57,5,9,4,10,3,Government,Rural,Pharmacy / Biomedical Scientist
+91,85,70,53,72,83,2,9,8,5,3,Private,Urban,Pharmacy / Biomedical Scientist
+91,76,95,59,63,48,6,7,8,8,2,Government,Urban,Pharmacy / Biomedical Scientist
+91,79,79,95,41,65,2,6,8,6,3,Government,Urban,Pharmacy / Biomedical Scientist
+52,97,70,41,46,57,2,7,5,9,4,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+85,95,93,55,61,88,2,8,7,6,1,Private,Urban,Biotechnology / Geneticist
+78,98,95,75,78,80,2,9,6,6,2,Private,Urban,Biotechnology / Geneticist
+89,86,66,61,47,44,2,8,8,8,4,Private,Rural,Pharmacy / Biomedical Scientist
+81,87,78,59,76,86,4,7,5,7,4,Government,Urban,Pharmacy / Biomedical Scientist
+97,75,75,43,64,58,2,7,7,9,2,Private,Urban,Pharmacy / Biomedical Scientist
+99,84,69,65,99,40,6,10,6,7,4,Government,Rural,Pharmacy / Biomedical Scientist
+84,95,79,92,42,86,7,7,8,5,3,Private,Rural,Pharmacy / Biomedical Scientist
+68,99,73,59,57,70,3,8,9,8,2,Private,Urban,Pharmacy / Biomedical Scientist
+46,81,88,52,75,69,2,8,7,9,3,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+55,80,80,43,70,83,5,9,7,10,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+48,81,99,98,76,64,3,9,6,7,1,Government,Urban,Pharmacy / Biomedical Scientist
+93,86,100,87,66,80,6,6,8,9,2,Private,Semi-Urban,Doctor / MBBS
+95,72,85,83,65,59,6,6,6,9,4,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+55,85,94,49,85,62,3,10,10,10,1,Private,Urban,Pharmacy / Biomedical Scientist
+49,79,79,36,70,58,5,8,9,5,5,Government,Urban,Pharmacy / Biomedical Scientist
+50,100,77,49,94,53,2,9,6,6,4,Private,Urban,Pharmacy / Biomedical Scientist
+63,72,91,57,63,65,6,7,10,8,4,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+93,95,76,42,77,85,2,8,9,7,3,Private,Urban,Pharmacy / Biomedical Scientist
+81,74,90,43,95,96,3,7,5,10,4,Private,Rural,Pharmacy / Biomedical Scientist
+87,90,89,73,55,91,2,7,9,9,1,Private,Semi-Urban,Doctor / MBBS
+50,95,76,73,67,71,2,9,5,5,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+54,96,72,44,55,99,3,10,6,7,2,Private,Urban,Pharmacy / Biomedical Scientist
+46,83,80,94,58,93,6,7,5,5,1,Government,Rural,Pharmacy / Biomedical Scientist
+57,98,76,84,60,86,5,7,9,10,1,Private,Rural,Pharmacy / Biomedical Scientist
+84,96,99,57,61,81,7,8,5,5,4,Government,Semi-Urban,Biotechnology / Geneticist
+46,88,93,47,48,61,7,6,6,7,4,Government,Rural,Biotechnology / Geneticist
+45,71,81,43,48,72,7,7,6,5,5,Private,Urban,Pharmacy / Biomedical Scientist
+82,89,77,46,57,49,2,9,10,6,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+99,75,85,100,100,66,7,7,9,8,1,Private,Urban,Pharmacy / Biomedical Scientist
+79,73,71,36,98,54,5,8,10,8,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+74,47,80,49,72,50,3,10,5,5,2,Private,Semi-Urban,Agriculture / Environmental Science
+75,98,87,57,40,86,7,9,10,6,4,Private,Semi-Urban,Biotechnology / Geneticist
+93,45,47,63,51,65,2,7,10,8,1,Government,Urban,Agriculture / Environmental Science
+49,53,88,41,45,98,6,10,8,7,3,Private,Semi-Urban,Agriculture / Environmental Science
+88,45,91,62,80,63,7,10,5,10,1,Government,Rural,Agriculture / Environmental Science
+58,79,83,78,44,71,6,7,4,9,1,Private,Rural,Pharmacy / Biomedical Scientist
+97,35,41,64,98,76,6,8,6,9,1,Private,Semi-Urban,Agriculture / Environmental Science
+55,53,88,40,57,52,5,10,8,8,3,Government,Semi-Urban,Agriculture / Environmental Science
+53,95,79,61,88,48,3,10,4,7,1,Government,Rural,Pharmacy / Biomedical Scientist
+78,46,57,58,57,96,3,6,7,7,4,Government,Urban,Agriculture / Environmental Science
+45,42,59,58,100,76,7,9,4,6,5,Private,Urban,Agriculture / Environmental Science
+84,59,88,99,47,87,3,10,8,5,2,Government,Urban,Agriculture / Environmental Science
+55,83,69,62,97,97,5,6,7,10,4,Private,Urban,Pharmacy / Biomedical Scientist
+81,52,51,68,94,60,4,7,4,9,5,Government,Urban,Agriculture / Environmental Science
+65,53,81,62,89,97,2,6,6,7,4,Private,Semi-Urban,Agriculture / Environmental Science
+49,74,98,42,70,83,7,10,5,6,4,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+63,49,72,87,72,53,7,8,4,5,2,Private,Rural,Agriculture / Environmental Science
+58,75,98,38,86,73,6,6,7,7,3,Government,Urban,Pharmacy / Biomedical Scientist
+48,36,56,83,100,64,6,8,5,5,4,Private,Semi-Urban,Agriculture / Environmental Science
+69,97,75,64,96,100,3,7,6,9,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+86,100,91,81,55,91,6,10,10,7,5,Private,Semi-Urban,Biotechnology / Geneticist
+62,44,84,91,86,65,7,10,5,8,2,Private,Rural,Agriculture / Environmental Science
+84,48,86,71,77,55,3,7,4,10,4,Private,Urban,Agriculture / Environmental Science
+52,85,67,41,80,49,4,6,6,7,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+58,37,94,96,82,74,5,7,6,7,4,Private,Semi-Urban,Agriculture / Environmental Science
+95,36,38,38,87,45,3,6,10,9,3,Private,Rural,Agriculture / Environmental Science
+77,37,38,41,71,98,2,9,6,6,5,Private,Semi-Urban,Agriculture / Environmental Science
+67,50,77,62,77,92,3,8,8,5,1,Private,Urban,Agriculture / Environmental Science
+77,36,35,45,98,90,2,10,6,8,2,Private,Urban,Agriculture / Environmental Science
+69,75,84,41,55,47,6,10,10,10,2,Government,Rural,Pharmacy / Biomedical Scientist
+61,46,95,57,91,53,6,9,9,6,5,Private,Rural,Agriculture / Environmental Science
+46,79,70,92,56,68,4,10,5,6,2,Private,Urban,Pharmacy / Biomedical Scientist
+58,96,84,43,76,54,5,7,4,6,1,Government,Rural,Biotechnology / Geneticist
+97,83,77,82,66,62,6,6,4,5,4,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+84,59,61,75,64,62,3,6,9,10,4,Private,Semi-Urban,Agriculture / Environmental Science
+84,57,66,82,52,57,2,6,5,10,3,Private,Semi-Urban,Agriculture / Environmental Science
+95,58,52,79,47,85,7,7,9,9,5,Private,Urban,Agriculture / Environmental Science
+50,55,50,53,51,65,2,8,9,7,5,Government,Rural,Agriculture / Environmental Science
+50,88,81,73,80,49,7,8,7,6,4,Government,Rural,Biotechnology / Geneticist
+47,52,93,61,42,86,5,10,4,9,5,Government,Semi-Urban,Agriculture / Environmental Science
+52,87,71,62,96,41,2,6,4,5,2,Private,Rural,Pharmacy / Biomedical Scientist
+96,94,73,44,89,46,4,10,4,10,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+73,78,82,37,48,70,3,10,10,5,4,Private,Urban,Pharmacy / Biomedical Scientist
+77,75,73,82,80,49,3,7,8,10,3,Government,Urban,Pharmacy / Biomedical Scientist
+96,97,38,36,57,58,7,10,8,7,1,Private,Rural,Nursing / Physiotherapy / Lab Technician
+74,57,64,88,89,67,7,7,7,6,3,Government,Urban,Agriculture / Environmental Science
+83,82,64,40,68,56,5,6,4,10,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+71,66,56,74,78,67,2,10,8,6,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+80,91,100,36,66,58,5,9,7,10,3,Private,Urban,Doctor / MBBS
+73,67,46,36,75,76,4,9,9,10,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+82,58,70,89,84,62,3,9,5,9,5,Government,Semi-Urban,Agriculture / Environmental Science
+77,73,52,94,56,59,6,9,8,9,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+81,68,87,40,95,52,6,9,5,9,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+71,90,35,53,73,52,2,7,4,7,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+99,62,92,61,85,82,2,10,8,7,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+77,71,40,35,42,50,6,6,7,10,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+48,41,78,67,44,87,2,9,6,8,4,Private,Urban,Agriculture / Environmental Science
+66,71,58,74,53,54,3,9,8,6,4,Private,Rural,Nursing / Physiotherapy / Lab Technician
+46,90,53,66,42,56,4,6,8,9,3,Government,Rural,Nursing / Physiotherapy / Lab Technician
+54,99,52,51,62,93,4,6,8,6,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+49,99,64,42,78,89,5,9,8,10,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+54,81,76,91,69,67,3,7,7,5,1,Private,Urban,Pharmacy / Biomedical Scientist
+77,54,67,76,89,58,2,6,7,10,1,Private,Urban,Agriculture / Environmental Science
+98,53,46,43,84,43,2,10,6,7,5,Private,Semi-Urban,Agriculture / Environmental Science
+82,63,61,69,100,61,5,10,7,8,2,Government,Rural,Nursing / Physiotherapy / Lab Technician
+57,94,73,87,62,61,5,7,7,5,1,Private,Urban,Pharmacy / Biomedical Scientist
+75,52,43,88,66,94,2,8,4,6,5,Private,Urban,Agriculture / Environmental Science
+91,69,55,59,93,76,2,7,10,7,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+80,77,63,96,49,78,3,9,4,9,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+89,45,67,89,64,73,5,8,10,5,5,Government,Semi-Urban,Agriculture / Environmental Science
+68,83,96,80,52,72,3,9,5,7,2,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+96,72,49,58,55,83,7,10,6,6,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+100,98,36,80,80,81,2,6,10,10,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+59,42,86,56,73,79,6,9,4,6,2,Private,Rural,Agriculture / Environmental Science
+73,68,78,45,94,72,6,10,6,5,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+52,82,88,82,76,51,7,7,6,5,3,Government,Rural,Pharmacy / Biomedical Scientist
+49,90,52,42,100,41,2,9,8,10,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+73,99,37,73,61,98,5,10,9,5,3,Government,Rural,Nursing / Physiotherapy / Lab Technician
+91,65,41,69,56,67,6,6,9,8,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+48,38,77,83,62,49,5,9,9,9,5,Private,Urban,Agriculture / Environmental Science
+56,84,72,80,93,61,6,10,6,7,1,Government,Rural,Pharmacy / Biomedical Scientist
+89,64,71,72,75,56,5,9,8,10,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+46,93,92,42,88,65,6,6,5,6,3,Government,Urban,Biotechnology / Geneticist
+71,79,67,88,48,42,5,9,5,6,3,Government,Urban,Pharmacy / Biomedical Scientist
+75,38,93,71,91,46,7,9,9,9,4,Government,Semi-Urban,Agriculture / Environmental Science
+95,60,45,74,41,83,3,10,5,5,1,Government,Semi-Urban,Agriculture / Environmental Science
+95,61,56,68,71,47,5,8,8,5,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+80,80,100,51,95,59,3,9,9,6,2,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+80,98,78,67,89,51,3,8,10,9,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+70,85,40,81,92,74,2,7,10,6,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+87,84,76,86,98,56,7,9,8,5,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+71,40,59,43,61,67,3,8,5,10,3,Private,Urban,Agriculture / Environmental Science
+49,93,91,67,82,80,4,7,9,7,2,Government,Rural,Biotechnology / Geneticist
+64,49,89,94,52,49,3,10,10,5,3,Private,Urban,Agriculture / Environmental Science
+55,64,50,55,47,61,5,9,8,10,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+54,76,48,92,98,77,3,10,7,7,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+84,71,73,44,40,96,5,7,10,8,2,Private,Urban,Pharmacy / Biomedical Scientist
+82,76,62,40,56,72,5,10,7,9,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+50,69,85,47,51,61,4,10,8,10,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+52,40,83,99,43,83,3,6,8,8,1,Government,Semi-Urban,Agriculture / Environmental Science
+67,52,43,54,92,76,3,7,4,5,3,Government,Rural,Agriculture / Environmental Science
+91,63,92,91,52,52,6,10,10,9,4,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+70,93,79,80,70,66,6,8,4,10,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+90,81,56,42,100,54,2,7,6,5,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+87,51,66,44,80,61,5,6,10,9,2,Government,Urban,Agriculture / Environmental Science
+56,56,76,45,98,69,4,9,9,9,1,Government,Urban,Agriculture / Environmental Science
+70,71,87,46,46,82,6,10,6,5,5,Private,Urban,Pharmacy / Biomedical Scientist
+57,83,93,44,62,79,3,8,6,5,2,Government,Urban,Pharmacy / Biomedical Scientist
+84,47,73,59,63,76,2,6,5,10,1,Government,Urban,Agriculture / Environmental Science
+62,68,49,83,44,73,4,7,7,9,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+69,87,63,83,44,83,7,10,5,10,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+77,85,37,45,56,99,3,6,9,9,3,Government,Rural,Nursing / Physiotherapy / Lab Technician
+91,37,44,96,69,73,3,6,8,10,5,Government,Rural,Agriculture / Environmental Science
+84,76,63,70,48,97,7,8,4,5,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+87,66,69,73,45,87,5,9,9,5,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+56,85,40,87,64,92,5,9,8,6,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+88,80,46,90,58,74,6,9,9,10,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+80,55,72,35,55,81,6,7,8,6,2,Private,Semi-Urban,Agriculture / Environmental Science
+92,78,53,90,60,58,3,6,10,6,4,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+48,45,42,38,41,47,3,7,4,8,4,Private,Semi-Urban,Agriculture / Environmental Science
+49,35,42,64,49,78,6,6,8,9,2,Government,Rural,Agriculture / Environmental Science
+100,97,81,46,55,72,7,8,6,7,2,Private,Semi-Urban,Biotechnology / Geneticist
+81,58,38,69,76,83,6,8,9,8,3,Government,Semi-Urban,Agriculture / Environmental Science
+52,47,85,86,54,100,3,7,4,9,5,Private,Urban,Agriculture / Environmental Science
+86,45,79,65,52,67,4,7,8,7,3,Private,Rural,Agriculture / Environmental Science
+93,85,42,86,52,76,3,8,6,6,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+72,51,50,41,71,87,4,10,6,7,4,Private,Rural,Agriculture / Environmental Science
+75,58,43,56,84,64,4,9,10,5,5,Government,Urban,Agriculture / Environmental Science
+53,53,94,90,86,75,3,9,7,5,3,Private,Urban,Agriculture / Environmental Science
+98,71,49,92,85,56,2,8,6,10,2,Private,Rural,Nursing / Physiotherapy / Lab Technician
+95,42,75,98,47,63,6,9,5,9,5,Government,Urban,Agriculture / Environmental Science
+73,62,56,46,82,60,5,10,4,8,3,Government,Rural,Nursing / Physiotherapy / Lab Technician
+58,39,58,41,57,41,3,10,4,6,4,Government,Urban,Agriculture / Environmental Science
+84,51,78,89,95,70,4,6,4,9,5,Private,Rural,Agriculture / Environmental Science
+85,70,35,96,75,83,3,7,8,6,4,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+66,53,44,89,65,72,6,9,9,5,4,Private,Semi-Urban,Agriculture / Environmental Science
+55,98,90,70,49,69,7,10,8,8,1,Private,Urban,Doctor / MBBS
+67,45,84,58,70,51,4,7,5,8,5,Private,Urban,Agriculture / Environmental Science
+45,88,46,78,72,83,5,7,9,5,3,Government,Rural,Nursing / Physiotherapy / Lab Technician
+90,79,94,51,68,51,5,6,10,7,5,Private,Urban,Pharmacy / Biomedical Scientist
+81,81,60,36,44,90,5,7,6,8,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+65,46,75,47,52,96,7,7,8,7,4,Private,Semi-Urban,Agriculture / Environmental Science
+70,55,70,65,40,88,2,8,9,6,4,Private,Urban,Agriculture / Environmental Science
+90,45,57,62,62,91,4,6,6,8,4,Private,Urban,Agriculture / Environmental Science
+80,39,77,94,79,63,7,6,9,10,4,Government,Urban,Agriculture / Environmental Science
+98,90,40,61,42,63,4,9,6,5,3,Government,Urban,Nursing / Physiotherapy / Lab Technician
+67,54,77,49,42,97,7,7,9,7,2,Private,Rural,Agriculture / Environmental Science
+45,75,59,67,46,99,7,9,8,10,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+98,80,52,54,75,50,2,10,8,6,4,Private,Rural,Nursing / Physiotherapy / Lab Technician
+99,46,96,76,74,52,4,7,5,6,4,Private,Urban,Agriculture / Environmental Science
+95,51,47,46,54,66,7,10,10,8,1,Government,Urban,Agriculture / Environmental Science
+84,53,77,57,79,47,2,8,10,8,4,Private,Semi-Urban,Agriculture / Environmental Science
+59,60,62,48,42,49,3,7,7,10,2,Private,Urban,Agriculture / Environmental Science
+65,82,52,59,68,47,6,9,4,9,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+91,86,93,65,69,59,7,9,8,9,1,Government,Rural,Doctor / MBBS
+53,89,94,88,78,47,5,7,8,8,3,Private,Urban,Doctor / MBBS
+97,67,97,39,57,48,2,9,6,9,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+53,96,91,47,50,46,2,7,7,5,2,Private,Urban,Biotechnology / Geneticist
+54,57,85,62,82,53,7,6,10,10,3,Government,Urban,Agriculture / Environmental Science
+96,49,90,77,88,67,2,9,8,5,5,Government,Urban,Agriculture / Environmental Science
+97,61,61,81,99,41,3,7,9,9,4,Private,Rural,Nursing / Physiotherapy / Lab Technician
+70,98,66,72,77,96,2,7,10,8,1,Government,Urban,Pharmacy / Biomedical Scientist
+85,85,43,96,79,82,6,9,7,5,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+79,87,80,73,40,47,6,6,4,6,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+96,85,60,71,68,52,5,9,9,8,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+69,81,42,42,49,60,3,7,6,10,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+70,38,40,86,67,86,6,6,5,7,3,Government,Rural,Agriculture / Environmental Science
+55,41,58,67,96,67,7,10,9,7,2,Private,Semi-Urban,Agriculture / Environmental Science
+82,69,82,76,70,74,4,8,10,8,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+46,82,79,61,58,62,4,9,4,9,1,Government,Rural,Pharmacy / Biomedical Scientist
+51,79,47,42,42,85,4,7,9,5,5,Government,Urban,Nursing / Physiotherapy / Lab Technician
+62,53,59,57,75,54,7,6,7,5,4,Private,Rural,Agriculture / Environmental Science
+71,97,54,98,82,41,2,6,7,8,4,Government,Rural,Nursing / Physiotherapy / Lab Technician
+78,72,100,54,54,100,7,10,4,6,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+71,93,79,50,72,90,2,9,10,10,1,Private,Rural,Pharmacy / Biomedical Scientist
+61,47,81,51,80,51,4,6,7,9,5,Private,Semi-Urban,Agriculture / Environmental Science
+87,81,97,53,82,96,5,10,9,6,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+88,95,89,42,90,91,5,7,5,8,3,Private,Semi-Urban,Doctor / MBBS
+95,65,53,72,84,75,2,10,9,8,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+98,56,69,72,65,42,4,9,5,6,1,Private,Semi-Urban,Agriculture / Environmental Science
+68,77,87,87,55,44,7,10,7,7,4,Private,Urban,Pharmacy / Biomedical Scientist
+69,88,60,65,75,42,5,6,9,8,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+51,44,48,78,72,96,2,6,7,10,2,Private,Urban,Agriculture / Environmental Science
+96,76,79,94,59,86,7,8,10,9,1,Private,Urban,Pharmacy / Biomedical Scientist
+50,98,78,51,52,58,4,10,5,6,2,Government,Urban,Pharmacy / Biomedical Scientist
+97,55,99,73,72,41,3,7,10,7,3,Private,Rural,Agriculture / Environmental Science
+68,100,85,76,44,83,4,9,7,6,2,Government,Urban,Biotechnology / Geneticist
+77,75,77,82,76,76,4,8,8,7,3,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+93,58,57,46,53,93,7,10,6,7,4,Government,Urban,Agriculture / Environmental Science
+73,69,90,52,66,56,7,7,9,10,3,Government,Urban,Nursing / Physiotherapy / Lab Technician
+87,90,53,40,62,53,6,8,8,9,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+66,64,89,77,53,67,6,6,10,8,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+70,91,94,69,79,66,7,9,7,7,1,Private,Semi-Urban,Biotechnology / Geneticist
+72,81,93,88,43,93,7,10,7,8,1,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+94,69,67,96,78,49,3,7,6,9,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+65,53,53,50,91,42,3,6,7,8,3,Government,Urban,Agriculture / Environmental Science
+93,42,62,42,58,75,4,8,6,10,1,Private,Rural,Agriculture / Environmental Science
+51,60,86,65,86,77,5,9,9,10,2,Private,Urban,Agriculture / Environmental Science
+61,64,83,44,93,95,3,8,5,5,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+64,41,71,90,43,64,4,8,6,10,5,Private,Semi-Urban,Agriculture / Environmental Science
+85,99,60,54,69,61,2,7,6,7,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+93,70,74,39,58,87,6,6,8,9,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+64,59,72,57,70,78,5,10,7,10,3,Government,Semi-Urban,Agriculture / Environmental Science
+98,71,88,43,70,86,4,7,9,6,5,Private,Urban,Pharmacy / Biomedical Scientist
+66,35,56,92,48,69,7,9,5,9,3,Government,Urban,Agriculture / Environmental Science
+72,49,50,93,92,60,2,8,4,7,3,Government,Semi-Urban,Agriculture / Environmental Science
+84,71,62,88,52,69,6,9,10,9,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+93,47,69,80,53,67,2,7,6,10,3,Private,Rural,Agriculture / Environmental Science
+51,42,94,56,94,70,4,7,4,6,1,Private,Semi-Urban,Agriculture / Environmental Science
+45,39,79,98,99,96,3,10,7,5,1,Private,Urban,Agriculture / Environmental Science
+76,94,80,42,85,91,6,8,10,7,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+57,35,89,54,93,65,2,7,6,7,2,Government,Urban,Agriculture / Environmental Science
+74,70,60,85,49,82,3,9,4,9,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+67,69,59,73,87,61,5,10,8,8,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+95,100,99,71,70,60,4,9,4,8,3,Private,Semi-Urban,Doctor / MBBS
+100,97,40,84,76,40,4,8,10,6,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+63,57,57,68,62,76,6,10,8,5,2,Private,Urban,Agriculture / Environmental Science
+76,43,98,67,66,52,2,10,10,5,3,Private,Semi-Urban,Agriculture / Environmental Science
+74,68,77,65,45,60,5,10,5,9,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+73,80,57,88,65,85,7,6,7,9,5,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+93,38,64,78,41,48,6,10,9,8,3,Government,Semi-Urban,Agriculture / Environmental Science
+89,64,52,68,84,56,7,9,4,10,3,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+73,37,55,96,100,86,6,9,6,5,2,Private,Rural,Agriculture / Environmental Science
+74,48,91,57,52,60,2,8,10,10,1,Private,Rural,Agriculture / Environmental Science
+60,94,57,80,90,70,5,7,10,5,2,Private,Rural,Nursing / Physiotherapy / Lab Technician
+84,79,79,90,89,78,2,7,7,10,2,Private,Rural,Pharmacy / Biomedical Scientist
+63,68,78,41,99,98,4,6,4,10,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+62,79,81,95,58,93,7,10,6,5,1,Government,Rural,Pharmacy / Biomedical Scientist
+45,95,74,37,40,61,3,6,6,6,3,Government,Rural,Pharmacy / Biomedical Scientist
+58,50,85,72,79,51,4,8,10,6,3,Private,Semi-Urban,Agriculture / Environmental Science
+95,100,76,68,71,94,4,8,9,9,3,Private,Urban,Pharmacy / Biomedical Scientist
+91,74,41,78,61,45,7,7,10,10,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+94,51,84,64,87,92,6,8,9,10,5,Government,Rural,Agriculture / Environmental Science
+46,68,82,51,68,55,4,10,10,10,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+98,50,40,93,41,65,5,9,10,10,1,Government,Rural,Agriculture / Environmental Science
+72,94,43,44,79,44,4,8,6,10,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+93,100,91,52,77,48,5,6,9,8,4,Private,Urban,Doctor / MBBS
+94,100,65,79,87,85,2,10,6,7,4,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+74,47,55,93,94,79,6,8,4,10,4,Government,Rural,Agriculture / Environmental Science
+82,90,74,96,50,53,5,8,10,8,5,Government,Urban,Pharmacy / Biomedical Scientist
+95,65,79,93,56,83,4,10,5,6,1,Government,Rural,Nursing / Physiotherapy / Lab Technician
+48,68,83,83,94,81,6,8,9,10,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+45,73,54,97,90,69,6,9,8,6,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+52,42,51,66,82,91,5,7,8,9,2,Private,Urban,Agriculture / Environmental Science
+73,89,62,44,99,91,5,10,8,7,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+99,61,75,45,47,65,3,6,5,5,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+83,87,100,96,61,92,3,8,6,7,2,Private,Urban,Biotechnology / Geneticist
+47,73,59,81,43,84,6,7,6,10,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+76,99,92,68,50,68,7,6,7,10,1,Private,Urban,Doctor / MBBS
+54,51,75,51,47,58,7,6,8,7,1,Government,Rural,Agriculture / Environmental Science
+54,64,40,88,48,86,3,9,8,7,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+63,87,72,74,65,47,4,7,6,9,1,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+90,47,40,53,41,62,2,10,8,6,4,Government,Urban,Agriculture / Environmental Science
+78,55,79,87,55,92,6,7,6,5,1,Government,Rural,Agriculture / Environmental Science
+77,53,48,98,70,81,2,7,10,7,3,Private,Rural,Agriculture / Environmental Science
+67,87,100,81,45,74,3,6,10,5,4,Private,Semi-Urban,Biotechnology / Geneticist
+99,53,74,40,92,70,5,9,6,7,2,Private,Rural,Agriculture / Environmental Science
+72,91,37,50,60,92,6,9,9,6,2,Private,Rural,Nursing / Physiotherapy / Lab Technician
+76,59,58,52,65,74,3,7,6,5,2,Government,Semi-Urban,Agriculture / Environmental Science
+94,65,53,86,98,71,4,7,4,8,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+51,89,52,82,58,97,6,8,4,6,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+73,57,98,77,67,44,6,6,4,5,1,Private,Urban,Agriculture / Environmental Science
+52,66,69,73,47,55,7,10,4,7,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+45,96,96,83,53,56,5,10,5,7,5,Government,Urban,Biotechnology / Geneticist
+99,44,35,46,63,71,6,9,7,6,5,Government,Urban,Agriculture / Environmental Science
+47,88,59,44,87,77,5,6,7,6,2,Private,Rural,Nursing / Physiotherapy / Lab Technician
+68,86,79,89,83,97,3,9,6,7,2,Government,Urban,Pharmacy / Biomedical Scientist
+67,54,83,35,76,71,4,10,10,5,5,Government,Rural,Agriculture / Environmental Science
+52,66,50,83,95,91,4,7,8,8,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+98,48,53,70,65,59,6,6,4,9,4,Private,Urban,Agriculture / Environmental Science
+91,84,57,55,70,87,6,6,7,6,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+81,62,59,71,95,95,3,8,7,7,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+47,87,50,58,90,41,7,7,4,5,5,Private,Rural,Nursing / Physiotherapy / Lab Technician
+95,58,88,89,71,59,7,7,10,6,1,Government,Rural,Agriculture / Environmental Science
+77,56,35,59,89,86,7,9,5,5,4,Private,Urban,Agriculture / Environmental Science
+72,64,76,41,80,57,5,6,5,6,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+91,97,53,58,41,40,7,9,7,7,2,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+52,38,68,45,64,97,4,7,5,5,1,Government,Urban,Agriculture / Environmental Science
+78,93,89,46,91,68,5,8,9,7,1,Private,Semi-Urban,Biotechnology / Geneticist
+79,42,52,69,83,68,3,6,4,5,4,Private,Semi-Urban,Agriculture / Environmental Science
+76,46,68,97,100,58,4,7,10,6,3,Government,Urban,Agriculture / Environmental Science
+68,65,79,91,41,83,4,8,7,9,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+58,68,40,47,81,79,2,10,4,9,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+76,83,55,57,40,45,3,7,5,8,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+100,91,82,73,75,83,3,10,4,8,1,Private,Urban,Doctor / MBBS
+90,60,73,46,96,78,2,9,5,10,3,Private,Rural,Agriculture / Environmental Science
+87,52,65,68,51,89,5,10,10,7,4,Private,Semi-Urban,Agriculture / Environmental Science
+60,72,44,65,48,93,7,7,5,5,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+48,84,64,96,75,85,7,10,4,8,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+96,42,52,47,80,47,7,6,10,6,4,Government,Urban,Agriculture / Environmental Science
+81,75,94,65,67,63,7,7,5,9,3,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+98,40,49,36,77,59,7,8,9,5,3,Private,Urban,Agriculture / Environmental Science
+65,78,38,49,72,93,2,10,6,10,1,Private,Rural,Nursing / Physiotherapy / Lab Technician
+58,98,97,91,81,53,3,6,4,9,2,Private,Rural,Doctor / MBBS
+75,63,74,68,100,44,5,9,6,5,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+99,62,43,63,85,80,4,9,4,8,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+92,45,43,100,61,79,7,10,5,8,3,Private,Urban,Agriculture / Environmental Science
+62,99,60,50,64,73,2,9,5,7,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+51,53,38,73,100,99,5,8,10,10,5,Private,Semi-Urban,Agriculture / Environmental Science
+54,43,50,71,57,55,5,7,7,5,5,Private,Semi-Urban,Agriculture / Environmental Science
+51,61,49,55,45,84,5,6,9,10,4,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+77,68,86,78,57,46,2,10,7,6,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+67,78,39,53,91,55,4,9,6,10,2,Private,Rural,Nursing / Physiotherapy / Lab Technician
+65,49,54,42,55,46,7,7,5,8,1,Private,Urban,Agriculture / Environmental Science
+63,85,52,100,54,66,5,8,7,7,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+92,47,36,75,87,53,2,9,5,8,1,Government,Semi-Urban,Agriculture / Environmental Science
+63,83,47,95,47,53,3,9,4,9,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+80,90,38,60,52,83,2,6,7,8,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+73,85,76,63,94,72,2,8,6,5,4,Government,Rural,Pharmacy / Biomedical Scientist
+62,71,95,100,82,72,2,8,10,7,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+46,51,42,53,99,83,5,10,7,5,2,Private,Urban,Agriculture / Environmental Science
+45,92,97,92,100,59,2,6,5,6,2,Government,Urban,Biotechnology / Geneticist
+91,63,43,91,96,92,3,10,8,6,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+49,67,45,71,46,86,5,6,8,8,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+64,94,76,95,56,75,3,8,10,7,3,Private,Rural,Pharmacy / Biomedical Scientist
+55,89,47,64,89,46,6,6,10,10,4,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+86,44,70,59,71,71,2,6,9,7,1,Government,Urban,Agriculture / Environmental Science
+46,81,47,99,61,87,7,6,10,7,3,Government,Rural,Nursing / Physiotherapy / Lab Technician
+47,57,46,40,94,42,7,7,5,7,2,Government,Semi-Urban,Agriculture / Environmental Science
+67,55,71,52,90,78,5,7,4,8,3,Government,Urban,Agriculture / Environmental Science
+99,47,86,44,96,68,7,8,7,5,1,Private,Urban,Agriculture / Environmental Science
+56,67,36,45,52,63,5,6,10,8,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+64,58,90,99,86,61,2,8,8,10,1,Government,Rural,Agriculture / Environmental Science
+49,45,94,99,62,45,4,7,4,5,4,Private,Semi-Urban,Agriculture / Environmental Science
+81,51,57,86,93,87,4,6,5,10,2,Private,Rural,Agriculture / Environmental Science
+82,81,74,65,68,63,3,10,4,9,3,Government,Urban,Pharmacy / Biomedical Scientist
+74,59,98,51,61,79,2,7,5,9,1,Private,Rural,Agriculture / Environmental Science
+53,55,57,89,40,62,7,7,9,5,5,Private,Urban,Agriculture / Environmental Science
+78,46,63,70,68,93,2,7,7,8,3,Private,Rural,Agriculture / Environmental Science
+97,71,85,60,87,77,6,6,4,10,3,Government,Rural,Pharmacy / Biomedical Scientist
+88,76,65,87,44,49,4,9,7,10,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+79,51,84,51,97,55,7,10,4,6,3,Private,Semi-Urban,Agriculture / Environmental Science
+96,82,54,59,74,50,4,10,5,10,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+66,62,89,36,94,71,2,8,5,8,5,Government,Rural,Nursing / Physiotherapy / Lab Technician
+88,75,36,39,49,84,7,6,4,6,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+68,81,59,38,58,100,3,7,9,8,5,Government,Urban,Nursing / Physiotherapy / Lab Technician
+61,52,47,70,76,45,2,9,5,7,1,Private,Rural,Agriculture / Environmental Science
+54,47,92,40,46,63,3,6,6,10,2,Government,Semi-Urban,Agriculture / Environmental Science
+74,47,98,55,85,72,7,6,6,7,1,Government,Urban,Agriculture / Environmental Science
+100,65,93,60,74,92,4,9,7,9,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+90,36,94,89,84,90,6,7,10,9,2,Government,Urban,Agriculture / Environmental Science
+67,50,96,73,52,51,5,6,6,5,4,Private,Semi-Urban,Agriculture / Environmental Science
+76,43,50,67,49,95,4,10,6,10,4,Government,Urban,Agriculture / Environmental Science
+61,72,49,48,41,66,3,10,9,6,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+94,88,89,90,45,77,2,9,9,7,3,Private,Urban,Biotechnology / Geneticist
+95,90,69,55,47,57,7,7,10,8,4,Private,Urban,Pharmacy / Biomedical Scientist
+61,79,89,80,75,84,4,9,8,10,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+58,68,48,50,64,78,6,6,10,5,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+53,43,83,50,83,94,7,10,8,8,5,Government,Urban,Agriculture / Environmental Science
+84,42,41,63,99,52,3,8,9,7,4,Private,Urban,Agriculture / Environmental Science
+46,41,64,42,86,92,7,9,8,10,4,Private,Semi-Urban,Agriculture / Environmental Science
+89,70,83,37,79,79,7,8,9,7,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+69,52,50,53,46,69,2,8,8,10,1,Private,Semi-Urban,Agriculture / Environmental Science
+83,37,85,100,85,92,5,10,5,10,2,Government,Semi-Urban,Agriculture / Environmental Science
+53,62,76,56,62,88,3,9,9,7,1,Government,Rural,Nursing / Physiotherapy / Lab Technician
+98,78,51,80,58,80,2,8,10,7,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+66,55,97,47,85,91,5,6,7,8,2,Private,Urban,Agriculture / Environmental Science
+87,62,79,67,61,52,2,7,7,5,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+90,88,41,39,52,73,5,7,9,7,1,Private,Rural,Nursing / Physiotherapy / Lab Technician
+48,88,61,61,100,75,5,10,6,9,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+70,99,44,58,60,69,5,9,7,5,4,Private,Rural,Nursing / Physiotherapy / Lab Technician
+73,55,68,97,40,100,2,9,10,9,5,Government,Semi-Urban,Agriculture / Environmental Science
+89,47,70,82,98,64,7,7,6,8,4,Private,Urban,Agriculture / Environmental Science
+78,91,59,97,58,41,5,6,7,7,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+67,83,40,46,100,75,7,7,4,5,4,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+81,88,58,62,99,57,3,7,4,7,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+55,44,52,78,72,44,6,9,9,10,5,Government,Urban,Agriculture / Environmental Science
+50,87,40,77,43,58,7,8,10,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+62,78,63,51,81,81,6,6,10,5,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+65,81,59,74,42,57,5,9,7,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+86,87,89,83,66,96,6,7,5,7,4,Private,Semi-Urban,Biotechnology / Geneticist
+80,80,80,91,91,71,6,8,6,6,2,Private,Urban,Pharmacy / Biomedical Scientist
+85,47,58,98,80,60,5,6,7,6,4,Private,Rural,Agriculture / Environmental Science
+82,71,60,91,74,49,7,10,9,5,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+78,58,62,77,67,76,5,6,6,5,5,Private,Urban,Agriculture / Environmental Science
+61,36,37,57,45,88,3,6,8,10,5,Private,Urban,Agriculture / Environmental Science
+81,48,72,61,45,61,4,7,9,10,3,Private,Urban,Agriculture / Environmental Science
+69,44,95,92,94,52,2,7,7,7,3,Private,Urban,Agriculture / Environmental Science
+82,69,85,71,96,94,5,10,5,9,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+56,59,82,40,83,56,5,10,8,5,5,Government,Semi-Urban,Agriculture / Environmental Science
+67,37,55,99,62,48,6,10,9,7,5,Private,Urban,Agriculture / Environmental Science
+97,51,88,40,72,63,3,9,7,9,3,Private,Urban,Agriculture / Environmental Science
+86,46,90,84,55,83,6,9,4,6,3,Private,Urban,Agriculture / Environmental Science
+66,88,93,56,63,53,7,7,10,10,4,Government,Rural,Doctor / MBBS
+65,58,85,59,44,85,5,7,7,5,5,Private,Semi-Urban,Agriculture / Environmental Science
+71,63,54,85,80,47,5,10,4,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+75,77,93,82,81,94,6,9,4,6,4,Government,Urban,Pharmacy / Biomedical Scientist
+50,59,43,99,52,76,5,8,9,8,5,Private,Rural,Agriculture / Environmental Science
+71,94,35,94,86,58,7,9,7,6,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+84,99,63,80,51,67,4,7,10,7,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+78,62,97,70,44,85,2,9,7,10,3,Government,Urban,Nursing / Physiotherapy / Lab Technician
+56,50,90,92,76,80,2,7,4,9,3,Government,Semi-Urban,Agriculture / Environmental Science
+89,81,69,72,70,69,2,10,6,8,2,Government,Rural,Pharmacy / Biomedical Scientist
+97,92,37,45,67,46,4,10,8,8,1,Government,Rural,Nursing / Physiotherapy / Lab Technician
+51,61,41,46,67,98,5,10,5,10,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+54,87,61,76,69,97,6,8,7,8,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+89,76,35,73,57,65,3,8,8,5,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+61,93,78,45,83,79,5,7,8,7,5,Private,Urban,Pharmacy / Biomedical Scientist
+70,81,75,70,66,85,4,6,6,8,1,Private,Rural,Pharmacy / Biomedical Scientist
+65,68,76,86,74,93,7,8,8,6,2,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+72,71,67,65,65,99,4,7,7,9,2,Private,Urban,Pharmacy / Biomedical Scientist
+90,40,84,67,96,85,2,9,9,7,1,Private,Urban,Agriculture / Environmental Science
+46,41,97,47,78,50,5,10,9,10,4,Private,Semi-Urban,Agriculture / Environmental Science
+98,59,71,52,88,53,2,10,8,6,2,Government,Rural,Agriculture / Environmental Science
+87,67,93,75,90,60,3,10,7,5,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+45,89,82,92,99,47,7,7,7,8,2,Government,Urban,Doctor / MBBS
+95,92,39,90,57,42,2,10,4,6,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+97,41,82,58,72,67,3,8,6,7,1,Government,Urban,Agriculture / Environmental Science
+80,91,37,65,64,100,4,9,10,6,5,Private,Rural,Nursing / Physiotherapy / Lab Technician
+95,46,81,89,95,68,2,10,5,5,4,Government,Rural,Agriculture / Environmental Science
+70,50,96,44,70,62,2,7,10,9,3,Government,Rural,Agriculture / Environmental Science
+73,77,48,94,76,57,6,9,4,8,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+65,41,97,36,98,74,7,10,5,7,2,Private,Semi-Urban,Agriculture / Environmental Science
+55,85,95,49,99,52,7,6,10,8,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+84,66,65,37,41,51,4,10,7,8,2,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+55,42,51,77,72,86,6,8,9,10,4,Private,Semi-Urban,Agriculture / Environmental Science
+80,79,58,65,78,89,3,9,4,8,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+93,93,57,90,100,44,3,8,10,6,4,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+83,38,84,97,82,78,4,6,8,6,4,Private,Urban,Agriculture / Environmental Science
+84,63,61,49,82,50,7,6,8,9,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+79,63,49,44,71,97,3,8,5,5,4,Government,Rural,Nursing / Physiotherapy / Lab Technician
+98,62,84,72,57,98,4,9,7,7,2,Private,Rural,Nursing / Physiotherapy / Lab Technician
+78,78,70,81,56,50,3,6,9,6,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+99,38,42,91,73,98,5,6,5,8,2,Private,Urban,Agriculture / Environmental Science
+91,43,37,84,78,86,2,10,10,5,3,Government,Rural,Agriculture / Environmental Science
+68,39,96,49,46,81,7,7,10,7,4,Private,Semi-Urban,Agriculture / Environmental Science
+98,90,81,52,81,86,5,6,9,7,3,Government,Urban,Biotechnology / Geneticist
+66,84,95,36,93,70,4,9,10,7,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+49,49,66,77,92,70,4,9,6,7,4,Government,Urban,Agriculture / Environmental Science
+100,66,47,60,74,52,5,10,9,9,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+77,62,35,72,69,53,2,9,8,7,4,Private,Rural,Nursing / Physiotherapy / Lab Technician
+80,56,68,76,51,88,2,10,10,5,2,Government,Urban,Agriculture / Environmental Science
+91,51,96,39,74,84,6,6,10,6,1,Private,Urban,Agriculture / Environmental Science
+64,93,65,45,50,81,3,6,4,5,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+63,91,98,99,100,64,6,6,4,8,5,Government,Urban,Doctor / MBBS
+79,60,59,68,83,72,2,6,4,10,4,Private,Urban,Agriculture / Environmental Science
+96,59,72,35,96,72,5,7,9,9,1,Private,Urban,Agriculture / Environmental Science
+87,44,48,36,43,54,3,7,8,9,3,Government,Urban,Agriculture / Environmental Science
+61,79,42,54,64,55,5,6,9,8,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+89,45,88,95,87,83,6,9,7,5,4,Private,Urban,Agriculture / Environmental Science
+87,87,36,55,71,97,4,10,8,5,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+78,62,90,46,59,95,5,8,8,8,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+53,99,95,56,89,77,6,10,9,10,4,Government,Semi-Urban,Doctor / MBBS
+70,83,56,54,70,45,6,8,9,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+46,81,69,35,43,83,6,8,4,7,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+97,86,50,64,93,64,4,6,8,6,5,Government,Rural,Nursing / Physiotherapy / Lab Technician
+53,88,84,58,77,54,4,8,4,5,5,Private,Rural,Biotechnology / Geneticist
+53,94,77,48,92,43,4,6,7,5,2,Private,Urban,Pharmacy / Biomedical Scientist
+84,91,51,70,86,95,3,7,6,8,3,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+61,81,92,58,40,43,4,9,4,8,1,Private,Urban,Pharmacy / Biomedical Scientist
+45,65,36,94,42,69,4,8,9,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+69,80,38,89,76,73,4,9,10,5,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+87,60,73,58,61,66,5,6,5,5,3,Private,Urban,Agriculture / Environmental Science
+84,39,40,58,56,70,4,8,6,9,5,Government,Semi-Urban,Agriculture / Environmental Science
+86,86,54,88,53,95,3,10,7,6,5,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+69,88,98,60,80,71,6,7,10,6,5,Private,Semi-Urban,Biotechnology / Geneticist
+83,67,50,100,74,83,5,7,9,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+79,84,85,72,97,78,2,8,6,10,2,Private,Urban,Pharmacy / Biomedical Scientist
+47,72,71,99,52,91,4,7,9,5,2,Government,Urban,Pharmacy / Biomedical Scientist
+94,61,76,85,74,48,6,10,4,9,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+81,49,91,69,82,80,6,9,10,5,1,Private,Rural,Agriculture / Environmental Science
+88,95,100,77,41,47,5,10,9,8,3,Government,Semi-Urban,Doctor / MBBS
+88,55,43,63,95,53,2,7,10,7,4,Government,Rural,Agriculture / Environmental Science
+95,80,98,71,86,72,7,9,7,10,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+74,40,56,92,52,62,3,10,5,6,2,Government,Urban,Agriculture / Environmental Science
+82,72,68,88,90,60,7,6,4,5,2,Government,Urban,Pharmacy / Biomedical Scientist
+78,96,89,73,93,94,6,6,4,10,4,Private,Urban,Doctor / MBBS
+56,96,63,76,55,51,7,9,10,7,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+63,80,72,62,57,96,6,9,7,6,4,Private,Rural,Pharmacy / Biomedical Scientist
+81,47,52,63,46,41,7,9,7,5,2,Private,Urban,Agriculture / Environmental Science
+88,37,99,77,84,52,6,6,6,9,5,Private,Urban,Agriculture / Environmental Science
+93,40,35,37,75,98,6,10,5,7,5,Private,Semi-Urban,Agriculture / Environmental Science
+61,42,38,44,80,43,5,9,9,5,1,Government,Rural,Agriculture / Environmental Science
+54,78,38,93,69,59,2,6,6,6,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+99,67,61,48,81,89,6,9,9,6,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+93,84,77,81,80,90,3,9,9,9,4,Government,Urban,Pharmacy / Biomedical Scientist
+91,45,93,76,46,87,3,9,9,7,1,Government,Semi-Urban,Agriculture / Environmental Science
+56,62,66,66,54,98,4,6,6,7,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+60,75,67,66,99,53,6,10,4,10,4,Government,Urban,Pharmacy / Biomedical Scientist
+68,50,62,76,79,69,6,6,7,5,4,Government,Semi-Urban,Agriculture / Environmental Science
+63,82,89,66,58,68,6,6,4,10,5,Private,Urban,Pharmacy / Biomedical Scientist
+52,90,94,60,82,47,7,9,5,6,4,Government,Semi-Urban,Biotechnology / Geneticist
+75,98,96,35,76,51,6,8,6,6,4,Private,Rural,Biotechnology / Geneticist
+65,93,68,90,41,80,6,8,5,9,1,Government,Urban,Pharmacy / Biomedical Scientist
+61,96,90,36,81,77,3,8,7,9,4,Private,Semi-Urban,Doctor / MBBS
+67,45,47,64,87,65,2,6,7,7,3,Private,Semi-Urban,Agriculture / Environmental Science
+81,52,90,86,94,89,2,9,8,10,5,Private,Urban,Agriculture / Environmental Science
+98,53,52,43,52,41,4,8,5,6,5,Private,Semi-Urban,Agriculture / Environmental Science
+60,89,88,56,79,94,3,7,4,5,4,Private,Semi-Urban,Biotechnology / Geneticist
+50,60,77,68,80,79,6,7,10,8,1,Government,Semi-Urban,Agriculture / Environmental Science
+52,40,73,83,82,95,2,7,5,5,5,Private,Rural,Agriculture / Environmental Science
+69,38,95,35,82,53,5,10,6,9,5,Private,Semi-Urban,Agriculture / Environmental Science
+62,63,76,87,94,45,5,9,7,5,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+69,93,52,74,97,81,5,6,7,6,4,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+56,51,57,79,70,79,6,6,5,10,5,Private,Urban,Agriculture / Environmental Science
+59,77,88,43,55,70,6,9,5,7,5,Private,Urban,Pharmacy / Biomedical Scientist
+70,100,64,56,81,56,4,10,9,10,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+85,68,92,52,100,64,4,9,5,8,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+89,42,52,77,95,100,4,10,9,7,1,Government,Semi-Urban,Agriculture / Environmental Science
+70,47,41,73,83,71,7,8,6,8,2,Government,Urban,Agriculture / Environmental Science
+91,42,74,40,96,51,5,8,6,8,3,Private,Urban,Agriculture / Environmental Science
+76,99,99,82,45,88,6,10,4,6,1,Government,Urban,Biotechnology / Geneticist
+54,77,83,41,67,52,5,9,5,6,3,Government,Urban,Pharmacy / Biomedical Scientist
+60,73,86,50,71,58,4,8,4,9,5,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+51,93,63,35,83,83,6,9,10,9,3,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+61,78,55,71,49,87,3,8,8,8,4,Private,Rural,Nursing / Physiotherapy / Lab Technician
+67,43,43,71,89,64,2,9,6,10,4,Government,Urban,Agriculture / Environmental Science
+70,71,81,98,57,70,2,9,7,9,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+65,70,76,96,43,98,4,7,9,6,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+66,62,85,95,48,76,5,10,8,9,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+51,76,90,67,46,64,3,6,7,8,1,Government,Semi-Urban,Pharmacy / Biomedical Scientist
+58,77,85,100,89,55,6,10,8,7,1,Private,Urban,Pharmacy / Biomedical Scientist
+59,76,54,64,47,96,5,9,4,10,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+97,100,61,54,82,77,4,9,4,10,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+51,89,72,94,46,82,5,10,9,5,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+53,82,99,58,80,88,4,9,6,9,1,Private,Rural,Pharmacy / Biomedical Scientist
+95,56,88,38,79,97,7,8,10,10,5,Private,Urban,Agriculture / Environmental Science
+92,61,58,71,42,62,2,9,9,6,4,Government,Rural,Nursing / Physiotherapy / Lab Technician
+52,47,81,38,56,53,2,10,10,7,1,Government,Urban,Agriculture / Environmental Science
+94,79,97,52,41,45,5,10,7,6,1,Private,Rural,Pharmacy / Biomedical Scientist
+67,44,91,100,54,64,3,10,8,9,2,Government,Rural,Agriculture / Environmental Science
+73,43,89,82,85,62,6,7,9,8,3,Government,Semi-Urban,Agriculture / Environmental Science
+62,88,94,67,68,99,4,7,10,5,4,Private,Semi-Urban,Biotechnology / Geneticist
+75,61,96,92,89,82,6,7,5,5,3,Government,Urban,Nursing / Physiotherapy / Lab Technician
+74,68,64,62,87,51,2,7,5,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+96,35,56,69,91,52,3,7,6,10,5,Private,Urban,Agriculture / Environmental Science
+83,66,63,44,61,75,3,7,10,10,3,Government,Urban,Nursing / Physiotherapy / Lab Technician
+79,54,75,99,43,78,6,7,9,10,2,Government,Semi-Urban,Agriculture / Environmental Science
+62,69,76,76,96,73,2,10,7,5,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+86,51,99,43,91,45,6,6,5,8,2,Government,Rural,Agriculture / Environmental Science
+83,52,65,94,45,77,5,7,6,10,4,Government,Urban,Agriculture / Environmental Science
+61,79,64,49,77,89,3,10,9,6,5,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+58,87,52,91,65,91,3,6,6,10,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+75,99,51,56,50,79,5,7,7,8,5,Government,Urban,Nursing / Physiotherapy / Lab Technician
+68,35,72,98,65,47,2,6,5,7,4,Private,Urban,Agriculture / Environmental Science
+79,92,48,75,56,100,3,6,5,7,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+88,60,90,90,63,47,7,8,5,5,3,Private,Semi-Urban,Agriculture / Environmental Science
+89,54,56,57,67,79,7,9,10,8,1,Private,Semi-Urban,Agriculture / Environmental Science
+78,44,90,59,74,72,7,8,4,6,4,Government,Urban,Agriculture / Environmental Science
+47,93,53,40,70,73,4,6,10,8,1,Private,Rural,Nursing / Physiotherapy / Lab Technician
+81,75,91,68,52,83,4,10,5,6,3,Government,Urban,Pharmacy / Biomedical Scientist
+87,39,78,97,93,54,2,7,8,6,2,Government,Semi-Urban,Agriculture / Environmental Science
+84,99,69,43,74,75,5,9,4,8,2,Private,Urban,Pharmacy / Biomedical Scientist
+70,51,35,94,55,99,6,7,9,9,2,Government,Semi-Urban,Agriculture / Environmental Science
+99,56,86,83,54,96,2,10,10,8,4,Government,Rural,Agriculture / Environmental Science
+67,75,71,85,82,74,6,9,4,6,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+88,45,99,94,57,85,2,8,4,10,4,Private,Urban,Agriculture / Environmental Science
+83,90,85,71,86,61,4,6,10,7,4,Government,Urban,Biotechnology / Geneticist
+59,85,35,65,76,62,7,10,10,7,1,Government,Rural,Nursing / Physiotherapy / Lab Technician
+100,55,55,75,87,79,5,6,4,5,2,Private,Urban,Agriculture / Environmental Science
+93,60,87,96,87,84,4,6,6,7,5,Private,Urban,Agriculture / Environmental Science
+48,53,50,92,88,94,5,7,8,9,2,Government,Semi-Urban,Agriculture / Environmental Science
+73,94,95,48,80,90,6,10,7,6,2,Private,Urban,Biotechnology / Geneticist
+66,81,88,70,66,61,2,6,5,8,2,Private,Urban,Pharmacy / Biomedical Scientist
+69,60,74,70,94,44,3,8,10,8,5,Government,Rural,Agriculture / Environmental Science
+57,74,60,42,74,70,3,9,4,9,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+62,39,99,60,91,52,5,10,7,7,4,Private,Urban,Agriculture / Environmental Science
+77,55,98,70,84,67,7,7,10,6,5,Government,Semi-Urban,Agriculture / Environmental Science
+60,38,77,82,93,97,7,10,6,7,4,Private,Rural,Agriculture / Environmental Science
+89,57,51,62,74,59,5,7,7,5,1,Government,Urban,Agriculture / Environmental Science
+86,49,93,96,67,72,4,9,4,7,4,Private,Semi-Urban,Agriculture / Environmental Science
+88,42,57,85,78,55,3,8,9,5,2,Private,Semi-Urban,Agriculture / Environmental Science
+46,75,41,76,100,68,4,6,8,8,3,Government,Urban,Nursing / Physiotherapy / Lab Technician
+99,53,78,63,77,62,6,10,7,6,3,Private,Urban,Agriculture / Environmental Science
+79,80,87,44,48,63,3,7,10,10,2,Private,Urban,Pharmacy / Biomedical Scientist
+86,62,68,73,51,73,6,9,4,5,4,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+78,49,80,35,54,46,2,6,10,7,2,Government,Rural,Agriculture / Environmental Science
+74,71,50,73,60,77,4,9,4,7,5,Government,Urban,Nursing / Physiotherapy / Lab Technician
+99,35,53,55,91,76,5,8,5,8,4,Private,Rural,Agriculture / Environmental Science
+57,58,36,99,74,100,3,6,9,9,2,Private,Semi-Urban,Agriculture / Environmental Science
+57,61,44,49,81,43,4,6,5,10,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+62,74,84,38,72,73,5,6,9,9,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+76,97,46,94,90,81,2,7,8,7,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+76,95,56,95,58,61,3,6,5,9,1,Government,Rural,Nursing / Physiotherapy / Lab Technician
+79,70,66,54,94,44,6,9,8,10,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+83,58,35,44,62,89,2,7,10,10,5,Private,Semi-Urban,Agriculture / Environmental Science
+90,58,88,68,52,81,7,6,6,6,1,Private,Semi-Urban,Agriculture / Environmental Science
+96,38,92,82,83,62,5,9,6,9,5,Private,Semi-Urban,Agriculture / Environmental Science
+73,68,52,67,40,93,3,9,9,6,1,Private,Rural,Nursing / Physiotherapy / Lab Technician
+93,91,40,95,90,99,3,10,9,7,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+73,83,79,44,68,54,2,9,5,7,5,Private,Rural,Pharmacy / Biomedical Scientist
+97,87,57,88,63,70,3,8,6,7,5,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+88,57,57,99,55,98,5,6,7,8,5,Private,Urban,Agriculture / Environmental Science
+60,87,60,35,64,48,2,6,7,9,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
+100,96,41,39,94,82,6,6,10,5,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+88,75,78,49,62,97,2,9,7,10,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+91,91,61,62,67,92,2,9,10,5,2,Private,Rural,Nursing / Physiotherapy / Lab Technician
+54,94,60,57,86,64,6,6,6,7,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+74,88,70,51,55,64,7,7,7,9,2,Government,Urban,Pharmacy / Biomedical Scientist
+69,91,89,47,82,100,5,7,8,6,2,Private,Urban,Biotechnology / Geneticist
+83,44,98,48,95,88,7,8,4,5,3,Private,Semi-Urban,Agriculture / Environmental Science
+64,74,91,45,77,60,7,10,9,7,1,Government,Rural,Pharmacy / Biomedical Scientist
+49,41,95,62,50,48,7,8,5,5,3,Government,Rural,Agriculture / Environmental Science
+45,72,36,76,42,94,4,6,10,5,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+74,95,89,95,54,87,7,6,8,10,5,Government,Semi-Urban,Doctor / MBBS
+93,37,72,98,40,77,4,6,7,5,3,Private,Rural,Agriculture / Environmental Science
+47,85,63,65,46,61,6,10,4,7,4,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+89,81,60,44,40,82,5,9,5,10,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+58,72,69,42,88,62,7,10,8,7,3,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+100,70,63,55,71,88,3,8,5,8,4,Private,Rural,Nursing / Physiotherapy / Lab Technician
+74,75,68,93,48,43,6,9,10,8,2,Private,Rural,Pharmacy / Biomedical Scientist
+94,47,75,84,68,68,4,9,10,8,5,Private,Semi-Urban,Agriculture / Environmental Science
+48,92,75,64,65,54,5,8,9,5,5,Private,Rural,Pharmacy / Biomedical Scientist
+62,84,57,51,62,40,2,9,6,9,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+81,64,37,54,84,93,5,7,10,7,3,Government,Urban,Nursing / Physiotherapy / Lab Technician
+69,96,92,82,82,69,5,8,7,8,2,Government,Rural,Doctor / MBBS
+92,59,66,36,68,68,7,8,8,9,4,Private,Urban,Agriculture / Environmental Science
+45,61,65,71,91,59,7,7,8,8,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+97,85,77,35,77,72,4,10,4,8,3,Private,Urban,Pharmacy / Biomedical Scientist
+90,91,41,38,72,80,4,10,4,9,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+59,81,35,88,46,83,7,10,4,8,2,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+53,73,95,59,51,75,7,9,5,5,5,Government,Urban,Pharmacy / Biomedical Scientist
+59,50,48,37,70,99,3,7,7,5,1,Private,Rural,Agriculture / Environmental Science
+93,56,86,43,71,61,3,8,5,10,1,Private,Rural,Agriculture / Environmental Science
+68,88,40,68,93,52,6,8,7,5,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+48,55,44,77,59,46,7,8,8,6,1,Government,Urban,Agriculture / Environmental Science
+56,50,64,56,94,47,2,9,10,10,1,Private,Semi-Urban,Agriculture / Environmental Science
+81,93,55,36,90,67,3,9,10,8,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+81,65,94,100,56,84,4,10,5,6,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+87,76,97,66,75,82,5,9,5,7,2,Government,Urban,Pharmacy / Biomedical Scientist
+50,66,76,50,42,48,6,10,5,9,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+83,93,85,35,40,64,3,10,6,7,1,Private,Urban,Biotechnology / Geneticist
+100,68,98,82,89,95,5,8,9,6,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+90,43,90,84,66,55,5,9,7,5,2,Government,Semi-Urban,Agriculture / Environmental Science
+68,45,75,47,92,49,3,10,10,8,2,Government,Semi-Urban,Agriculture / Environmental Science
+55,44,66,49,86,50,2,7,7,10,3,Private,Semi-Urban,Agriculture / Environmental Science
+57,51,49,87,79,70,2,7,5,8,3,Government,Urban,Agriculture / Environmental Science
+78,82,96,78,72,51,6,9,6,5,5,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+69,86,61,42,59,99,2,8,5,8,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+51,59,62,80,53,70,6,8,7,9,4,Government,Urban,Agriculture / Environmental Science
+96,55,98,53,75,53,4,10,9,9,4,Private,Semi-Urban,Agriculture / Environmental Science
+48,99,93,72,44,90,3,9,10,9,1,Private,Semi-Urban,Doctor / MBBS
+52,97,92,45,62,83,5,7,9,7,2,Private,Urban,Biotechnology / Geneticist
+64,85,36,77,84,71,6,10,8,5,4,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+73,70,70,54,99,89,2,10,6,9,2,Government,Rural,Nursing / Physiotherapy / Lab Technician
+98,100,47,54,95,92,6,6,9,6,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+97,49,49,55,54,56,7,9,6,9,4,Government,Semi-Urban,Agriculture / Environmental Science
+95,73,94,91,45,74,6,10,5,10,2,Private,Rural,Pharmacy / Biomedical Scientist
+89,35,56,84,72,40,2,7,8,7,3,Government,Semi-Urban,Agriculture / Environmental Science
+90,57,97,60,94,68,7,6,7,6,1,Government,Semi-Urban,Agriculture / Environmental Science
+54,73,59,64,58,90,7,7,9,5,5,Government,Urban,Nursing / Physiotherapy / Lab Technician
+87,91,82,65,52,100,2,8,9,5,4,Government,Urban,Biotechnology / Geneticist
+78,68,77,76,68,43,7,6,4,10,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+70,75,72,95,100,62,3,6,10,9,1,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+85,47,75,95,45,67,5,10,7,6,3,Private,Urban,Agriculture / Environmental Science
+93,40,79,51,54,55,3,8,9,10,3,Private,Rural,Agriculture / Environmental Science
+47,86,74,53,55,51,3,10,9,6,3,Government,Urban,Pharmacy / Biomedical Scientist
+100,37,51,85,63,92,2,9,7,9,3,Government,Semi-Urban,Agriculture / Environmental Science
+50,97,91,97,62,60,2,7,8,9,4,Government,Urban,Doctor / MBBS
+49,83,36,64,87,84,5,7,6,8,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+49,81,96,59,49,56,6,10,7,8,2,Private,Rural,Pharmacy / Biomedical Scientist
+98,89,43,60,93,79,3,7,6,9,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+91,98,51,90,80,52,7,7,8,7,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+67,99,84,56,80,91,5,9,8,10,2,Government,Semi-Urban,Doctor / MBBS
+93,49,74,53,88,97,3,8,5,8,1,Government,Semi-Urban,Agriculture / Environmental Science
+53,66,92,65,56,71,6,6,4,9,1,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+79,52,55,60,88,76,7,10,8,6,1,Government,Rural,Agriculture / Environmental Science
+64,77,52,76,95,89,3,10,8,10,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+93,69,89,75,83,54,4,9,6,8,5,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+86,92,63,57,84,51,5,9,8,7,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+79,67,58,81,69,100,2,6,7,10,4,Government,Rural,Nursing / Physiotherapy / Lab Technician
+94,48,51,47,83,88,3,8,5,10,1,Government,Rural,Agriculture / Environmental Science
+62,68,52,100,85,96,7,10,5,5,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+61,95,76,100,49,54,7,9,7,6,2,Private,Semi-Urban,Pharmacy / Biomedical Scientist
+68,38,79,50,94,73,5,10,9,7,2,Government,Urban,Agriculture / Environmental Science
+47,93,51,62,58,45,5,7,8,7,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+76,63,48,69,68,56,7,10,10,7,4,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+79,40,83,75,41,87,7,8,4,6,1,Government,Semi-Urban,Agriculture / Environmental Science
+82,83,63,65,75,88,7,8,8,7,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+57,74,38,66,58,96,3,10,5,5,2,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+100,99,54,88,46,59,7,7,4,8,2,Government,Urban,Nursing / Physiotherapy / Lab Technician
+91,61,81,93,65,48,2,8,10,6,2,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+69,40,43,75,54,98,7,9,9,7,2,Private,Urban,Agriculture / Environmental Science
+53,47,61,100,86,44,2,10,6,9,5,Government,Urban,Agriculture / Environmental Science
+48,98,49,88,95,62,3,7,6,8,1,Government,Urban,Nursing / Physiotherapy / Lab Technician
+58,96,53,74,77,72,5,9,10,10,1,Private,Rural,Nursing / Physiotherapy / Lab Technician
+81,53,86,62,42,77,2,10,8,6,2,Private,Urban,Agriculture / Environmental Science
+78,77,60,71,77,95,3,7,8,9,3,Government,Rural,Nursing / Physiotherapy / Lab Technician
+55,54,60,99,55,53,7,9,4,10,2,Private,Urban,Agriculture / Environmental Science
+85,78,60,89,41,56,3,8,4,9,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+100,57,80,38,70,96,7,10,9,7,3,Private,Rural,Agriculture / Environmental Science
+47,36,83,44,67,58,3,10,8,6,4,Private,Semi-Urban,Agriculture / Environmental Science
+72,56,87,81,46,72,5,8,5,7,3,Private,Urban,Agriculture / Environmental Science
+73,91,37,48,69,40,2,6,6,10,4,Government,Urban,Nursing / Physiotherapy / Lab Technician
+53,41,100,72,82,52,5,9,9,5,2,Government,Rural,Agriculture / Environmental Science
+47,90,76,46,97,85,4,8,4,9,2,Private,Urban,Pharmacy / Biomedical Scientist
+69,50,53,79,46,66,7,10,5,5,3,Private,Semi-Urban,Agriculture / Environmental Science
+78,85,51,51,75,45,2,9,8,10,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+56,46,67,69,68,98,5,9,7,7,5,Private,Urban,Agriculture / Environmental Science
+86,87,83,100,63,45,2,6,4,8,3,Private,Urban,Doctor / MBBS
+53,39,90,75,91,72,4,10,9,9,3,Private,Semi-Urban,Agriculture / Environmental Science
+59,61,97,63,78,69,6,7,7,8,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+84,46,37,52,43,85,7,6,5,6,3,Private,Urban,Agriculture / Environmental Science
+69,51,83,54,68,74,7,6,10,9,5,Government,Semi-Urban,Agriculture / Environmental Science
+49,40,89,48,83,62,3,7,6,5,2,Private,Rural,Agriculture / Environmental Science
+55,39,60,68,44,49,7,7,10,8,4,Private,Rural,Agriculture / Environmental Science
+78,91,86,83,94,90,7,6,10,10,1,Private,Urban,Doctor / MBBS
+68,62,41,88,68,58,5,9,10,6,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+59,93,80,65,69,90,7,8,5,9,2,Government,Rural,Pharmacy / Biomedical Scientist
+82,67,80,92,68,67,7,8,6,10,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+52,96,50,76,65,62,4,6,5,6,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+49,84,58,92,58,43,4,9,10,5,1,Private,Rural,Nursing / Physiotherapy / Lab Technician
+92,53,95,64,65,59,2,7,4,10,5,Private,Urban,Agriculture / Environmental Science
+70,100,88,59,76,58,2,6,10,9,5,Government,Urban,Doctor / MBBS
+62,81,96,97,66,81,7,10,4,6,5,Private,Urban,Pharmacy / Biomedical Scientist
+50,73,35,53,69,66,7,9,9,7,5,Private,Rural,Nursing / Physiotherapy / Lab Technician
+81,67,83,42,90,96,3,10,10,9,2,Private,Urban,Nursing / Physiotherapy / Lab Technician
+92,47,59,37,92,73,2,10,7,9,5,Private,Rural,Agriculture / Environmental Science
+57,88,44,51,69,43,5,6,5,9,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+72,41,50,48,42,95,7,9,10,9,2,Government,Semi-Urban,Agriculture / Environmental Science
+49,48,92,43,98,77,5,10,5,7,4,Private,Urban,Agriculture / Environmental Science
+57,53,63,96,97,46,7,9,10,10,2,Government,Urban,Agriculture / Environmental Science
+61,88,40,55,82,87,5,8,7,10,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+94,54,50,71,46,100,6,10,10,10,2,Government,Urban,Agriculture / Environmental Science
+84,63,54,45,100,46,5,10,8,5,4,Government,Rural,Nursing / Physiotherapy / Lab Technician
+89,58,77,54,88,89,2,9,9,7,3,Private,Urban,Agriculture / Environmental Science
+76,97,60,69,96,91,7,8,5,7,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+73,91,67,87,48,65,2,10,9,6,1,Private,Urban,Pharmacy / Biomedical Scientist
+95,42,60,81,92,65,5,6,5,8,5,Private,Semi-Urban,Agriculture / Environmental Science
+47,96,79,86,80,93,4,9,5,10,3,Private,Urban,Pharmacy / Biomedical Scientist
+100,63,97,42,81,58,4,9,8,8,3,Private,Urban,Nursing / Physiotherapy / Lab Technician
+84,51,86,38,52,48,4,10,10,6,4,Private,Rural,Agriculture / Environmental Science
+78,100,60,61,54,100,7,8,4,7,3,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+84,40,36,78,93,59,3,10,9,6,4,Private,Semi-Urban,Agriculture / Environmental Science
+71,92,48,74,44,81,6,7,7,9,5,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+57,62,64,81,68,84,5,10,9,6,1,Private,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+89,96,83,78,74,89,3,7,10,6,1,Government,Urban,Biotechnology / Geneticist
+77,75,46,82,66,55,4,6,8,9,5,Private,Urban,Nursing / Physiotherapy / Lab Technician
+50,75,78,86,66,93,5,9,6,8,5,Government,Rural,Pharmacy / Biomedical Scientist
+68,83,67,45,47,56,3,9,6,9,2,Government,Urban,Pharmacy / Biomedical Scientist
+63,83,47,38,71,61,2,8,8,5,3,Government,Semi-Urban,Nursing / Physiotherapy / Lab Technician
+60,37,60,82,59,52,4,10,10,6,3,Private,Urban,Agriculture / Environmental Science
+84,44,55,60,49,51,3,6,8,6,3,Government,Urban,Agriculture / Environmental Science
+72,69,62,73,52,49,7,7,4,8,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+77,36,82,92,68,40,2,8,9,7,2,Private,Semi-Urban,Agriculture / Environmental Science
+92,58,74,53,74,71,4,6,10,9,3,Private,Semi-Urban,Agriculture / Environmental Science
+85,72,100,92,100,69,6,6,9,7,4,Private,Urban,Pharmacy / Biomedical Scientist
+57,56,57,62,93,47,4,7,6,5,4,Private,Urban,Agriculture / Environmental Science
+87,60,82,100,47,60,7,7,10,9,1,Private,Rural,Agriculture / Environmental Science
+89,77,36,44,68,61,6,9,7,5,4,Private,Urban,Nursing / Physiotherapy / Lab Technician
+69,89,54,92,70,57,6,10,9,5,5,Private,Rural,Nursing / Physiotherapy / Lab Technician
+97,73,93,48,80,41,6,8,5,5,4,Private,Rural,Pharmacy / Biomedical Scientist
+86,63,80,49,69,87,5,10,5,10,5,Private,Rural,Nursing / Physiotherapy / Lab Technician
+80,54,37,67,61,83,5,8,4,9,5,Government,Rural,Agriculture / Environmental Science
+71,75,89,51,60,48,6,6,10,9,1,Private,Urban,Pharmacy / Biomedical Scientist
+82,88,46,58,51,42,2,7,4,10,1,Government,Rural,Nursing / Physiotherapy / Lab Technician
+51,54,74,64,50,93,6,7,10,8,4,Government,Rural,Agriculture / Environmental Science
+49,53,100,96,41,65,3,6,6,10,1,Private,Rural,Agriculture / Environmental Science
+87,100,50,47,89,60,6,6,7,6,1,Private,Urban,Nursing / Physiotherapy / Lab Technician
+89,64,68,96,80,69,5,8,7,7,3,Private,Rural,Nursing / Physiotherapy / Lab Technician
